@@ -1,0 +1,84 @@
+753部原电影与1500部新增电影的直接查重记录
+核查日期：2026-12-03
+筛查753×1500组；筛出20组疑似组合；逐组核查后20组为不同作品，发现重复0组。
+此结果表示按已记录字段与规则未发现重复。原始资料可能有缺失或错误；没有删除电影。
+
+1. 原库 movieid=1321《The Avengers》(2012) ↔ 新增 movieid=9309《Black Widow》(2021)
+结论：不同作品。
+依据：同属漫威系列且共用演员，但《The Avengers》为 Joss Whedon 执导的群像电影；《Black Widow》由 Cate Shortland 执导，主要人物组合和故事不同。
+
+2. 原库 movieid=1368《Deep End》(1970) ↔ 新增 movieid=10048《EO》(2022)
+结论：不同作品。
+依据：均为 Jerzy Skolimowski 的作品；《Deep End》与《EO》在电影机构片目中分别列示，主演、故事主体及制作年代不同。
+
+3. 原库 movieid=1956《Bordertown》(2006) ↔ 新增 movieid=9977《Shotgun Wedding》(2022)
+结论：不同作品。
+依据：两片共用 Jennifer Lopez、Sonia Braga；《Bordertown》由 Gregory Nava 执导，讲述记者调查；《Shotgun Wedding》由 Jason Moore 执导，讲述婚礼事件。
+
+4. 原库 movieid=4832《Under the Skin》(2013) ↔ 新增 movieid=9292《The Zone of Interest》(2023)
+结论：不同作品。
+依据：均由 Jonathan Glazer 执导；《Under the Skin》与《The Zone of Interest》的主要演员、角色、故事背景及正式片目不同。
+
+5. 原库 movieid=6046《Xiǎo Wǔ》(1998) ↔ 新增 movieid=10585《Caught by the Tides》(2025)
+结论：不同作品。
+依据：均由贾樟柯执导、片长相近；《小武》与《风流一代》是分别发行的不同作品，人物、叙事和制作时期不同。
+
+6. 原库 movieid=6271《Split》(2016) ↔ 新增 movieid=9674《Old》(2021)
+结论：不同作品。
+依据：均由 M. Night Shyamalan 执导；《Split》与《Old》的主要演员和故事设定不同，环球官方分别列为两部电影。
+
+7. 原库 movieid=7425《Pritjazhenie》(2017) ↔ 新增 movieid=9340《Invasion》(2020)
+结论：不同作品。
+依据：《Invasion》为《Attraction》的后续作品；制作方明确将其称为续作，不是同一电影的另一译名。
+
+8. 原库 movieid=7629《The New Mutants》(2019) ↔ 新增 movieid=9329《Soul》(2020)
+结论：不同作品。
+依据：《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。
+
+9. 原库 movieid=7629《The New Mutants》(2019) ↔ 新增 movieid=9258《The Suicide Squad》(2021)
+结论：不同作品。
+依据：《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。
+
+10. 原库 movieid=7629《The New Mutants》(2019) ↔ 新增 movieid=9476《Last Night in Soho》(2021)
+结论：不同作品。
+依据：《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。
+
+11. 原库 movieid=7629《The New Mutants》(2019) ↔ 新增 movieid=9429《Emma.》(2020)
+结论：不同作品。
+依据：《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。
+
+12. 原库 movieid=7629《The New Mutants》(2019) ↔ 新增 movieid=9298《Radioactive》(2020)
+结论：不同作品。
+依据：《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。
+
+13. 原库 movieid=7629《The New Mutants》(2019) ↔ 新增 movieid=10121《22 vs. Earth》(2021)
+结论：不同作品。
+依据：《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。
+
+14. 原库 movieid=7629《The New Mutants》(2019) ↔ 新增 movieid=9758《The Owners》(2020)
+结论：不同作品。
+依据：《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。
+
+15. 原库 movieid=7788《Doraemon Nobita no Nankyoku kachikōchi dai bōken》(2017) ↔ 新增 movieid=10118《Jujutsu Kaisen 0》(2021)
+结论：不同作品。
+依据：旧片为《哆啦A梦》南极冒险作品，新片为《咒术回战0》，属于不同系列；配音演员重合不能认定同片。
+
+16. 原库 movieid=7790《Doraemon Shin • Nobita no Nippon Tanjō》(2016) ↔ 新增 movieid=10118《Jujutsu Kaisen 0》(2021)
+结论：不同作品。
+依据：旧片为《哆啦A梦：新·大雄的日本诞生》；新片属于《咒术回战》或《转生史莱姆》系列，故事人物和正式片名不同。
+
+17. 原库 movieid=7790《Doraemon Shin • Nobita no Nippon Tanjō》(2016) ↔ 新增 movieid=10253《That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond》(2022)
+结论：不同作品。
+依据：旧片为《哆啦A梦：新·大雄的日本诞生》；新片属于《咒术回战》或《转生史莱姆》系列，故事人物和正式片名不同。
+
+18. 原库 movieid=7794《Doraemon: Nobita no Supēsu Hīrōzu》(2015) ↔ 新增 movieid=10118《Jujutsu Kaisen 0》(2021)
+结论：不同作品。
+依据：旧片为《哆啦A梦：大雄的宇宙英雄记》，新片为《咒术回战0》，属于不同系列；配音演员重合不能认定同片。
+
+19. 原库 movieid=8442《Rurouni Kenshin: The Legend Ends》(2014) ↔ 新增 movieid=9558《Rurouni Kenshin: The Final》(2021)
+结论：不同作品。
+依据：《The Legend Ends》与《The Final》为《浪客剑心》系列的不同续作，官方资料分别列示；共用演员和片长接近不代表同片。
+
+20. 原库 movieid=8443《Rurouni Kenshin: Kyoto Inferno》(2014) ↔ 新增 movieid=9558《Rurouni Kenshin: The Final》(2021)
+结论：不同作品。
+依据：《Kyoto Inferno》与《The Final》为《浪客剑心》系列的不同续作，官方资料分别列示；共用演员和片长接近不代表同片。

@@ -1,0 +1,860 @@
+[
+  {
+    "target_movieid": 969,
+    "target_title": "Interstellar",
+    "target_synopsis": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+    "candidates": [
+      {
+        "movieid": 1621,
+        "title": "Limite",
+        "year": 1931,
+        "synopsis": "Adrift in the vast expanse of the ocean, a solitary boat carries three castaways—a man and two women. Stranded and devoid of any glimmer of rescue, they find solace in recounting the tales of their lives to one another. As they delve into their personal narratives, reminiscing about the circumstances that led them to this desolate predicament, they navigate through the depths of three distinct destinies. Bound by the confines of their shared space, every aspect of their existence becomes a boundary, underscoring their plight."
+      },
+      {
+        "movieid": 1705,
+        "title": "Prometheus",
+        "year": 2012,
+        "synopsis": "A team of explorers discover a clue to the origins of mankind on Earth, leading them on a journey to the darkest corners of the universe. There, they must fight a terrifying battle to save the future of the human race."
+      },
+      {
+        "movieid": 2745,
+        "title": "Things to Come",
+        "year": 1936,
+        "synopsis": "The story of a century: a decades-long second World War leaves plague and anarchy, then a rational state rebuilds civilization and attempts space travel."
+      },
+      {
+        "movieid": 2837,
+        "title": "Forbidden Planet",
+        "year": 1956,
+        "synopsis": "Starship C57D travels to planet Altair 4 in search of the crew of spaceship \"Bellerophon,\" a scientific expedition that has been missing for twenty years. They find themselves unwelcome by the expedition's lone survivor and warned of destruction by an invisible force if they don't turn back immediately."
+      },
+      {
+        "movieid": 3057,
+        "title": "Le Voyage dans la Lune",
+        "year": 1902,
+        "synopsis": "Professor Barbenfouillis and five of his colleagues from the Academy of Astronomy travel to the Moon aboard a rocket propelled by a giant cannon. Once on the lunar surface, the bold explorers face the many perils hidden in the caves of the mysterious planet."
+      },
+      {
+        "movieid": 4651,
+        "title": "El abrazo de la serpiente",
+        "year": 2015,
+        "synopsis": "The epic story of the first contact, encounter, approach, betrayal and, eventually, life-transcending friendship, between Karamakate, an Amazonian shaman, last survivor of his people, and two scientists that, over the course of 40 years, travel through the Amazon in search of a sacred plant that can heal them. Inspired by the journals of the first explorers of the Colombian Amazon, Theodor Koch-Grunberg and Richard Evans Schultes."
+      },
+      {
+        "movieid": 6444,
+        "title": "Voyage to the Bottom of the Sea",
+        "year": 1961,
+        "synopsis": "The crew of an atomic submarine battle to save the world from global destruction."
+      },
+      {
+        "movieid": 7731,
+        "title": "Congo",
+        "year": 1995,
+        "synopsis": "Eight people embark on an expedition into the Congo, a mysterious expanse of unexplored Africa, where human greed and the laws of nature have gone berserk."
+      },
+      {
+        "movieid": 8055,
+        "title": "Journey to the Center of the Earth",
+        "year": 2008,
+        "synopsis": "On a quest to find out what happened to his missing brother, a scientist, his nephew and their mountain guide discover a fantastic and dangerous lost world in the center of the earth."
+      },
+      {
+        "movieid": 8529,
+        "title": "Star Trek Beyond",
+        "year": 2016,
+        "synopsis": "The USS Enterprise crew explores the furthest reaches of uncharted space, where they encounter a mysterious new enemy who puts them and everything the Federation stands for to the test."
+      },
+      {
+        "movieid": 9469,
+        "title": "Project Gemini",
+        "year": 2022,
+        "synopsis": "After depleting Earth's resources for centuries, humankind's survival requires an exodus to outer space. An international expedition is quickly formed to find a suitable new planet, but when plans go awry, the crew is suddenly stranded without power on a strange planet, where something unimaginable lies in wait."
+      },
+      {
+        "movieid": 9478,
+        "title": "Tenet",
+        "year": 2020,
+        "synopsis": "Armed with only one word - Tenet - and fighting for the survival of the entire world, the Protagonist journeys through a twilight world of international espionage on a mission that will unfold in something beyond real time."
+      },
+      {
+        "movieid": 9546,
+        "title": "Voyagers",
+        "year": 2021,
+        "synopsis": "With the future of the human race at stake, a group of young men and women -- bred for intelligence and obedience -- embark on an expedition to colonize a distant planet. When they uncover disturbing secrets about the mission, they defy their training and begin to explore their most primitive natures. As life on the ship descends into chaos, they soon become consumed by fear, lust and an insatiable hunger for power."
+      },
+      {
+        "movieid": 9599,
+        "title": "The Midnight Sky",
+        "year": 2020,
+        "synopsis": "A lone scientist in the Arctic races to contact a crew of astronauts returning home to a mysterious global catastrophe."
+      },
+      {
+        "movieid": 9690,
+        "title": "Spaceman",
+        "year": 2024,
+        "synopsis": "Six months into a solo mission, a lonely astronaut confronts the cracks in his marriage with help from a mysterious creature he discovers on his ship."
+      },
+      {
+        "movieid": 9878,
+        "title": "Books of Blood",
+        "year": 2020,
+        "synopsis": "A journey into uncharted and forbidden territory through three tales tangled in space and time."
+      },
+      {
+        "movieid": 10255,
+        "title": "Strange World",
+        "year": 2022,
+        "synopsis": "A journey deep into an uncharted and treacherous land, where fantastical creatures await the legendary Clades—a family of explorers whose differences threaten to topple their latest, and by far most crucial, mission."
+      },
+      {
+        "movieid": 10352,
+        "title": "The Animal Kingdom",
+        "year": 2023,
+        "synopsis": "In a world hit by a wave of mutations transforming humans into animals, François does everything he can to save his wife. As some of the creatures disappear into a nearby forest, he and their son Émile embark on a quest that will change their lives forever."
+      },
+      {
+        "movieid": 10361,
+        "title": "A Minecraft Movie",
+        "year": 2025,
+        "synopsis": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve."
+      },
+      {
+        "movieid": 10416,
+        "title": "The Great Flood",
+        "year": 2025,
+        "synopsis": "When a raging flood traps a researcher and her young son, a call to a crucial mission puts their escape — and the future of humanity — on the line."
+      }
+    ]
+  },
+  {
+    "target_movieid": 1037,
+    "target_title": "Inception",
+    "target_synopsis": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+    "candidates": [
+      {
+        "movieid": 160,
+        "title": "The Fifth Element",
+        "year": 1997,
+        "synopsis": "In 2257, a taxi driver is unintentionally given the task of saving a young girl who is part of the key that will ensure the survival of humanity."
+      },
+      {
+        "movieid": 196,
+        "title": "Minority Report",
+        "year": 2002,
+        "synopsis": "John Anderton is a top 'Precrime' cop in the late-21st century, when technology can predict crimes before they're committed. But Anderton becomes the quarry when another investigator targets him for a murder charge."
+      },
+      {
+        "movieid": 776,
+        "title": "Star Trek II: The Wrath of Khan",
+        "year": 1982,
+        "synopsis": "The starship Enterprise and its crew is pulled back into action when old nemesis, Khan, steals a top secret device called Project Genesis."
+      },
+      {
+        "movieid": 818,
+        "title": "Total Recall",
+        "year": 1990,
+        "synopsis": "Construction worker Douglas Quaid's obsession with the planet Mars leads him to visit Recall, a company that manufactures memories. When his memory implant goes wrong, Doug can no longer be sure what is and isn't reality."
+      },
+      {
+        "movieid": 855,
+        "title": "Working Girl",
+        "year": 1988,
+        "synopsis": "When a secretary's idea is stolen by her boss, she seizes an opportunity to steal it back by pretending she has her boss' job."
+      },
+      {
+        "movieid": 985,
+        "title": "Guardians of the Galaxy",
+        "year": 2014,
+        "synopsis": "Light years from Earth, 26 years after being abducted, Peter Quill finds himself the prime target of a manhunt after discovering an orb wanted by Ronan the Accuser."
+      },
+      {
+        "movieid": 1304,
+        "title": "Tron: Legacy",
+        "year": 2010,
+        "synopsis": "Sam Flynn, the tech-savvy and daring son of Kevin Flynn, investigates his father's disappearance and is pulled into The Grid. With the help of a mysterious program named Quorra, Sam quests to stop evil dictator Clu from crossing into the real world."
+      },
+      {
+        "movieid": 1330,
+        "title": "Identity Thief",
+        "year": 2013,
+        "synopsis": "When a mild-mannered businessman learns his identity has been stolen, he hits the road in an attempt to foil the thief -- a trip that puts him in the path of a deceptively harmless-looking woman."
+      },
+      {
+        "movieid": 2268,
+        "title": "Kingsman: The Secret Service",
+        "year": 2014,
+        "synopsis": "The story of a super-secret spy organization that recruits an unrefined but promising street kid into the agency's ultra-competitive training program just as a global threat emerges from a twisted tech genius."
+      },
+      {
+        "movieid": 3329,
+        "title": "Pretty Poison",
+        "year": 1968,
+        "synopsis": "A troubled arsonist spins a tale of espionage to a captivating girl, who becomes enthralled and entangled in his dangerous fantasies, leading to unexpected murder and chaos that change their lives forever."
+      },
+      {
+        "movieid": 3440,
+        "title": "Face/Off",
+        "year": 1997,
+        "synopsis": "In order to foil a terrorist plot, an FBI agent undergoes facial transplant surgery and assumes the identity of a criminal mastermind. The plan turns sour when the criminal wakes up prematurely and seeks revenge."
+      },
+      {
+        "movieid": 3948,
+        "title": "La Cité des enfants perdus",
+        "year": 1995,
+        "synopsis": "A scientist in a surrealist society kidnaps children to steal their dreams, hoping that they slow his aging process."
+      },
+      {
+        "movieid": 4115,
+        "title": "Kiss Kiss Bang Bang",
+        "year": 2005,
+        "synopsis": "A petty thief posing as an actor is brought to Los Angeles for an unlikely audition and finds himself in the middle of a murder investigation along with his high school dream girl and a detective who's been training him for his upcoming role..."
+      },
+      {
+        "movieid": 6347,
+        "title": "The Spanish Prisoner",
+        "year": 1997,
+        "synopsis": "An inventor of a secret process suddenly finds himself alone as both his friends and the corporation he works for turn against him."
+      },
+      {
+        "movieid": 6713,
+        "title": "Limitless",
+        "year": 2011,
+        "synopsis": "The life of an unsuccessful writer is transformed by a top-secret 'smart drug' that allows him to use 100% of his brain and become a perfect version of himself. His enhanced abilities soon attract shadowy forces that threaten his new life."
+      },
+      {
+        "movieid": 7333,
+        "title": "Assassin's Creed",
+        "year": 2016,
+        "synopsis": "Through a technology that unlocks the genetic memories of his ancestor in 15th century Spain, Callum Lynch discovers he is a descendant of an ancient line of Assassins and amasses lethal skills to take on the oppressive Templar Order."
+      },
+      {
+        "movieid": 7839,
+        "title": "Nuneneun Nun Ieneun I",
+        "year": 2008,
+        "synopsis": "The devious brain behind a heist draws a top police detective, on the eve of his retirement, into an elaborate plot of robbery and revenge."
+      },
+      {
+        "movieid": 8221,
+        "title": "Mission: Impossible",
+        "year": 1996,
+        "synopsis": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score."
+      },
+      {
+        "movieid": 8355,
+        "title": "Parker",
+        "year": 2013,
+        "synopsis": "A thief with a unique code of professional ethics is double-crossed by his crew and left for dead. Assuming a new disguise and forming an unlikely alliance with a woman on the inside, he looks to hijack the score of the crew's latest heist."
+      },
+      {
+        "movieid": 8471,
+        "title": "Seven Pounds",
+        "year": 2008,
+        "synopsis": "An IRS agent with a fateful secret embarks on an extraordinary journey of redemption by forever changing the lives of seven strangers."
+      },
+      {
+        "movieid": 8509,
+        "title": "Sneakers",
+        "year": 1992,
+        "synopsis": "When shadowy U.S. intelligence agents blackmail a reformed computer hacker and his eccentric team of security experts into stealing a code-breaking 'black box' from a Soviet-funded genius, they uncover a bigger conspiracy. Now, he and his 'sneakers' must save themselves and the world economy by retrieving the box from their blackmailers."
+      },
+      {
+        "movieid": 9255,
+        "title": "Coma",
+        "year": 2020,
+        "synopsis": "A young and talented architect comes to his senses after a horrific accident only to find himself in the odd dystopian world. A world that is filled with the memories of all current coma patients. Just like a human memory this world is fragmental, chaotic and unstable. This is COMA: icecaps, rivers and cities can all exist in a space of a single room and laws of physics are no longer laws as they can be bent."
+      },
+      {
+        "movieid": 9446,
+        "title": "Blue Beetle",
+        "year": 2023,
+        "synopsis": "Recent college grad Jaime Reyes returns home full of aspirations for his future, only to find that home is not quite as he left it. As he searches to find his purpose in the world, fate intervenes when Jaime unexpectedly finds himself in possession of an ancient relic of alien biotechnology: the Scarab."
+      },
+      {
+        "movieid": 9478,
+        "title": "Tenet",
+        "year": 2020,
+        "synopsis": "Armed with only one word - Tenet - and fighting for the survival of the entire world, the Protagonist journeys through a twilight world of international espionage on a mission that will unfold in something beyond real time."
+      },
+      {
+        "movieid": 9648,
+        "title": "The Matrix Resurrections",
+        "year": 2021,
+        "synopsis": "Plagued by strange memories, Neo's life takes an unexpected turn when he finds himself back inside the Matrix."
+      },
+      {
+        "movieid": 9790,
+        "title": "The Man from Toronto",
+        "year": 2022,
+        "synopsis": "A case of mistaken identity forces a bumbling entrepreneur to team up with a notorious assassin known as The Man from Toronto in hopes of staying alive."
+      },
+      {
+        "movieid": 9800,
+        "title": "The Creator",
+        "year": 2023,
+        "synopsis": "Amid a future war between the human race and the forces of artificial intelligence, a hardened ex-special forces agent grieving the disappearance of his wife, is recruited to hunt down and kill the Creator, the elusive architect of advanced AI who has developed a mysterious weapon with the power to end the war—and mankind itself."
+      },
+      {
+        "movieid": 10660,
+        "title": "Predator: Badlands",
+        "year": 2025,
+        "synopsis": "Cast out from his clan, a young Predator finds an unlikely ally in a damaged android and embarks on a treacherous journey in search of the ultimate adversary."
+      }
+    ]
+  },
+  {
+    "target_movieid": 10191,
+    "target_title": "流浪地球2",
+    "target_synopsis": "Humans built huge engines on the surface of the earth to find a new home. But the road to the universe is perilous. In order to save earth, young people once again have to step forward to start a race against time for life and death.",
+    "candidates": [
+      {
+        "movieid": 960,
+        "title": "Transformers: Age of Extinction",
+        "year": 2014,
+        "synopsis": "As humanity picks up the pieces after the battle of Chicago, a shadowy group reveals itself in an attempt to control the direction of history…while an ancient, powerful new menace sets Earth in its crosshairs. With help from Cade Yeager, Optimus Prime and the Autobots rise to meet their most fearsome challenge yet."
+      },
+      {
+        "movieid": 979,
+        "title": "Pacific Rim",
+        "year": 2013,
+        "synopsis": "Using massive piloted robots to combat the alien threat, earth's survivors take the fight to the invading alien force lurking in the depths of the Pacific Ocean. Nearly defenseless in the face of the relentless enemy, the forces of mankind have no choice but to turn to two unlikely heroes who now stand as earth's final hope against the mounting apocalypse."
+      },
+      {
+        "movieid": 1327,
+        "title": "Man of Steel",
+        "year": 2013,
+        "synopsis": "A young boy learns that he has extraordinary powers and is not of this earth. As a young man, he journeys to discover where he came from and what he was sent here to do. But the hero in him must emerge if he is to save the world from annihilation and become the symbol of hope for all mankind."
+      },
+      {
+        "movieid": 1705,
+        "title": "Prometheus",
+        "year": 2012,
+        "synopsis": "A team of explorers discover a clue to the origins of mankind on Earth, leading them on a journey to the darkest corners of the universe. There, they must fight a terrifying battle to save the future of the human race."
+      },
+      {
+        "movieid": 2026,
+        "title": "Children of Men",
+        "year": 2006,
+        "synopsis": "In 2027, in a chaotic world in which humans can no longer procreate, a former activist agrees to help transport a miraculously pregnant woman to a sanctuary at sea, where her child's birth may help scientists save the future of humankind."
+      },
+      {
+        "movieid": 2193,
+        "title": "Battlefield Earth",
+        "year": 2000,
+        "synopsis": "In the year 3000, man is no match for the Psychlos, a greedy, manipulative race of aliens on a quest for ultimate profit. Led by the powerful Terl, the Psychlos are stripping Earth clean of its natural resources, using the broken remnants of humanity as slaves. What is left of the human race has descended into a near primitive state. After being captured, it is up to Tyler to save mankind."
+      },
+      {
+        "movieid": 2745,
+        "title": "Things to Come",
+        "year": 1936,
+        "synopsis": "The story of a century: a decades-long second World War leaves plague and anarchy, then a rational state rebuilds civilization and attempts space travel."
+      },
+      {
+        "movieid": 6282,
+        "title": "Sunshine",
+        "year": 2007,
+        "synopsis": "Fifty years into the future, the sun is dying, and Earth is threatened by arctic temperatures. A team of astronauts is sent to revive the Sun — but the mission fails. Seven years later, a new team is sent to finish the mission as mankind’s last hope."
+      },
+      {
+        "movieid": 7731,
+        "title": "Congo",
+        "year": 1995,
+        "synopsis": "Eight people embark on an expedition into the Congo, a mysterious expanse of unexplored Africa, where human greed and the laws of nature have gone berserk."
+      },
+      {
+        "movieid": 7845,
+        "title": "Fantastic Four",
+        "year": 2015,
+        "synopsis": "Four young outsiders teleport to a dangerous universe, which alters their physical form in shocking ways. Their lives irrevocably upended, the team must learn to harness their daunting new abilities and work together to save Earth from a former friend turned enemy."
+      },
+      {
+        "movieid": 8020,
+        "title": "Independence Day: Resurgence",
+        "year": 2016,
+        "synopsis": "We always knew they were coming back. Using recovered alien technology, the nations of Earth have collaborated on an immense defense program to protect the planet. But nothing can prepare us for the aliens’ advanced and unprecedented force. Only the ingenuity of a few brave men and women can bring our world back from the brink of extinction."
+      },
+      {
+        "movieid": 8144,
+        "title": "Lost in Space",
+        "year": 1998,
+        "synopsis": "The prospects for continuing life on Earth in the year 2058 are grim. So the Robinsons are launched into space to colonize Alpha Prime, the only other inhabitable planet in the galaxy. But when a stowaway sabotages the mission, the Robinsons find themselves hurtling through uncharted space."
+      },
+      {
+        "movieid": 9297,
+        "title": "The King's Man",
+        "year": 2021,
+        "synopsis": "As a collection of history's worst tyrants and criminal masterminds gather to plot a war to wipe out millions, one man must race against time to stop them."
+      },
+      {
+        "movieid": 9324,
+        "title": "Jurassic World Dominion",
+        "year": 2022,
+        "synopsis": "Four years after Isla Nublar was destroyed, dinosaurs now live—and hunt—alongside humans all over the world. This fragile balance will reshape the future and determine, once and for all, whether human beings are to remain the apex predators on a planet they now share with history's most fearsome creatures."
+      },
+      {
+        "movieid": 9469,
+        "title": "Project Gemini",
+        "year": 2022,
+        "synopsis": "After depleting Earth's resources for centuries, humankind's survival requires an exodus to outer space. An international expedition is quickly formed to find a suitable new planet, but when plans go awry, the crew is suddenly stranded without power on a strange planet, where something unimaginable lies in wait."
+      },
+      {
+        "movieid": 9515,
+        "title": "The Tomorrow War",
+        "year": 2021,
+        "synopsis": "The world is stunned when a group of time travelers arrive from the year 2051 to deliver an urgent message: Thirty years in the future, mankind is losing a global war against a deadly alien species. The only hope for survival is for soldiers and civilians from the present to be transported to the future and join the fight. Among those recruited is high school teacher and family man Dan Forester. Determined to save the world for his young daughter, Dan teams up with a brilliant scientist and his estranged father in a desperate quest to rewrite the fate of the planet."
+      },
+      {
+        "movieid": 9546,
+        "title": "Voyagers",
+        "year": 2021,
+        "synopsis": "With the future of the human race at stake, a group of young men and women -- bred for intelligence and obedience -- embark on an expedition to colonize a distant planet. When they uncover disturbing secrets about the mission, they defy their training and begin to explore their most primitive natures. As life on the ship descends into chaos, they soon become consumed by fear, lust and an insatiable hunger for power."
+      },
+      {
+        "movieid": 9855,
+        "title": "65",
+        "year": 2023,
+        "synopsis": "65 million years ago, the only 2 survivors of a spaceship from Somaris that crash-landed on Earth, must fend off dinosaurs to reach the escape vessel in time before an imminent asteroid strike threatens to destroy the planet."
+      },
+      {
+        "movieid": 10355,
+        "title": "Alien: Romulus",
+        "year": 2024,
+        "synopsis": "While scavenging the deep ends of a derelict space station, a group of young space colonizers come face to face with the most terrifying life form in the universe."
+      }
+    ]
+  },
+  {
+    "target_movieid": 10414,
+    "target_title": "哪吒之魔童闹海",
+    "target_synopsis": "After a catastrophic event leaves their bodies destroyed, Ne Zha and Ao Bing are granted a fragile second chance at life. As tensions rise between the dragon clans and celestial forces, the two must undergo a series of perilous trials that will test their bond, challenge their identities, and decide the fate of both mortals and immortals.",
+    "candidates": [
+      {
+        "movieid": 982,
+        "title": "Kung Fu Panda 2",
+        "year": 2011,
+        "synopsis": "Po is finally living the dream as the Dragon Warrior—until a dark secret from his past comes roaring back. When the ruthless peacock lord Shen unleashes a terrifying new weapon to wipe out kung fu itself, Po and the Furious Five race across China to put an end to his plans. But if Po is to have any hope of stopping him, he must first unravel the mystery of where he came from and come to terms with his trauma."
+      },
+      {
+        "movieid": 4347,
+        "title": "Zardoz",
+        "year": 1974,
+        "synopsis": "In the far future, a savage trained only to kill finds a way into the community of bored immortals that alone preserves humanity's achievements."
+      },
+      {
+        "movieid": 7168,
+        "title": "Nézhà Nào Hǎi",
+        "year": 1979,
+        "synopsis": "In Chentang Pass, Nezha, the magical son of General Li Jing, makes enemies with Ao Guang, the Dragon King of East Sea. When he is reported to heaven's court and his home is threatened, Nezha takes it upon himself to destroy the palace and defeat the dragons. A retelling of the classic chapters from Investiture of The Gods."
+      },
+      {
+        "movieid": 7216,
+        "title": "Neljubov'",
+        "year": 2017,
+        "synopsis": "Zhenya and Boris are going through a vicious divorce marked by resentment, frustration and recriminations. Already embarking on new lives, each with a new partner, they are impatient to start again, to turn the page – even if it means threatening to abandon their 12-year-old son Alyosha. Until, after witnessing one of their fights, Alyosha disappears."
+      },
+      {
+        "movieid": 8424,
+        "title": "Rise of the Guardians",
+        "year": 2012,
+        "synopsis": "When an evil spirit known as Pitch lays down the gauntlet to take over the world, the immortal Guardians must join forces for the first time to protect the hopes, beliefs and imagination of children all over the world."
+      },
+      {
+        "movieid": 8528,
+        "title": "Stand By Me Doraemon",
+        "year": 2014,
+        "synopsis": "Sewashi and Doraemon find themselves way back in time and meet Nobita. It is up to Doraemon to take care of Nobita or else he will not return to the present."
+      },
+      {
+        "movieid": 8814,
+        "title": "Fēng Yún : Xióng Bà Tiān Xià",
+        "year": 1998,
+        "synopsis": "Heeding a prophecy, a warlord trains two orphans after killing their parents. But the skills he teaches could lead to his downfall."
+      },
+      {
+        "movieid": 8926,
+        "title": "Warcraft",
+        "year": 2016,
+        "synopsis": "The peaceful realm of Azeroth stands on the brink of war as its civilization faces a fearsome race of invaders: orc warriors fleeing their dying home to colonize another. As a portal opens to connect the two worlds, one army faces destruction and the other faces extinction. From opposing sides, two heroes are set on a collision course that will decide the fate of their family, their people, and their home."
+      },
+      {
+        "movieid": 9070,
+        "title": "ONE PIECE FILM Z",
+        "year": 2012,
+        "synopsis": "Zephyr, now known as Z, rides the seas with only one goal: Destroy all pirates and their dreams at becoming King of Pirates. When Luffy and his crew encounter him at sea, not only are they utterly defeated by the man with an arm made of Seastone, Nami, Robin, and Chopper are turned 10 years younger due to Z's minion Ain. Luffy is so determined to win against him that he does not even notice Z's master plan that could sacrifice thousands of lives."
+      },
+      {
+        "movieid": 9100,
+        "title": "È Gùn Tiān Shǐ",
+        "year": 2015,
+        "synopsis": "Zha,  a top student with a high IQ, goes on a journey with Mo, a professional debt collector and sometimes hooligan, in order to face down her own neurosis, as well as cure Mo of his extreme insomnia."
+      },
+      {
+        "movieid": 9207,
+        "title": "Avatar: Fire and Ash",
+        "year": 2025,
+        "synopsis": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits."
+      },
+      {
+        "movieid": 9376,
+        "title": "Raya and the Last Dragon",
+        "year": 2021,
+        "synopsis": "Long ago, in the fantasy world of Kumandra, humans and dragons lived together in harmony. But when an evil force threatened the land, the dragons sacrificed themselves to save humanity. Now, 500 years later, that same evil has returned and it’s up to a lone warrior, Raya, to track down the legendary last dragon to restore the fractured land and its divided people."
+      },
+      {
+        "movieid": 9516,
+        "title": "Dragonkeeper",
+        "year": 2024,
+        "synopsis": "Set in Han Imperial China, the plot follows the adventures of enslaved girl Ping with ancient dragon Long Danzi. Dragons had been banished from the kingdom. Ping, an orphan, finds one of the last remaining dragon eggs. Palace guards force Ping to run away in order to return the dragon egg to the ocean and save all dragons from extinction. Ping discovers that she is a true Dragonkeeper."
+      },
+      {
+        "movieid": 9629,
+        "title": "Justice League Dark: Apokolips War",
+        "year": 2020,
+        "synopsis": "Earth is decimated after intergalactic tyrant Darkseid has devastated the Justice League in a poorly executed war by the DC Super Heroes. Now the remaining bastions of good – the Justice League, Teen Titans, Suicide Squad and assorted others – must regroup, strategize and take the war to Darkseid in order to save the planet and its surviving inhabitants."
+      },
+      {
+        "movieid": 9771,
+        "title": "新神榜：哪吒重生",
+        "year": 2021,
+        "synopsis": "While living as an ordinary deliveryman and motor racing fan, Nezha encounters old nemeses and must rediscover his powers to protect his loved ones."
+      },
+      {
+        "movieid": 9782,
+        "title": "Mortal Kombat Legends: Scorpion's Revenge",
+        "year": 2020,
+        "synopsis": "After the vicious slaughter of his family by stone-cold mercenary Sub-Zero, Hanzo Hasashi is exiled to the torturous Netherrealm. There, in exchange for his servitude to the sinister Quan Chi, he’s given a chance to avenge his family – and is resurrected as Scorpion, a lost soul bent on revenge. Back on Earthrealm, Lord Raiden gathers a team of elite warriors – Shaolin monk Liu Kang, Special Forces officer Sonya Blade and action star Johnny Cage – an unlikely band of heroes with one chance to save humanity. To do this, they must defeat Shang Tsung’s horde of Outworld gladiators and reign over the Mortal Kombat tournament."
+      },
+      {
+        "movieid": 9918,
+        "title": "Trollhunters: Rise of the Titans",
+        "year": 2021,
+        "synopsis": "The Guardians of Arcadia reunite to battle the nefarious Arcane Order, who've reawakened the primordial Titans."
+      },
+      {
+        "movieid": 10183,
+        "title": "The Lord of the Rings: The War of the Rohirrim",
+        "year": 2024,
+        "synopsis": "A sudden attack by Wulf, a clever and traitorous lord of Rohan seeking vengeance for the death of his father, forces Helm Hammerhand, the King of Rohan, and his people to make a daring last stand in the ancient stronghold of the Hornburg."
+      },
+      {
+        "movieid": 10190,
+        "title": "Mortal Kombat Legends: Battle of the Realms",
+        "year": 2021,
+        "synopsis": "The Earthrealm heroes must journey to the Outworld and fight for the survival of their homeland, invaded by the forces of evil warlord Shao Kahn, in the tournament to end all tournaments: the final Mortal Kombat."
+      },
+      {
+        "movieid": 10596,
+        "title": "罗小黑战记 2",
+        "year": 2025,
+        "synopsis": "When an attack shatters the fragile peace between the spirit world and humanity, Hei teams up with Luye, the last disciple of his Shifu Wuxian, to expose a conspiracy that threatens both realms - and the bond they've sworn to protect."
+      }
+    ]
+  },
+  {
+    "target_movieid": 7514,
+    "target_title": "Coco",
+    "target_synopsis": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history.",
+    "candidates": [
+      {
+        "movieid": 89,
+        "title": "Sexo, pudor y lágrimas",
+        "year": 1999,
+        "synopsis": "A comedic drama featuring two couples and two old friends in Mexico City. Tomas visits Carlos and Ana, while Miguel and Andrea are joined by Maria. The presence of guests triggers lust, rejection, infidelities, reconciliation and other consequences."
+      },
+      {
+        "movieid": 255,
+        "title": "Abismos de pasión",
+        "year": 1954,
+        "synopsis": "In 19th-century Mexico, landowner's daughter Catalina and brooding, mysterious Alejandro have a passionate but ill-fated romance, as the latter returns years later, now wealthy and cruel, to torment all who wronged him. This ultimately leads to ruin for both families until a new generation finds a path to hope and peace."
+      },
+      {
+        "movieid": 382,
+        "title": "Melody Time",
+        "year": 1948,
+        "synopsis": "In the grand tradition of Disney's great musical classics, Melody Time features seven timeless stories, each enhanced with high-spirited music and unforgettable characters. You'll be sure to tap your toes and clap your hands in this witty feast for the eyes and ears."
+      },
+      {
+        "movieid": 1022,
+        "title": "The Lion King",
+        "year": 1994,
+        "synopsis": "Young lion prince Simba, eager to one day become king of the Pride Lands, grows up under the watchful eye of his father Mufasa; all the while his villainous uncle Scar conspires to take the throne for himself. Amid betrayal and tragedy, Simba must confront his past and find his rightful place in the Circle of Life."
+      },
+      {
+        "movieid": 1066,
+        "title": "The Jungle Book",
+        "year": 1967,
+        "synopsis": "The boy Mowgli makes his way to the man-village with Bagheera, the wise panther. Along the way he meets jazzy King Louie, the hypnotic snake Kaa and the lovable, happy-go-lucky bear Baloo, who teaches Mowgli \"The Bare Necessities\" of life and the true meaning of friendship."
+      },
+      {
+        "movieid": 1118,
+        "title": "The Karate Kid",
+        "year": 1984,
+        "synopsis": "New Jersey teen Daniel LaRusso moves to Los Angeles with his mother, and soon strikes up a relationship with Ali. He quickly finds himself the target of bullying by a group of thugs, led by Ali's ex-boyfriend Johnny, who study karate at the Cobra Kai dojo under ruthless sensei John Kreese. Fortunately, Daniel befriends Mr. Miyagi, an unassuming repairman who just happens to be a martial arts master himself. Miyagi takes Daniel under his wing, training him in a more compassionate form of karate for self-defense and, later, preparing him to compete against the brutal Cobra Kai."
+      },
+      {
+        "movieid": 1229,
+        "title": "Fantasia 2000",
+        "year": 1999,
+        "synopsis": "Blending lively music and brilliant animation, this sequel to the original 'Fantasia' restores 'The Sorcerer's Apprentice' and adds seven new shorts."
+      },
+      {
+        "movieid": 1974,
+        "title": "Brother Bear",
+        "year": 2003,
+        "synopsis": "When an impulsive boy named Kenai is magically transformed into a bear, he must literally walk in another's footsteps until he learns some valuable life lessons. His courageous and often zany journey introduces him to a forest full of wildlife, including the lovable bear cub Koda, hilarious moose Rutt and Tuke, woolly mammoths and rambunctious rams."
+      },
+      {
+        "movieid": 2253,
+        "title": "Hermano",
+        "year": 2010,
+        "synopsis": "Brothers Daniel and Julio fight to escape a violent and poor Caracas neighborhood by playing soccer. Daniel wishes to go professional while Julio supports the family with dirty money. The opportunity of a lifetime comes when a talent scout invites them to the local football club. However, after their mother is killed in a shootout, each brother is forced to decide what's more important: family, revenge, or achieving their dreams."
+      },
+      {
+        "movieid": 2485,
+        "title": "El Cid",
+        "year": 1961,
+        "synopsis": "Epic film of the legendary Spanish hero, Rodrigo Diaz (\"El Cid\" to his followers), who, without compromising his strict sense of honour, still succeeds in taking the initiative and driving the Moors from Spain."
+      },
+      {
+        "movieid": 2494,
+        "title": "El inmigrante latino",
+        "year": 1980,
+        "synopsis": "An ambitious Colombian composer travels to New York to pursue his career and finds it difficult to survive, stay, and, obviously, practice his profession. Just as he is about to give up, he meets a famous American musician who hires him as a driver to travel around the country, encountering all kinds of adventures along the way. The gringo musician's addiction to drugs and alcohol prevents him from performing at a concert, and he is replaced by our Latin man, who triumphs loudly."
+      },
+      {
+        "movieid": 2842,
+        "title": "The Mask of Zorro",
+        "year": 1998,
+        "synopsis": "It has been twenty years since Don Diego de la Vega fought Spanish oppression in Alta California as the legendary romantic hero, Zorro. Having escaped from prison he transforms troubled bandit Alejandro into his successor, in order to foil the plans of the tyrannical Don Rafael Montero who robbed him of his freedom, his wife and his precious daughter."
+      },
+      {
+        "movieid": 5171,
+        "title": "Cazuza - O Tempo Não Pára",
+        "year": 2004,
+        "synopsis": "Inspired by the moving book “Só as Mães São Felizes”, by Lucinha Araújo, Cazuza's mother, the film covers a little more than 10 years of the singer’s crazy and brief life – from the beginning of his career in the Circo Voador venue, in 1981, to the huge success and the apotheosis of his shows with the Barão Vermelho band, his solo career, his relations with his parents, friends, lovers and passions, and the courage he had to face his final years, with HIV, until his death, in 1990."
+      },
+      {
+        "movieid": 5726,
+        "title": "The Way",
+        "year": 2010,
+        "synopsis": "When his son dies while hiking the famed Camino de Santiago pilgrimage route in the Pyrenees, Tom flies to France to claim the remains. Looking for insights into his estranged child’s life, he decides to complete the 500-mile mountain trek to Spain. Tom soon joins up with other travelers and realizes they’re all searching for something."
+      },
+      {
+        "movieid": 6387,
+        "title": "El hijo de la novia",
+        "year": 2001,
+        "synopsis": "At age 42, Rafael Belvedere is having a crisis. He lives in the shadow of his father, he feels guilty about rarely visiting his aging mother, his ex-wife says he doesn't spend enough time with their daughter and he has yet to make a commitment to his girlfriend. At his lowest point, a minor heart attack reunites him with Juan Carlos, a childhood friend, who helps Rafael to reconstruct his past."
+      },
+      {
+        "movieid": 6747,
+        "title": "Una aventura llamada Menudo",
+        "year": 1982,
+        "synopsis": "Xavier, Miguel, Johnny, Ricky, and Charlie (the members of Menudo) decide to take a hot air ballon to a concert and end up crashing in the woods. The boys have their own adventures (jumping in the mud, skateboarding, stealing motorbikes, playing practical jokes on each other, throwing sea sponges, and meeting beautiful girls) while the record company tries to get them back so that they can perform in concert."
+      },
+      {
+        "movieid": 6939,
+        "title": "Tom Sawyer",
+        "year": 1973,
+        "synopsis": "Tom Sawyer and his pal Huckleberry Finn have great adventures on the Mississippi River, pretending to be pirates, attending their own funeral, and witnessing a murder."
+      },
+      {
+        "movieid": 6975,
+        "title": "Hugo",
+        "year": 2011,
+        "synopsis": "Orphaned and alone except for an uncle, Hugo Cabret lives in the walls of a train station in 1930s Paris. Hugo's job is to oil and maintain the station's clocks, but to him, his more important task is to protect a broken automaton and notebook left to him by his late father. Accompanied by the goddaughter of an embittered toy merchant, Hugo embarks on a quest to solve the mystery of the automaton and find a place he can call home."
+      },
+      {
+        "movieid": 7807,
+        "title": "Up",
+        "year": 2009,
+        "synopsis": "Carl Fredricksen spent his entire life dreaming of exploring the globe and experiencing life to its fullest. But at age 78, life seems to have passed him by, until a twist of fate (and a persistent 8-year old Wilderness Explorer named Russell) gives him a new lease on life."
+      },
+      {
+        "movieid": 7945,
+        "title": "Hazlo como hombre",
+        "year": 2017,
+        "synopsis": "Raúl, Eduardo and Santiago have led a happy and \"straight\" life since their childhood, until, one day, Santiago confesses to them that he is gay."
+      },
+      {
+        "movieid": 8229,
+        "title": "Morangos com Açúcar - O Filme",
+        "year": 2012,
+        "synopsis": "Through the madness of summer and to the sound of music, the past and the present of 'Morangos com Açúcar' cross paths in a unique adventure. Between the beach and the pool, the campsite and the holiday camp, long-time friends meet again and new friendships happen."
+      },
+      {
+        "movieid": 8347,
+        "title": "Papita, maní, tostón",
+        "year": 2013,
+        "synopsis": "Andres (Jean Pierre Agostini) it's a fan of Los Leones del Caracas one of the principal baseball teams of Venezuela. Julissa (Juliette Pardau) it's a fan of Los Navegantes del Magallanes, the rival team. One day Andres gets tickets to see the game in Magallanes VIP Zone. He meets Julissa and her dad who is not only fan but one of the team's managers. Andres and Julissa will fall in love and will have to pretend to be fan of the other's team. But soon trouble will arise."
+      },
+      {
+        "movieid": 8720,
+        "title": "The Karate Kid Part II",
+        "year": 1986,
+        "synopsis": "Summoned by his dying father, Miyagi returns to his homeland of Okinawa, with Daniel, after a 40-year exile. There he must confront Yukie, the love of his youth, and Sato, his former best friend turned vengeful rival. Sato is bent on a fight to the death, even if it means the destruction of their village. Daniel finds his own love in Yukia's niece, Kumiko, and his own enemy in Sato's nephew, the vicious Chozen. Now, far away from the tournaments, cheering crowds and safety of home, Daniel will face his greatest challenge ever when the cost of honor is life itself."
+      },
+      {
+        "movieid": 9275,
+        "title": "Wasp Network",
+        "year": 2020,
+        "synopsis": "Havana, Cuba, 1990. René González, an airplane pilot, unexpectedly flees the country, leaving behind his wife Olga and his daughter Irma, and begins a new life in Miami, where he becomes a member of an anti-Castro organization."
+      },
+      {
+        "movieid": 10003,
+        "title": "Mufasa: The Lion King",
+        "year": 2024,
+        "synopsis": "Mufasa, a cub lost and alone, meets a sympathetic lion named Taka, the heir to a royal bloodline. The chance meeting sets in motion an expansive journey of a group of misfits searching for their destiny."
+      },
+      {
+        "movieid": 10252,
+        "title": "Ciao Alberto",
+        "year": 2021,
+        "synopsis": "With his best friend Luca away at school, Alberto is enjoying his new life in Portorosso working alongside Massimo—the imposing, tattooed, one-armed fisherman of few words—who's quite possibly the coolest human in the entire world as far as Alberto is concerned. He wants more than anything to impress his mentor, but it's easier said than done."
+      },
+      {
+        "movieid": 10284,
+        "title": "Trolls Band Together",
+        "year": 2023,
+        "synopsis": "When Branch's brother, Floyd, is kidnapped for his musical talents by a pair of nefarious pop-star villains, Branch and Poppy embark on a harrowing and emotional journey to reunite the other brothers and rescue Floyd from a fate even worse than pop-culture obscurity."
+      }
+    ]
+  },
+  {
+    "target_movieid": 10642,
+    "target_title": "热辣滚烫",
+    "target_synopsis": "After an argument with her younger sister, Le Ying moves out on her own. She meets a boxing trainer and starts boxing.",
+    "candidates": [
+      {
+        "movieid": 67,
+        "title": "Muthu",
+        "year": 1995,
+        "synopsis": "The story concerns Muthu, a charismatic, well-respected and loyal servant and charioteer of Raja Malayasimman, a wealthy zamindar. While Muthu and Raja's exploits lead them to fall in love with the same woman, an actress and dancer named Ranganayaki, Raja's materal uncle Ambalathar is keen on assuming control of the family's property."
+      },
+      {
+        "movieid": 981,
+        "title": "Fēn Shǒu Dà Shī",
+        "year": 2014,
+        "synopsis": "One is a bum, one gets by selling self-help DVDs: Mei Yuan Gui is a guy who survives by leeching off his girlfriends; Ye Xiao Chun is a girl who sells DVDs for a living. Two people in the bottom rungs of society meet by accident one day when the guy saves the girl, and so begins the most hilarious, silly and touching love story."
+      },
+      {
+        "movieid": 2074,
+        "title": "Cheng Chong Chui Lui Chai 2004",
+        "year": 2004,
+        "synopsis": "Spoof of the Hong Kong Blockbuster Infernal Affairs, the film is based on a bizarre and nonsense war between the police and the triads. Lek Sir sends Keung, Yan, and Fatty undercover inside Sam's garage to get evidence of any crime Sam has committed, so Lek can win back the heart of Sam's wife Mary."
+      },
+      {
+        "movieid": 2865,
+        "title": "Mǎlù Tiānshǐ",
+        "year": 1937,
+        "synopsis": "In old Shanghai, two sisters, a prostitute and a singer, try to escape from the local scoundrels with the help of a trumpet player and a newspaper seller."
+      },
+      {
+        "movieid": 3275,
+        "title": "Jian Hu Nu Xia Qiu Jin",
+        "year": 2011,
+        "synopsis": "When the women of her time had their feet bound to please men, Qiu Jin was already questioning the sexual inequality of feudal traditions. Free-spirited and well-educated, she grew up practicing martial arts and was as well versed in poetry as she was in sword-fighting. When this rebellious girl moved to Beijing with her husband, she witnessed how her country was raided and ravaged by foreign powers. With the encouragement of her neighbor Wu Zhiying, the wife of righteous magistrate Li Zhongyue, Qiu Jin left her family behind to pursue study in Japan. There, she met some like-minded schoolmates who shared her ideals, including revolutionary leader Xu Xilin, and secretly joined his anti-Qing cause. After returning to China, Qiu Jin participated in the uprisings staged by Xu Xilin, leading a small group of hot-blooded students against the armed forces of the corrupt Qing government..."
+      },
+      {
+        "movieid": 4018,
+        "title": "Zing¹ Mou² Jing¹ Hung⁴",
+        "year": 1994,
+        "synopsis": "Chen returns to his school when he finds out that his martial arts teacher has died. When he learns that his school students are harassed by some hooligans, he gears himself up to save them."
+      },
+      {
+        "movieid": 4130,
+        "title": "The Legend of Billie Jean",
+        "year": 1985,
+        "synopsis": "Average Texas teen, Billie Jean Davy, is caught up in an odd fight for justice. She is usually followed and harrased around by local boys, who, one day, decide to trash her brother's scooter for fun. The boys' father refuses to pay them back the price of the scooter. The fight for \"fair is fair\" takes the teens around the state and produces an unlikely hero."
+      },
+      {
+        "movieid": 6545,
+        "title": "Shān Zhā Shù Zhī Liàn",
+        "year": 2010,
+        "synopsis": "The daughter of a right-winger, schoolgirl Jing Qiu is sent to the countryside for reeducation, and tasked to help write a textbook. There she meets Lao San, a young soldier with a bright future ahead. Despite the class divide and parental disapproval, romance blooms against turbulent times."
+      },
+      {
+        "movieid": 6846,
+        "title": "Tumbleweeds",
+        "year": 1999,
+        "synopsis": "Whenever trouble strikes in one of her relationships, single mother Mary Jo Walker and her daughter, Ava, pack up and move to another city, a routine Ava is tiring of. This time, they are helped on their move to San Diego by trucker Jack Ranson. While Ava settles in, getting a leading part in the school play, Jack starts dating Mary Jo but soon reveals himself to be controlling and aggressive. Mary Jo prepares to flee again, angering Ava."
+      },
+      {
+        "movieid": 7702,
+        "title": "The Challenger",
+        "year": 2015,
+        "synopsis": "A legendary trainer comes out of retirement to help an underdog boxer fight his way to a better life."
+      },
+      {
+        "movieid": 7703,
+        "title": "Challenge",
+        "year": 2009,
+        "synopsis": "A young woman is not so much playing hard-to-get as she is literally hard to get, given her wealthy and ruthless father who will protect her from male advances at any cost."
+      },
+      {
+        "movieid": 7778,
+        "title": "Zhèn Tóu",
+        "year": 2012,
+        "synopsis": "A-Tai (Alan Ko) narrates that he is the son of Uncle Da (Chen Po-cheng) and Aunt Da (Samantha Ko), who run a troupe in Taichung. Uncle Da's troupe does traditional performance in front of religious processions. The religion requires performers to \"initiate the faces and pose as gods\"—to put on a special face painting, or to put on a heavy body puppet costume, both of these represent gods' persona. The performance demands training of martial art, acrobatics and endurance, and the performers are negatively associated with gangsters by the society. Uncle Da has been competing with Wu-cheng (Liao Jun), who studied with Uncle Da under the same master. A-Tai grew estranged with his father and the troupe, and went to Taipei to study Rock music, until a mysterious old man in blue coat bids him home."
+      },
+      {
+        "movieid": 7911,
+        "title": "Yī Bù Zhī Yáo",
+        "year": 2014,
+        "synopsis": "Set in 1920s Shanghai, Ma Zouri and Xiang Feitian establish a notorious beauty pageant called the Flowers Competition. All of the city's elite attend the gala event, but when Wanyan Ying unexpectedly wins, it sets into motion a series of tragic events that change their destinies."
+      },
+      {
+        "movieid": 8045,
+        "title": "Jiān Bǐng Xiá",
+        "year": 2015,
+        "synopsis": "Beijing, the present day. Popular TV personality Da Peng is invited by gangster businessman Wang Hai to make a film in which he will invest. Wang insists that Da Peng's co-star is TV drama actress Du Xiaoxiao. However, after a nightclub scandal involving Da Peng goes viral, he's blackballed by a powerful internet executive and finds himself unable to attract any male co-star. Wang also wants his investment back. Da Peng decides to make his own movie on the cheap, using a script he has about an alien, A Li, who arrives on Earth and has various adventures as a superhero."
+      },
+      {
+        "movieid": 8865,
+        "title": "Piklik Foh",
+        "year": 1995,
+        "synopsis": "In order to release his kidnapped sister, sports car mechanic, Chan Foh To, has to defeat a super-criminal street racer."
+      },
+      {
+        "movieid": 9008,
+        "title": "Qiū Jú Dǎ Guān Sī",
+        "year": 1992,
+        "synopsis": "When her husband is kicked in the groin by the village head, Qiu Ju, a peasant woman, despite her pregnancy, travels to a nearby town, and later a big city to deal with its bureaucrats and find justice."
+      },
+      {
+        "movieid": 9052,
+        "title": "Jī Zhàn",
+        "year": 2013,
+        "synopsis": "Fai, once a world champion in boxing, escapes to Macau from the loan sharks and unexpectedly encounters Qi, a young chap who is determined to win a boxing match. Fai becomes Qi's mentor and rediscovers his passion to fight not only in the ring but for his life and the cares."
+      },
+      {
+        "movieid": 9066,
+        "title": "Guru",
+        "year": 2017,
+        "synopsis": "A grumpy boxing coach takes on a young, rebellious woman under his wings and starts training her for the world championship. But their biggest battle has to be fought outside the ring."
+      },
+      {
+        "movieid": 9108,
+        "title": "Táolǐ Jié",
+        "year": 1934,
+        "synopsis": "The film tells the tragic story of two recent college graduates, Tao Jianping (\"Tao\" is a homophone for peach), and Li Lilian (\"Li\" is a homophone for plum). Married, the two hope to change society for the better, but are continuously challenged by the corruption and injustice of Chinese society."
+      },
+      {
+        "movieid": 9566,
+        "title": "The Hating Game",
+        "year": 2021,
+        "synopsis": "Resolving to achieve professional success without compromising her ethics, Lucy embarks on a ruthless game of one-upmanship against cold and efficient nemesis Joshua, a rivalry that is complicated by her growing attraction to him."
+      },
+      {
+        "movieid": 10075,
+        "title": "白蛇2：青蛇劫起",
+        "year": 2021,
+        "synopsis": "While trying to free her sister from Fahai's clutches, Xiao Qing winds up in a dystopian city and meets a mysterious man who can't recall his past life."
+      },
+      {
+        "movieid": 10629,
+        "title": "Sixty Minutes",
+        "year": 2024,
+        "synopsis": "Desperate to keep custody of his daughter, a mixed martial arts fighter abandons a big match and races across Berlin to attend her birthday party."
+      }
+    ]
+  }
+]

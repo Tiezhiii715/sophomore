@@ -1,0 +1,15 @@
+{
+  "browser": "headless Microsoft Edge",
+  "query_options": 100,
+  "top10_rows": 10,
+  "filters": {
+    "improved": 53,
+    "same": 17,
+    "worsened": 30
+  },
+  "search_passed": true,
+  "previous_next_passed": true,
+  "details_expand_passed": true,
+  "mobile_320_no_page_overflow": true,
+  "page_errors": []
+}

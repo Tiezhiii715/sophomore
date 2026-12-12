@@ -1,0 +1,296 @@
+{
+  "review_date": "2026-11-29",
+  "purpose": "Movie metadata source review only; no ratings and no database import",
+  "datasets": {
+    "NdeyeAidaNdour/tmdb-movies-2000-2026": {
+      "revision": "24e218124f68ece248892cb60e8869373123fbf9",
+      "last_modified": "2026-11-10T23:09:42.000Z"
+    },
+    "titouann/letterboxd-140M-movies-ratings-2026": {
+      "revision": "f770a222c64dd268bcb0e1a68d0dbf86a2df6716",
+      "last_modified": "2026-11-28T18:48:14.000Z"
+    }
+  },
+  "files": [
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/genres/part-0000.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\genres\\part-0000.parquet",
+      "bytes": 1034,
+      "sha256": "1fd65e0b11a215cf095a55ae805c1162637f99e7ec07b676707a37944a89b02d"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0000.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0000.parquet",
+      "bytes": 138580,
+      "sha256": "9e842280dd3dce4622a17f3e2fbfa17cd2d0108ff4c8500cd8eb7080424e0a25"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0001.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0001.parquet",
+      "bytes": 153403,
+      "sha256": "9bca97a9568bb9a79cbf030ffedd9f82a398417c5184a4582359fc163f66b703"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0002.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0002.parquet",
+      "bytes": 158474,
+      "sha256": "a2b386cafe897dc68aaf684e53d2d0dfa1cec74f6d6f1ce943119ce54a3e7f41"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0003.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0003.parquet",
+      "bytes": 173453,
+      "sha256": "721718955b7d2f6918001cc4b92c1b27d498219d6ad03e752f26ed9925dc1c5f"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0004.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0004.parquet",
+      "bytes": 191368,
+      "sha256": "5ede0b6f92a70e72d1f9657aacd19d7e94b404c51f9a76d1fbf06804b8ff0d10"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0005.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0005.parquet",
+      "bytes": 190318,
+      "sha256": "2e83c76ba681733fa30577b6d8546c8306ef13f4bb3e6937dc51283b4496c669"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0006.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0006.parquet",
+      "bytes": 244036,
+      "sha256": "b0981e491208b2f83aff397ff3ab46076c30275625687d93fb925895b954d3ca"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0007.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0007.parquet",
+      "bytes": 244372,
+      "sha256": "0e4311a5b789c06d53fc0a13ae01b82e45ff9bd37bded8d7b188d71941d1dfc7"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0008.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0008.parquet",
+      "bytes": 259376,
+      "sha256": "e719feb2c4706d40f94cfaf611647bafcc3b7ef03c72e1fc8dd7b5cd6d437ece"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0009.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0009.parquet",
+      "bytes": 281665,
+      "sha256": "968f2dea85fbc44a3a7d3541d5ef936156fadfac424c1800ff624e3d96970118"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0010.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0010.parquet",
+      "bytes": 299021,
+      "sha256": "0731ae8a1722ef5425b8b1a437206d8f43a453d6ec9476628cad31c1404fe76a"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0011.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0011.parquet",
+      "bytes": 313154,
+      "sha256": "34ba131c523e6fb1f9dd6b972be8ece46de6cae131136f9c3c71e8caaf9135d5"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0012.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0012.parquet",
+      "bytes": 308914,
+      "sha256": "0631dda5e31e879054352a05f4b9a7456eb66b4631dbb880ffb3f4d03f22977f"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0013.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0013.parquet",
+      "bytes": 307906,
+      "sha256": "0ee4a3656313bade1be0b549146b27676ddbae05d15e971caa3bde9c921b2c95"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0014.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0014.parquet",
+      "bytes": 50878,
+      "sha256": "e33f70fa1152f16e51c520a9e8cfd1d6b1da7045a78d221c7020189a610276fc"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0015.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0015.parquet",
+      "bytes": 309145,
+      "sha256": "ce88cbd1a771c63dbf5bd38fc28654216b2eaf99905fd356c6c69751f3db7ea9"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0016.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0016.parquet",
+      "bytes": 74981,
+      "sha256": "d339b7e7eeeb86ef28a788baf2fb93037d563500d7f999e8c3a3c77c447ba058"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0017.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0017.parquet",
+      "bytes": 301587,
+      "sha256": "13250847e7c75eb8c62cc8ab920c62dd4e4fb74739b888ef9e85797232a725d2"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0018.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0018.parquet",
+      "bytes": 89943,
+      "sha256": "4c794590ecf519abf2fe413fbf6e1f9c6a4e324e9dfb2015d0604fd3692b0122"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0019.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0019.parquet",
+      "bytes": 293163,
+      "sha256": "812ecca086069ce250e19ade43de79fed8cd3aee32eb04b024773611cec1d6f0"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0020.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0020.parquet",
+      "bytes": 113284,
+      "sha256": "d5d43a3b8afe69c4360210aeb9e1d7b45037a71690145f5584f3f3e37c425f00"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0021.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0021.parquet",
+      "bytes": 279682,
+      "sha256": "bd24d6e59a5131979d9aad8749985aade7be8ebceb7b650b63c2f9e28354691f"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0022.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0022.parquet",
+      "bytes": 128989,
+      "sha256": "52c33cfce10eaa0fe292fc7ea1db5249b70e9528067433cf0419a589dd267087"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0023.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0023.parquet",
+      "bytes": 279351,
+      "sha256": "d7fe59b18afa4edba3314e6f3b1da3e8ae1fa1bea89e4b1be711c35d8c51e04a"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0024.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0024.parquet",
+      "bytes": 137010,
+      "sha256": "ad6623a0fd1d95e7061ec2e94d407d0a1014ed438004ce7412e7d4c5a81ed491"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0025.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0025.parquet",
+      "bytes": 286560,
+      "sha256": "59808f3ad50764367379a1f0453a198a8c1d2b0e673a73104f2114ddc16f54e6"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0026.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0026.parquet",
+      "bytes": 127598,
+      "sha256": "228db88e5e8395fc6f8106998b27a8ca058990f817e34109ba839a0194094077"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0027.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0027.parquet",
+      "bytes": 282673,
+      "sha256": "ac2064feb78d142b7d2b190d2d12d8aa9c640451a9bb8002d930bbe683559e9c"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0028.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0028.parquet",
+      "bytes": 40642,
+      "sha256": "34ea3e33a00a0596c9a3708186b40c96642aa5d8dc5b46938ffd3ea9d7ca59cc"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0029.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0029.parquet",
+      "bytes": 287069,
+      "sha256": "ca75a65b5f27ca0905cdfec461f52de15038b8524bf208198d1bec4cf1f408a4"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0030.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0030.parquet",
+      "bytes": 50724,
+      "sha256": "8615ca1721d1091edfc61eff8265b820217e6c4a671ce69931f933e4cdb761d9"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0031.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0031.parquet",
+      "bytes": 287618,
+      "sha256": "2c2109f937b45509e98b6073563ac9407ff81143be29ccc682521e87e4120dc3"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0032.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0032.parquet",
+      "bytes": 63444,
+      "sha256": "b7a13ba11c86bfeac95068cb93ad145e335dd48e1afa7b795664c1ca7b416c74"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0033.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0033.parquet",
+      "bytes": 286968,
+      "sha256": "a32bfa6ef77f695ffd5bddc855e2838f80b21cff69d1026b1c73e63d26b85d59"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0034.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0034.parquet",
+      "bytes": 40377,
+      "sha256": "b75463cab913eac10c5dc00187e9530e20a8e756ad660877a1c505be10ca94ca"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0035.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0035.parquet",
+      "bytes": 272874,
+      "sha256": "f6ce6d9f62555bf6c460c580006f74b227eb05cea7726687cfdf5e59a7256328"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0036.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0036.parquet",
+      "bytes": 229117,
+      "sha256": "a0e844f3db7f6c8bfbeee822d71865585d58dc20c51941607021e07309c4cbf5"
+    },
+    {
+      "dataset": "NdeyeAidaNdour/tmdb-movies-2000-2026",
+      "url": "https://huggingface.co/datasets/NdeyeAidaNdour/tmdb-movies-2000-2026/resolve/24e218124f68ece248892cb60e8869373123fbf9/data/movies/part-0037.parquet",
+      "path": "data\\source_checks\\new_movies\\data\\movies\\part-0037.parquet",
+      "bytes": 127023,
+      "sha256": "d35c1b7860d75da518d0715e29edf86f7ab11bf42e44e06369d17b7817958acf"
+    },
+    {
+      "dataset": "titouann/letterboxd-140M-movies-ratings-2026",
+      "url": "https://huggingface.co/datasets/titouann/letterboxd-140M-movies-ratings-2026/resolve/f770a222c64dd268bcb0e1a68d0dbf86a2df6716/data/films.parquet",
+      "path": "data\\source_checks\\letterboxd\\data\\films.parquet",
+      "bytes": 51246248,
+      "sha256": "82dec9f9e932a6a1b11a1ee44b423950c31048fc0af4db336b2eabe26779bad0"
+    }
+  ]
+}

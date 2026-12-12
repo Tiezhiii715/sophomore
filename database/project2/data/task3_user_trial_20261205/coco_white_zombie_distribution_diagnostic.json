@@ -1,0 +1,76 @@
+{
+  "pair_synopsis_similarity": 0.6351773362985309,
+  "coco_other_movie_count": 9950,
+  "white_zombie_synopsis_rank_for_coco": 2845,
+  "coco_synopsis_quantiles": {
+    "0": 0.40759039917921747,
+    "0.1": 0.5416491348895517,
+    "0.25": 0.5743047235429305,
+    "0.5": 0.6087517523145629,
+    "0.75": 0.6408960516460764,
+    "0.9": 0.6688702365746583,
+    "0.95": 0.6865284149650099,
+    "0.99": 0.7179270779241637,
+    "1": 0.7823199360929776
+  },
+  "random_20000_pairs_quantiles": {
+    "0.1": 0.4906674990920502,
+    "0.25": 0.5296217472034397,
+    "0.5": 0.5708609503933999,
+    "0.75": 0.6122573991379077,
+    "0.9": 0.650034704708064,
+    "0.95": 0.672357691114403
+  },
+  "coco_top10_synopsis": [
+    {
+      "movieid": 9931,
+      "title": "Chupa",
+      "similarity": 0.7823199360929776
+    },
+    {
+      "movieid": 9272,
+      "title": "Vivo",
+      "similarity": 0.780205387697956
+    },
+    {
+      "movieid": 9453,
+      "title": "Encanto",
+      "similarity": 0.7800696830604192
+    },
+    {
+      "movieid": 799,
+      "title": "The Ten Commandments",
+      "similarity": 0.7671815265338573
+    },
+    {
+      "movieid": 1102,
+      "title": "Purple Rain",
+      "similarity": 0.7630464721771528
+    },
+    {
+      "movieid": 6168,
+      "title": "Time Out of Mind",
+      "similarity": 0.7569316819355055
+    },
+    {
+      "movieid": 3778,
+      "title": "The Navigator: A Medieval Odyssey",
+      "similarity": 0.7568636366217674
+    },
+    {
+      "movieid": 2494,
+      "title": "El inmigrante latino",
+      "similarity": 0.7565048418870857
+    },
+    {
+      "movieid": 5760,
+      "title": "The Constant Nymph",
+      "similarity": 0.7545975441090097
+    },
+    {
+      "movieid": 5320,
+      "title": "The Heart Is a Lonely Hunter",
+      "similarity": 0.7545706033042383
+    }
+  ]
+}

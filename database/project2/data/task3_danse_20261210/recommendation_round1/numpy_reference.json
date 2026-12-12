@@ -1,0 +1,95 @@
+{
+  "candidate_count": 4044,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 1906,
+      "title": "Before Midnight",
+      "year_released": 2013,
+      "score": 4.08,
+      "positive_support": 4.35,
+      "negative_penalty": 0.27
+    },
+    {
+      "rank_no": 2,
+      "movieid": 1907,
+      "title": "Before Sunset",
+      "year_released": 2004,
+      "score": 3.49,
+      "positive_support": 3.49,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 4568,
+      "title": "A Beautiful Life",
+      "year_released": 2008,
+      "score": 3.45,
+      "positive_support": 3.45,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 7006,
+      "title": "Episode",
+      "year_released": 1935,
+      "score": 3.267,
+      "positive_support": 3.357,
+      "negative_penalty": 0.09
+    },
+    {
+      "rank_no": 5,
+      "movieid": 2585,
+      "title": "Otklonenie",
+      "year_released": 1967,
+      "score": 2.93,
+      "positive_support": 2.93,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 9707,
+      "title": "Supernova",
+      "year_released": 2020,
+      "score": 2.83,
+      "positive_support": 2.83,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 10158,
+      "title": "About Fate",
+      "year_released": 2022,
+      "score": 2.73,
+      "positive_support": 2.73,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 9785,
+      "title": "Past Lives",
+      "year_released": 2023,
+      "score": 2.62,
+      "positive_support": 2.62,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 2779,
+      "title": "Brief Ecstasy",
+      "year_released": 1937,
+      "score": 2.53,
+      "positive_support": 2.81,
+      "negative_penalty": 0.28
+    },
+    {
+      "rank_no": 10,
+      "movieid": 3485,
+      "title": "La Rupture",
+      "year_released": 1970,
+      "score": 2.5,
+      "positive_support": 2.5,
+      "negative_penalty": 0.0
+    }
+  ]
+}

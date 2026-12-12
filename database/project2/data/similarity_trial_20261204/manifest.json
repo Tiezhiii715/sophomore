@@ -1,0 +1,63 @@
+{
+  "input_hash": "c4db08161883531455a365fb542fe4d4148d21dc1fd87e56ff08ed6be02c3b30",
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "max_tokens": 256,
+  "truncated_synopses": 1,
+  "snapshot_sha256": "07a3702caa364a444a8291eaecee0dc87bd0c8e4a3eaed731f1488ebfeb52b3e",
+  "features_sha256": "a2cc4f1a6d5b175fd88cd603ecd695930ba0127623fca38bf107c00900c79f4c",
+  "vector_sha256": "29b00eb8d4ea77cb45416fb7c76fe873432fb23be9e64d0459144ee634a34ca8",
+  "movies": 9951,
+  "dimensions": 384,
+  "genre_dimensions": 19,
+  "weights": {
+    "synopsis": 0.8,
+    "genres": 0.17,
+    "directors": 0.03
+  },
+  "targets": [
+    {
+      "movieid": 969,
+      "title": "Interstellar",
+      "year": 2014,
+      "top10_overlap_with_synopsis_only": 6
+    },
+    {
+      "movieid": 1037,
+      "title": "Inception",
+      "year": 2010,
+      "top10_overlap_with_synopsis_only": 1
+    },
+    {
+      "movieid": 10191,
+      "title": "流浪地球2",
+      "year": 2023,
+      "top10_overlap_with_synopsis_only": 5
+    },
+    {
+      "movieid": 10414,
+      "title": "哪吒之魔童闹海",
+      "year": 2025,
+      "top10_overlap_with_synopsis_only": 4
+    },
+    {
+      "movieid": 7514,
+      "title": "Coco",
+      "year": 2017,
+      "top10_overlap_with_synopsis_only": 6
+    },
+    {
+      "movieid": 10642,
+      "title": "热辣滚烫",
+      "year": 2024,
+      "top10_overlap_with_synopsis_only": 4
+    }
+  ],
+  "normalization": "L2 per block; cosine similarity in each block",
+  "genre_encoding": "19 binary indicators, not IDF weighted",
+  "tie_breaking": "total DESC, synopsis DESC, movieid ASC",
+  "unit_norm_min": 0.9999998809370474,
+  "unit_norm_max": 1.0000001382458001,
+  "elapsed_seconds": 101.59,
+  "numpy_reference_verified": true
+}

@@ -1,0 +1,730 @@
+{
+  "report_status": "Task 1 and 2 consolidated into report.md on 2026-12-05 at user request; Task 3/4 bodies preserved for later work.",
+  "verified_changes": {
+    "genre_ids": "1-19, alphabetical by genre name; next identity value 20",
+    "movie_genre_links_preserved": 3967,
+    "country_storage": "Only existing movies.country retained; full-country linking table removed; representative values unchanged.",
+    "old_descriptions_copied": 8451,
+    "old_tmdb_ids_added": 8451,
+    "old_imdb_ids_added": 8443,
+    "old_movies_without_description": 0,
+    "external_id_rows": 19893,
+    "old_movies_retained": 8451,
+    "original_movies_excluded": 753,
+    "current_total_movies": 9951,
+    "movie_feedback": {
+      "created_by_user": true,
+      "live_verified_on": "2026-12-04",
+      "columns": [
+        "memberid integer NOT NULL",
+        "movieid integer NOT NULL",
+        "liked boolean NOT NULL"
+      ],
+      "primary_key": [
+        "memberid",
+        "movieid"
+      ],
+      "foreign_keys": [
+        "memberid -> forum_members.memberid",
+        "movieid -> movies.movieid"
+      ],
+      "rows": 0
+    },
+    "old_movies_with_genres": 8451,
+    "old_movies_with_directors": 8451,
+    "old_movies_with_cast": 8449,
+    "current_total_people": 22359,
+    "current_total_credits": 55703,
+    "current_movie_genre_links": 23835
+  },
+  "pending_review": {
+    "ass4_conflicting_tmdb_groups": 9,
+    "affected_original_movie_records": 18,
+    "unmatched_ass4_original_movies": 735,
+    "note": "The complete 753-row unresolved/conflict set was excluded from project2 by user authorization on 2026-12-03. Historical matching conflicts remain documented; no changes to Assignment 4."
+  },
+  "backups": [
+    "p2_original_20261203",
+    "p2_before_adjust20261203",
+    "p2_before_exclude753_20261203",
+    "p2_before_enrich20261204",
+    "p2_before_people_dedup20261204"
+  ],
+  "evidence": "data/adjustment_verification.json",
+  "current_state_evidence": "data/people_dedup_verification_20261204.json",
+  "agreed_exclusion_wording": "核对过程中发现，原始数据存在个别不同版本信息混合等错误。另有753条旧电影记录尚未获得充分、无冲突的外部身份确认：525条匹配证据不足，201条未找到符合匹配规则且有简介的候选，9条存在多个候选，18条涉及外部编号配对冲突。为控制整体数据质量，本项目将这753条记录及其电影别名、演职员关联从工作库中删除，并保留删除前备份。最终使用8451部旧电影和1500部新增电影，共9951部。",
+  "exclusion_notes": "data/753部旧电影排除说明.txt",
+  "latest_schema_audit": {
+    "evidence": "data/current_tables_audit_20261204.json",
+    "readable_checklist": "data/当前数据库检查清单_20261204.txt",
+    "public_tables": 21,
+    "foreign_keys_checked": 22,
+    "invalid_fk_references": 0,
+    "old_movies_without_genres": 8451,
+    "old_movies_without_directors": 816,
+    "old_movies_without_actors": 277,
+    "zero_runtime_old": 203,
+    "zero_runtime_new": 1,
+    "missing_runtime_old": 77,
+    "same_display_name_groups": 169,
+    "changes_made_to_database": false
+  },
+  "old_movie_enrichment": {
+    "executed": true,
+    "evidence": "data/complete_enrichment_verification_20261204.json",
+    "notes": "data/旧电影资料补充结果_20261204.txt",
+    "remaining_cast_movies": [
+      2498,
+      2601
+    ],
+    "existing_person_identity_review_cases": 188,
+    "existing_person_merges_performed": 0,
+    "review_list": "data/人员身份复核清单_20261204.txt"
+  },
+  "people_deduplication": {
+    "executed": true,
+    "evidence": "data/people_dedup_verification_20261204.json",
+    "notes": "data/人员去重执行结果_20261204.txt",
+    "verified_groups": 190,
+    "deleted_imported_duplicates": 184,
+    "deleted_original_duplicates": 11,
+    "all_external_ids_preserved": true,
+    "all_canonical_relationship_sets_preserved": true,
+    "same_display_name_groups_remaining": 21,
+    "unmerged_name_collision_review_cases": 19,
+    "scope": "Delete confirmed duplicate identities only; preserve homonyms and unresolved cases. No claim of independent identification of every person."
+  },
+  "task2_decisions": {
+    "confirmed_on": "2026-12-04",
+    "scope": "Synopsis and genre content similarity, with a small shared-director style signal.",
+    "excluded_from_similarity": [
+      "actors",
+      "country",
+      "release_year",
+      "runtime"
+    ],
+    "actor_related_works": "Discuss separately for personalized recommendation in Task 3.",
+    "fusion_method_and_weights": "Initial weights agreed in discussion: synopsis 80%, genres 17%, directors 3%.",
+    "implementation_status": "Trial executed in isolated schema for all 9951 films, six SQL-ranked top-10 examples.",
+    "weights": {
+      "synopsis": 0.8,
+      "genres": 0.17,
+      "directors": 0.03
+    },
+    "weight_status": "User approved Jina 768d with 91/4/5; active default query adopted; old MiniLM 384d and 80/17/3 query backed up.",
+    "synopsis_metric": "Cosine similarity of normalized all-MiniLM-L6-v2 embeddings.",
+    "genre_metric": "Cosine similarity of normalized 19-dimensional genre indicator vectors; frequency weighting was discussed but not adopted.",
+    "director_metric": "Cosine similarity of director indicator vectors; shared director count divided by sqrt(product of director counts).",
+    "fusion": "Weighted sum of component cosine scores, equivalent to concatenating unit vectors scaled by square roots of component weights.",
+    "trained_candidate_weights": {
+      "synopsis": 0.73,
+      "genres": 0.18,
+      "directors": 0.09
+    }
+  },
+  "task2_trial": {
+    "executed": true,
+    "schema": "p2_similarity_trial20261204",
+    "evidence": "data/similarity_trial_20261204/verification.json",
+    "results": "data/相似度试算结果_20261204.txt",
+    "model_manifest": "data/similarity_trial_20261204/manifest.json",
+    "sql": "sql/28_run_similarity_trial.sql",
+    "observations": "Mixed qualitative results; Coco poor and genre weighting strongly changes Inception ranking. No weight change applied.",
+    "public_data_unchanged": true,
+    "feature_rows": 9951,
+    "sql_ranked_examples": 6
+  },
+  "weight_search_50": {
+    "status": "Completed and frozen; ten user-supplied validation movies pending.",
+    "training_query_count": 50,
+    "training_list": "data/weight_search_50_20261204/50部调参电影.csv",
+    "reference_label_assessor": "Assistant semantic review of synopses, not user ratings.",
+    "held_out_source": "User supplies ten additional movies after weights are frozen.",
+    "user_constraint": "Show the method and list before proceeding with annotation or tuning.",
+    "reference_judgment_count": 300,
+    "weight_settings_searched": 506,
+    "selected_weights": {
+      "synopsis": 0.66,
+      "genres": 0.26,
+      "directors": 0.08
+    },
+    "evidence": "data/weight_search_50_20261204/training_verification.json",
+    "training_result": "data/weight_search_50_20261204/training_result.json",
+    "readable_results": "data/50部电影调参结果_20261204.txt",
+    "reference_judgments": "data/weight_search_50_20261204/300条参考评分.csv",
+    "caveat": "Small training gain, with 15 queries improved and 10 worsened; internal leave-one-out below baseline. Await unseen validation.",
+    "database_default_weights_changed": false
+  },
+  "weight_search_100": {
+    "status": "Completed and frozen; user supplies ten unseen validation movies next.",
+    "training_queries": 100,
+    "reference_judgments": 600,
+    "grid_settings": 506,
+    "selected_weights": {
+      "synopsis": 0.73,
+      "genres": 0.18,
+      "directors": 0.09
+    },
+    "same_100_query_metric_comparison": {
+      "original": 0.8323942911365783,
+      "selected_on_50": 0.8434689794577883,
+      "selected_on_100": 0.8486847695820272
+    },
+    "first_50_labels_preserved": true,
+    "evidence": "data/weight_search_100_20261205/training_verification.json",
+    "readable_results": "data/100部电影调参结果_20261205.txt",
+    "training_list": "data/weight_search_100_20261205/100部调参电影.csv",
+    "caveat": "Training optimum only; small gain and weaker leave-one-query-out than baseline. No external validation yet.",
+    "database_default_weights_changed": false
+  },
+  "validation_five_movies": {
+    "status": "Five user-provided unseen queries executed in PostgreSQL and saved.",
+    "target_movieids": [
+      9271,
+      9399,
+      9611,
+      10667,
+      252
+    ],
+    "weights": {
+      "genres": 0.18,
+      "synopsis": 0.73,
+      "directors": 0.09
+    },
+    "ranked_rows": 50,
+    "evidence": "data/validation_5_20261205/verification.json",
+    "results": "data/五部电影相似度测试_20261205.txt",
+    "csv": "data/validation_5_20261205/五部电影_前十相似结果.csv",
+    "reference_lookup": "data/validation_5_20261205/reference_lookup.json",
+    "retuned_on_validation": false,
+    "observations": "Mixed results; poor semantic matches in Black Dog and We Feed the World.",
+    "screenshot": "evidence/06_five_movie_validation_query.jpg",
+    "original_weight_comparison": {
+      "evidence": "data/validation_5_20261205/original_vs_frozen_comparison.json",
+      "top10_candidate_overlap": [
+        9,
+        10,
+        10,
+        10,
+        10
+      ],
+      "top1_unchanged_count": 4,
+      "all_five_top10_have_zero_shared_director": true,
+      "assessment": "No demonstrated clear improvement over original weights on these five queries; weak content matches remain. No retuning applied."
+    }
+  },
+  "task2_jina_embeddings": {
+    "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+    "revision": "a75863a1a1ada69eda80f20ae26b5f40b4a823bc",
+    "movies": 9951,
+    "dimensions": 768,
+    "column": "p2_similarity_trial20261204.features.embedding_jina",
+    "old_vectors_preserved": true,
+    "prompt": "Document: ",
+    "pooling": "last-token",
+    "normalization": "L2",
+    "truncated_synopses": 0,
+    "main_report_unchanged": true,
+    "verification": "data/jina_vectors_20261205/verification.json",
+    "model_comparison_status": "Not evaluated yet; no claim of improved movie retrieval.",
+    "existing_similarity_function_and_weights_unchanged": true,
+    "screenshot": "evidence/07_jina_vectors_20261205.jpg"
+  },
+  "task2_model_comparison_100": {
+    "queries": 100,
+    "fixed_labeled_pairs": 600,
+    "models": {
+      "minilm": {
+        "ndcg_at_5": 0.8486847695820272,
+        "precision_at_3_judged": 0.73,
+        "pairwise_accuracy": 0.683500777000777
+      },
+      "jina": {
+        "ndcg_at_5": 0.868746840615869,
+        "precision_at_3_judged": 0.7866666666666667,
+        "pairwise_accuracy": 0.7446078088578088
+      }
+    },
+    "weights": {
+      "synopsis": 0.73,
+      "genres": 0.18,
+      "directors": 0.09
+    },
+    "weights_retuned": false,
+    "improved": 53,
+    "same": 17,
+    "worsened": 30,
+    "evaluation_scope": "NDCG@5 within each original fixed six-candidate pool.",
+    "limitations": [
+      "Queries were used for previous weight tuning; this is a reuse comparison, not unseen validation.",
+      "Labels were supplied by the assistant and candidates were sampled with MiniLM; this is not independent human ground truth.",
+      "Full-catalog top tens contain unjudged candidates, so fixed-pool NDCG is not full-catalog accuracy.",
+      "Raw cosine and weighted score scales differ between models; higher cross-model scores do not prove higher quality."
+    ],
+    "verification": "data/model_comparison_100_20261205/verification.json",
+    "side_by_side": "data/MiniLM_Jina_100部并排对照_20261205.html",
+    "readable_text": "data/MiniLM_Jina_100部并排对照_20261205.txt",
+    "assessment": "Jina improves average ranking on the frozen six-candidate pools; not proof of full-catalog recommendation accuracy.",
+    "ui_verification": "data/model_comparison_100_20261205/report_ui_verification.json",
+    "screenshot": "evidence/08_model_comparison_100_20261205.png"
+  },
+  "workflow_preferences": {
+    "no_unrequested_webpages": "Keep the existing comparison page; do not create further websites/HTML displays without explicit instructions."
+  },
+  "jina_weight_search_100": {
+    "frozen_at": "2026-12-05T11:26:02.979744+08:00",
+    "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+    "training_queries": 100,
+    "frozen_judgments": 600,
+    "grid_settings": 5151,
+    "search_range": "All nonnegative integer-percent triples summing to 100%; also report the original restricted 506-setting grid.",
+    "tie_breaking": "NDCG@5 DESC; pairwise accuracy DESC; L1 distance to 73/18/9 ASC; synopsis weight DESC; director weight ASC.",
+    "baseline": {
+      "weights": {
+        "synopsis": 0.73,
+        "genres": 0.18,
+        "directors": 0.09
+      },
+      "mean_ndcg_at_5": 0.868746840615869,
+      "mean_precision_at_3_in_judged_pool": 0.7866666666666667,
+      "mean_pairwise_accuracy": 0.7446078088578088
+    },
+    "selected": {
+      "weights": {
+        "synopsis": 0.91,
+        "genres": 0.04,
+        "directors": 0.05
+      },
+      "mean_ndcg_at_5": 0.8928065035011763,
+      "mean_precision_at_3_in_judged_pool": 0.7766666666666666,
+      "mean_pairwise_accuracy": 0.7648201243201244
+    },
+    "same_restricted_grid_best": {
+      "weights": {
+        "synopsis": 0.91,
+        "genres": 0.04,
+        "directors": 0.05
+      },
+      "mean_ndcg_at_5": 0.8928065035011763,
+      "mean_precision_at_3_in_judged_pool": 0.7766666666666666,
+      "mean_pairwise_accuracy": 0.7648201243201244
+    },
+    "synopsis_only": {
+      "weights": {
+        "synopsis": 1.0,
+        "genres": 0.0,
+        "directors": 0.0
+      },
+      "mean_ndcg_at_5": 0.8626914901394058,
+      "mean_precision_at_3_in_judged_pool": 0.7366666666666667,
+      "mean_pairwise_accuracy": 0.7133451825951828
+    },
+    "training_ndcg_gain": 0.024059662885307285,
+    "queries_improved": 43,
+    "queries_unchanged": 18,
+    "queries_worsened": 39,
+    "leave_one_query_out_mean_ndcg_at_5": 0.8886008305986094,
+    "restricted_leave_one_query_out_mean_ndcg_at_5": 0.8886008305986094,
+    "fixed_baseline_mean_ndcg_at_5": 0.868746840615869,
+    "leave_one_query_out_weight_frequencies": {
+      "91/4/5": 97,
+      "90/5/5": 2,
+      "90/4/6": 1
+    },
+    "best_primary_metric_tie_count": 1,
+    "grid_settings_within_0_001_of_best": 2,
+    "original_labels_unchanged": true,
+    "database_default_weights_changed": false,
+    "independent_sklearn_verification": true,
+    "limitations": [
+      "Only the original six judged candidates per query are ranked; this is not full-catalog accuracy.",
+      "Reference judgments were made by the assistant and sampled using the old model.",
+      "Leave-one-query-out is an internal stability check; all 100 films have already been reused for model comparison.",
+      "The best weights are specific to these labels and the integer-percent grid; no universal optimum is claimed."
+    ],
+    "evidence": "data/jina_weight_search_100_20261205/training_result.json",
+    "adoption_status": "User approved and default database query updated."
+  },
+  "task2_active_similarity_settings": {
+    "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+    "dimensions": 768,
+    "weights": {
+      "genres": 0.04,
+      "synopsis": 0.91,
+      "directors": 0.05
+    },
+    "default_function": "p2_similarity_trial20261204.similar_movies",
+    "original_function_preserved_as": "p2_similarity_trial20261204.similar_movies_minilm_80_17_3",
+    "adopted_at": "2026-12-05T03:30:02.099134+00:00",
+    "user_approved": true,
+    "verification": "data/jina_weight_search_100_20261205/adoption/verification.json"
+  },
+  "report_task12_revision": {
+    "report": "report.md",
+    "backup": "data/report_backups/report_before_task12_20261205.md",
+    "verification": "data/report_revision_20261205_verification.json",
+    "topics": [
+      "data identity and deduplication",
+      "final schema and columns",
+      "keys and FDs with normalization scope",
+      "model-versus-weight controlled comparisons",
+      "final Jina 91/4/5 query",
+      "metric scope, examples, limitations, reproduction"
+    ],
+    "database_changed": false,
+    "website_created": false,
+    "pdf_created": false
+  },
+  "task3_aspect_scoring_20261206": {
+    "status": "implemented_and_verified; report body not yet updated",
+    "settings_file": "data/task3_active_recommendation_settings.json",
+    "user11_preferences": "21 Overall rows: 9 positive, 12 negative; awaiting actual aspect choices",
+    "parent_feedback_preserved": true,
+    "aspect_signs_independent": true,
+    "person_weight": 0.7,
+    "aggregation": "independent signed sum, no per-choice or group-size averaging",
+    "verification_checks": 14,
+    "tested_aspects": 5,
+    "synthetic_test_data_rolled_back": true
+  },
+  "task3_user_aspects_applied_20261206": {
+    "memberid": 11,
+    "rated_films": 20,
+    "specific_choices": 28,
+    "content_choices": 14,
+    "genre_choices": 12,
+    "director_choices": 1,
+    "named_actor_choices": 1,
+    "actor_peopleid": 13396,
+    "actor_name": "沈腾",
+    "removed_only_feedback_movieid": 2921,
+    "removed_catalog_movie": false,
+    "added_credit": {
+      "movieid": 7369,
+      "peopleid": 13396,
+      "credited_as": "A",
+      "source_tmdb_movie": 362682,
+      "source_tmdb_person": 1519026
+    },
+    "new_people_rows": 0,
+    "current_total_credits": 55704,
+    "result_path": "data/task3_user_aspect_input_20261206/recommendation_result.json",
+    "scored_candidates": 1904,
+    "verification": {
+      "top10_and_scores_match_numpy": true,
+      "all_individual_contributions_match": true,
+      "verified_contributions": 3934,
+      "already_rated_films_excluded": true,
+      "input_28_rows_match": true
+    },
+    "recommendation_quality": "user judgment pending"
+  },
+  "task3_mcr_20261206": {
+    "memberid": 12,
+    "ratings": 8,
+    "choices": 12,
+    "all_positive": true,
+    "unmentioned_22_unrated": true,
+    "conflict_interpretation": "6genre/11content scored; original overall likes retained, not counted twice",
+    "movie_added": 10705,
+    "movie_title": "流浪地球",
+    "movie_year": 2019,
+    "old_movie_count": 9951,
+    "current_movie_count": 9952,
+    "new_people": 2,
+    "existing_people_reused": 4,
+    "cast_scope": "five leading source cast members and director",
+    "both_vector_dimensions": [
+      384,
+      768
+    ],
+    "original_vectors_preserved": true,
+    "other_user_preferences_preserved": true,
+    "current_people": 22361,
+    "current_credits": 55710,
+    "current_movie_genre_links": 23838,
+    "current_external_movie_ids": 19895,
+    "recommendation_candidates": 1565,
+    "verification": {
+      "top10_and_scores_match_numpy": true,
+      "all_contributions_match": true,
+      "verified_contributions": 2299,
+      "unmentioned_movies_not_marked_disliked": true,
+      "catalog_movies": 9952
+    },
+    "result_file": "data/task3_mcr_20261206/recommendation_result.json",
+    "quality_evaluation": "awaiting user judgment"
+  },
+  "task3_mcr_anticipated_evaluation_20261206": {
+    "basis": "mcr read film introductions and estimated likely enjoyment; no post-viewing validation",
+    "count": 10,
+    "mean": 7.6,
+    "scores_9": 5,
+    "scores_7": 3,
+    "scores_5": 2,
+    "binary_feedback_not_changed": true,
+    "artifact": "data/task3_mcr_20261206/anticipated_liking_evaluation.json",
+    "scale": "assumed10-point, user did not explicitly state range"
+  },
+  "task3_yjx_20261206": {
+    "user": "yjx",
+    "memberid": 13,
+    "rated_movies": 14,
+    "positive_movies": 12,
+    "negative_movies": 2,
+    "specific_choices": 39,
+    "negative_choices": 3,
+    "approved_additions": [
+      "你的名字。2016",
+      "简爱1996（夏洛特·甘斯布）",
+      "情书1995",
+      "奇迹男孩2017"
+    ],
+    "confirmed_monkey_king": "2014真人版；复用movieid9130",
+    "new_people": 8,
+    "reused_people": 16,
+    "catalog_movies": 9956,
+    "both_vectors_complete": true,
+    "old_movies_and_vectors_unchanged": true,
+    "other_users_preferences_unchanged": true,
+    "verification": {
+      "top10_and_scores_match_numpy": true,
+      "all_contributions_match": true,
+      "verified_contributions": 6598,
+      "other_users_unchanged": true,
+      "rated_movies_excluded": true,
+      "catalog_movies": 9956
+    },
+    "result_file": "task3_yjx_20261206/recommendation_result.json",
+    "evaluation": "Awaiting yjx feedback; do not claim satisfaction from the computed ranking.",
+    "latest_result_file": "task3_yjx_20261206/without_drama/recommendation_result.json"
+  },
+  "task3_exclude_drama_20261206": {
+    "reason": "User explicitly excluded overly broad Drama label from genre scoring after inspecting yjx recommendations.",
+    "genreid": 7,
+    "scope": [
+      "active Jina overall similarity genre component",
+      "aspect-specific genre recommendation"
+    ],
+    "handling": "Remove from both sets before cosine; empty sets get 0; no fallback Drama vote. Original metadata, vectors and preferences retained.",
+    "historical_minilm_baseline_unchanged": true,
+    "previous_model_tuning_metrics": "Historical results before Drama exclusion; not remeasured and must not be presented as validation of this change.",
+    "yjx_memberid": 13,
+    "new_result": "task3_yjx_20261206/without_drama/recommendation_result.json",
+    "verification": {
+      "top10_and_scores_match_numpy": true,
+      "all_contributions_match": true,
+      "verified_contributions": 5183,
+      "other_users_unchanged": true,
+      "rated_movies_excluded": true,
+      "catalog_movies": 9956
+    },
+    "rule_verification": "task3_yjx_20261206/without_drama/rule_verification.json",
+    "candidate_count": 3211,
+    "quality_evaluation": "Awaiting feedback on changed recommendations; arithmetic verification is not evidence of preference quality."
+  },
+  "task3_yjx_additional_20261206": {
+    "memberid": 13,
+    "requested_movies": 16,
+    "new_overall_likes": 15,
+    "existing_movie_skipped": "死亡诗社（5951）；保留原有四项具体偏好",
+    "current_rated_movies": 29,
+    "positive_movies": 27,
+    "negative_movies": 2,
+    "choice_count": 54,
+    "new_catalog_movies": 8,
+    "catalog_movies": 9964,
+    "new_people": 13,
+    "reused_people": 34,
+    "old_movies_and_vectors_unchanged": true,
+    "existing_yjx_preferences_unchanged": true,
+    "other_users_unchanged": true,
+    "current_profile": "task3_yjx_additional_20261206/current_profile.json",
+    "verification_file": "task3_yjx_additional_20261206/saved_preferences.json",
+    "recommendations": "Not rerun; user requested additional preferences only.",
+    "person_review_notes": "Reuse source-credit-confirmed variants; no existing people were merged/deleted. Ma Sichun preexisting variants retained; Anthony Edwards actor and basketball player kept distinct."
+  },
+  "task3_yjx_after_additional_likes_recommendation_20261206": {
+    "memberid": 13,
+    "rated_movies": 29,
+    "choices": 54,
+    "catalog_movies": 9964,
+    "candidate_count": 3881,
+    "contributions": 6661,
+    "excluded_genre": "Drama",
+    "top10_exactly_match_numpy": true,
+    "float_precision_note": "Top10 and all final Top10 scores match float64 reference exactly; two non-Top10 neighboring candidates exchange ranks under pgvector float32 cosine (reference difference 5.22e-8). All other contributions exact; near-tie exchange validated within 1e-6.",
+    "result": "task3_yjx_additional_20261206/recommendation_round2/recommendation_result.json",
+    "evaluation": "Awaiting user feedback; ranking calculation is not a satisfaction result."
+  },
+  "task3_user11_survey_20261206": {
+    "survey_movies": 22,
+    "survey_positive_movies": 14,
+    "survey_negative_movies": 8,
+    "survey_choices": 27,
+    "aspect_counts": {
+      "1": 6,
+      "5": 12,
+      "2": 6,
+      "4": 3
+    },
+    "new_rated_movies": 15,
+    "updated_existing_movies": 7,
+    "retained_old_movies": 13,
+    "current_total_movies": 35,
+    "current_positive_movies": 20,
+    "current_negative_movies": 15,
+    "current_choices": 47,
+    "new_catalog_movies": 2,
+    "catalog_movies": 9966,
+    "exact_deletion_approved": {
+      "scope": {
+        "reasonid": 44,
+        "memberid": 11,
+        "movieid": 1430,
+        "old_aspectid": 2,
+        "reason": "Replace two old specific likes with the newly specified single Overall like; retain reason15 as Overall."
+      },
+      "user_reply": "允许，按这次调查更新",
+      "confirmed": true
+    },
+    "other_users_unchanged": true,
+    "unmentioned_preferences_unchanged": true,
+    "recommendation_verification": {
+      "top10_and_scores_match_numpy": true,
+      "all_contributions_match": true,
+      "all_contributions_match_with_float_tolerance": true,
+      "numeric_tie_adjustments": [],
+      "verified_contributions": 8624,
+      "read_only_run": true,
+      "rated_movies_excluded": true,
+      "catalog_movies": 9966
+    },
+    "recommendation_result": "recommendation_trial/recommendation_result.json"
+  },
+  "task3_user11_genre_multiplier_0_1_trial_20261206": {
+    "memberid": 11,
+    "scope": "Only independent aspectid2 contributions multiplied by0.1, both signs. Overall91/4/5 unchanged; Drama still excluded.",
+    "status": "local_counterfactual_only_not_installed",
+    "result_file": "task3_user11_survey_20261206/recommendation_trial/genre_multiplier_0_1.json",
+    "verification": {
+      "top10_scores_match_decimal_rescaling": true,
+      "both_positive_and_negative_genre_votes_scaled": true,
+      "overall_weights_unchanged": true,
+      "database_unchanged": true
+    },
+    "comparison": {
+      "top10_overlap": 8,
+      "first_four_unchanged": true
+    },
+    "user_quality_evaluation": "Awaiting feedback."
+  },
+  "task3_mcr_genre_multiplier_0_1_trial_20261206": {
+    "result_file": "project2\\data\\task3_mcr_20261206\\genre_0_1_trial\\recommendation_result.json",
+    "comparison_file": "project2\\data\\task3_mcr_20261206\\genre_0_1_trial\\comparison.json",
+    "verified_contributions": 2529,
+    "candidates": 1710,
+    "top10_exact_numpy_match": true,
+    "same_catalog_top10_overlap": 4,
+    "historical_top10_overlap": 2,
+    "status": "local_trial_not_adopted",
+    "interpretation": "Genre lowering shifts ranking toward science fiction and Star Wars sequels; quality requires new user feedback. No new overall evaluation score inferred."
+  },
+  "task3_mcr_genre_multiplier_0_4_trial_20261206": {
+    "result_file": "project2\\data\\task3_mcr_20261206\\genre_0_4_trial\\recommendation_result.json",
+    "comparison_file": "project2\\data\\task3_mcr_20261206\\genre_0_4_trial\\comparison.json",
+    "verification": "2529 contributions and top10 independently matched",
+    "trial_only": true,
+    "top10_overlap_with_0_1": 10,
+    "observation": "Only ranking order changed. First three became Star Wars sequels; higher genre weight also benefits science fiction and does not guarantee romance coverage.",
+    "feedback_for_0_1": "感觉还行，也喜欢爱情相关但推荐里没有。"
+  },
+  "task3_mcr_genre_multiplier_0_5_trial_20261210": {
+    "result_file": "project2\\data\\task3_mcr_20261206\\genre_0_5_trial\\recommendation_result.json",
+    "comparison_file": "project2\\data\\task3_mcr_20261206\\genre_0_5_trial\\comparison.json",
+    "verified_contributions": 2529,
+    "candidate_count": 1710,
+    "top10_overlap_with_0_4": 9,
+    "status": "trial_only_persistent_rules_unchanged"
+  },
+  "task3_user11_genre_multiplier_0_5_trial_20261210": {
+    "result_file": "project2\\data\\task3_user11_survey_20261206\\recommendation_trial\\genre_0_5_trial\\recommendation_result.json",
+    "comparison_file": "project2\\data\\task3_user11_survey_20261206\\recommendation_trial\\genre_0_5_trial\\comparison.json",
+    "verified_contributions": 8624,
+    "candidate_count": 3145,
+    "top10_overlap_with_0_1": 4,
+    "status": "trial_only_persistent_rules_unchanged",
+    "observation": "Relationship-focused titles again occupy many top positions. Bridesmaids gains 0.5 from each of two independent genre preferences, on top of 1.89 Overall support."
+  },
+  "task3_user11_genre_multiplier_0_4_trial_20261210": {
+    "result_file": "project2\\data\\task3_user11_survey_20261206\\recommendation_trial\\genre_0_4_trial\\recommendation_result.json",
+    "comparison_file": "project2\\data\\task3_user11_survey_20261206\\recommendation_trial\\genre_0_4_trial\\comparison.json",
+    "verified_contributions": 8624,
+    "candidate_count": 3145,
+    "top10_overlap_with_0_5": 10,
+    "status": "trial_only_persistent_rules_unchanged",
+    "observation": "Same ten titles as multiplier0.5; Wolfs moves from third to first, Bridesmaids and Love Me Tonight each move down one. Relationship-focused selection remains."
+  },
+  "task3_user11_genre_multiplier_0_2_trial_20261210": {
+    "result_file": "project2\\data\\task3_user11_survey_20261206\\recommendation_trial\\genre_0_2_trial\\recommendation_result.json",
+    "comparison_file": "project2\\data\\task3_user11_survey_20261206\\recommendation_trial\\genre_0_2_trial\\comparison.json",
+    "verified_contributions": 8624,
+    "candidate_count": 3145,
+    "top10_overlap_with_0_4": 6,
+    "top10_overlap_with_0_1": 8,
+    "status": "trial_only_persistent_rules_unchanged"
+  },
+  "task3_adopt_genre_multiplier_0_1_20261210": {
+    "user_decision": "还是用0.1的吧",
+    "status": "applied_and_verified",
+    "genre_independent_multiplier": 0.1,
+    "scope": "Positive and negative independent genre contributions only; Overall remains 91/4/5; person contribution remains 0.7.",
+    "rationale": "Reduce amplification caused by coarse genre combinations after trials with users11/12; user selected 0.1. No claim of globally optimal coefficient.",
+    "verification_file": "task3_genre_0_1_adopted_20261210/database_verification.json",
+    "checked_contributions": 17815,
+    "independent_verification_users": [
+      11,
+      12,
+      13
+    ],
+    "preferences_unchanged": true,
+    "report_edited": false
+  },
+  "task3_danse_profile_20261210": {
+    "memberid": 14,
+    "ratings": 18,
+    "choices": 59,
+    "positive_movies": 13,
+    "negative_movies": 5,
+    "positive_choices": 48,
+    "negative_choices": 11,
+    "new_movies": 5,
+    "new_people": 12,
+    "reused_people": 13,
+    "movie_feature_count": 9971,
+    "specific_preferences_only_scored": true,
+    "no_neutral_votes_inserted": true,
+    "repeated_dislike_not_amplified": true,
+    "other_users_unchanged": true,
+    "verification_file": "task3_danse_20261210/movie_import_verification.json"
+  },
+  "task3_danse_recommendation_round1_20261210": {
+    "memberid": 14,
+    "result_file": "task3_danse_20261210/recommendation_round1/recommendation_result.json",
+    "ratings": 18,
+    "choices": 59,
+    "candidate_count": 4044,
+    "contributions": 10135,
+    "genre_multiplier": 0.1,
+    "sql_and_numpy_match": true,
+    "distinct_unrated_top10": true,
+    "user_evaluation": {
+      "qualitative": "还行",
+      "scope": "whole list",
+      "numeric_rating": null,
+      "individual_movie_labels": null
+    },
+    "observation": "Before Midnight and Before Sunset lead due to content support plus Before Sunrise director and Julie Delpy actor preferences; several other results receive cumulative content and genre support.",
+    "qualitative_assessment_file": "task3_danse_20261210/recommendation_round1/qualitative_assessment.json"
+  }
+}

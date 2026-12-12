@@ -1,0 +1,131 @@
+{
+  "user_name": "mcr",
+  "status": "pending live database check",
+  "movies": [
+    {
+      "sample_no": 2,
+      "chinese_title": "泰坦尼克号",
+      "year": 1997,
+      "tmdb_id": "597",
+      "movieid": 100,
+      "database_title": "Titanic",
+      "liked": true,
+      "aspects": [
+        "题材"
+      ]
+    },
+    {
+      "sample_no": 5,
+      "chinese_title": "龙猫",
+      "year": 1988,
+      "tmdb_id": "8392",
+      "movieid": 1495,
+      "database_title": "Tonari no Totoro",
+      "liked": true,
+      "aspects": [
+        "整体"
+      ]
+    },
+    {
+      "sample_no": 6,
+      "chinese_title": "机器人总动员",
+      "year": 2008,
+      "tmdb_id": "10681",
+      "movieid": 1294,
+      "database_title": "WALL-E",
+      "liked": true,
+      "aspects": [
+        "题材"
+      ]
+    },
+    {
+      "sample_no": 9,
+      "chinese_title": "乱世佳人",
+      "year": 1939,
+      "tmdb_id": "770",
+      "movieid": 239,
+      "database_title": "Gone With The Wind",
+      "liked": true,
+      "aspects": [
+        "演员",
+        "题材"
+      ]
+    },
+    {
+      "sample_no": 11,
+      "chinese_title": "摔跤吧！爸爸",
+      "year": 2016,
+      "tmdb_id": "360814",
+      "movieid": 5774,
+      "database_title": "Dangal",
+      "liked": true,
+      "aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 15,
+      "chinese_title": "星球大战",
+      "year": 1977,
+      "tmdb_id": "11",
+      "movieid": 95,
+      "database_title": "Star Wars",
+      "liked": true,
+      "aspects": [
+        "演员",
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 21,
+      "chinese_title": "流浪地球",
+      "year": 2019,
+      "tmdb_id": "535167",
+      "movieid": null,
+      "database_title": null,
+      "liked": true,
+      "aspects": [
+        "内容",
+        "题材"
+      ]
+    },
+    {
+      "sample_no": 22,
+      "chinese_title": "寻梦环游记",
+      "year": 2017,
+      "tmdb_id": "354912",
+      "movieid": 7514,
+      "database_title": "Coco",
+      "liked": true,
+      "aspects": [
+        "内容",
+        "题材"
+      ]
+    }
+  ],
+  "interpretation": "Overall attitude remains liked in movie_feedback; for samples6 and11 only the specific aspect is scored, avoiding double counting.",
+  "unmentioned_samples": [
+    1,
+    3,
+    4,
+    7,
+    8,
+    10,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ]
+}

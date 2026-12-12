@@ -1,0 +1,102 @@
+[
+  {
+    "rank_no": 1,
+    "movieid": 1481,
+    "title": "White Zombie",
+    "year": 1932,
+    "tmdb_id": "26860",
+    "score": -0.9046150676710711,
+    "positive_support": 4.7945654670136335,
+    "negative_penalty": 5.699180534684705
+  },
+  {
+    "rank_no": 2,
+    "movieid": 9333,
+    "title": "Turning Red",
+    "year": 2022,
+    "tmdb_id": "508947",
+    "score": -0.9085805966642827,
+    "positive_support": 4.60587864953458,
+    "negative_penalty": 5.514459246198862
+  },
+  {
+    "rank_no": 3,
+    "movieid": 3040,
+    "title": "The Swan Princess",
+    "year": 1994,
+    "tmdb_id": "22586",
+    "score": -0.9416317185746854,
+    "positive_support": 4.929671695375009,
+    "negative_penalty": 5.871303413949695
+  },
+  {
+    "rank_no": 4,
+    "movieid": 4541,
+    "title": "Bhairava Dweepam",
+    "year": 1994,
+    "tmdb_id": "80944",
+    "score": -0.946885006529397,
+    "positive_support": 4.9918044989164025,
+    "negative_penalty": 5.938689505445799
+  },
+  {
+    "rank_no": 5,
+    "movieid": 10176,
+    "title": "The Exorcism of God",
+    "year": 2022,
+    "tmdb_id": "836225",
+    "score": -0.9472756751742333,
+    "positive_support": 4.5717354768460075,
+    "negative_penalty": 5.519011152020241
+  },
+  {
+    "rank_no": 6,
+    "movieid": 3648,
+    "title": "The Pilgrim",
+    "year": 1923,
+    "tmdb_id": "53430",
+    "score": -0.9605966487361466,
+    "positive_support": 4.513018784959026,
+    "negative_penalty": 5.473615433695172
+  },
+  {
+    "rank_no": 7,
+    "movieid": 7272,
+    "title": "Ek Thi Daayan",
+    "year": 2013,
+    "tmdb_id": "186747",
+    "score": -0.979352607049288,
+    "positive_support": 4.883757993830725,
+    "negative_penalty": 5.863110600880013
+  },
+  {
+    "rank_no": 8,
+    "movieid": 7670,
+    "title": "Boo 2! A Madea Halloween",
+    "year": 2017,
+    "tmdb_id": "459202",
+    "score": -0.9796701711563347,
+    "positive_support": 4.580013927813899,
+    "negative_penalty": 5.559684098970234
+  },
+  {
+    "rank_no": 9,
+    "movieid": 1058,
+    "title": "Song of the South",
+    "year": 1946,
+    "tmdb_id": "13850",
+    "score": -0.9803800944398444,
+    "positive_support": 4.936863184521119,
+    "negative_penalty": 5.917243278960964
+  },
+  {
+    "rank_no": 10,
+    "movieid": 9769,
+    "title": "Godmothered",
+    "year": 2020,
+    "tmdb_id": "662546",
+    "score": -0.9828957171322225,
+    "positive_support": 5.112607975626084,
+    "negative_penalty": 6.095503692758306
+  }
+]

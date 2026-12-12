@@ -1,0 +1,1602 @@
+[
+  {
+    "movieid": 969,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8562409894762193,
+    "baseline_ndcg_at_5": 0.8955428290491828,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8562409894762193
+  },
+  {
+    "movieid": 1037,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8777069972374095,
+    "baseline_ndcg_at_5": 0.7926063426251276,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8777069972374095
+  },
+  {
+    "movieid": 10191,
+    "weights": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "ndcg_at_5": 0.7216951690277369,
+    "baseline_ndcg_at_5": 0.658171083955651,
+    "restricted_weights": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7216951690277369
+  },
+  {
+    "movieid": 10414,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.9947185635479169,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 7514,
+    "weights": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "ndcg_at_5": 0.7543255850394589,
+    "baseline_ndcg_at_5": 0.7186131189150997,
+    "restricted_weights": [
+      0.9,
+      0.05,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7543255850394589
+  },
+  {
+    "movieid": 10642,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9754129984891173,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9754129984891173
+  },
+  {
+    "movieid": 1216,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.8894266414041428,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 1341,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7122031502260979,
+    "baseline_ndcg_at_5": 0.6431858778112806,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7122031502260979
+  },
+  {
+    "movieid": 1325,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.964273415916436,
+    "baseline_ndcg_at_5": 0.9798137418676376,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.964273415916436
+  },
+  {
+    "movieid": 962,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7362358011792002,
+    "baseline_ndcg_at_5": 0.9948813634680624,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7362358011792002
+  },
+  {
+    "movieid": 1019,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8589340721349188,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8589340721349188
+  },
+  {
+    "movieid": 1074,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9939948506250893,
+    "baseline_ndcg_at_5": 0.9939948506250893,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9939948506250893
+  },
+  {
+    "movieid": 351,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 2745,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8992701400310253,
+    "baseline_ndcg_at_5": 0.927118381538479,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8992701400310253
+  },
+  {
+    "movieid": 1430,
+    "weights": [
+      0.9,
+      0.04,
+      0.06
+    ],
+    "ndcg_at_5": 0.8683105239946253,
+    "baseline_ndcg_at_5": 0.8215929389056403,
+    "restricted_weights": [
+      0.9,
+      0.04,
+      0.06
+    ],
+    "restricted_ndcg_at_5": 0.8683105239946253
+  },
+  {
+    "movieid": 1495,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8113522454598129,
+    "baseline_ndcg_at_5": 0.8343228640807433,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8113522454598129
+  },
+  {
+    "movieid": 7984,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9051020864364281,
+    "baseline_ndcg_at_5": 0.862970438176485,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9051020864364281
+  },
+  {
+    "movieid": 982,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.99273940647578,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 2243,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9534989709086827,
+    "baseline_ndcg_at_5": 0.9718325508225517,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9534989709086827
+  },
+  {
+    "movieid": 7807,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.6932839584834676,
+    "baseline_ndcg_at_5": 0.5907159530790977,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.6932839584834676
+  },
+  {
+    "movieid": 1026,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9220433016555235,
+    "baseline_ndcg_at_5": 0.9499797323370371,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9220433016555235
+  },
+  {
+    "movieid": 1075,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9899048708410192,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9899048708410192
+  },
+  {
+    "movieid": 1015,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8248407549490544,
+    "baseline_ndcg_at_5": 0.8443019660324382,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8248407549490544
+  },
+  {
+    "movieid": 7659,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.97435344412509,
+    "baseline_ndcg_at_5": 0.8554128387382859,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.97435344412509
+  },
+  {
+    "movieid": 98,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.9554550451015823,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 5373,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8688881839864374,
+    "baseline_ndcg_at_5": 0.8126787091526164,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8688881839864374
+  },
+  {
+    "movieid": 2344,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.4113058709846232,
+    "baseline_ndcg_at_5": 0.4457633373123725,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.4113058709846232
+  },
+  {
+    "movieid": 2563,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9478815954653227,
+    "baseline_ndcg_at_5": 0.9478815954653227,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9478815954653227
+  },
+  {
+    "movieid": 1309,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7709142760467945,
+    "baseline_ndcg_at_5": 0.7926063426251276,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7709142760467945
+  },
+  {
+    "movieid": 7696,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.710105023651894,
+    "baseline_ndcg_at_5": 0.7432691650927196,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.710105023651894
+  },
+  {
+    "movieid": 8305,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9230332213051617,
+    "baseline_ndcg_at_5": 0.9696549384929988,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9230332213051617
+  },
+  {
+    "movieid": 5184,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9213963208540731,
+    "baseline_ndcg_at_5": 0.774487192150212,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9213963208540731
+  },
+  {
+    "movieid": 2119,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8698687319194839,
+    "baseline_ndcg_at_5": 0.9496583536340616,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8698687319194839
+  },
+  {
+    "movieid": 729,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.667446659460885,
+    "baseline_ndcg_at_5": 0.8893127636718536,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.667446659460885
+  },
+  {
+    "movieid": 1492,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9939948506250893,
+    "baseline_ndcg_at_5": 0.9939948506250893,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9939948506250893
+  },
+  {
+    "movieid": 1826,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.6718306339613731,
+    "baseline_ndcg_at_5": 0.7791069934474454,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.6718306339613731
+  },
+  {
+    "movieid": 8789,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.824091012793712,
+    "baseline_ndcg_at_5": 0.824091012793712,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.824091012793712
+  },
+  {
+    "movieid": 207,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7979168917078058,
+    "baseline_ndcg_at_5": 0.7698986984637216,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7979168917078058
+  },
+  {
+    "movieid": 301,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.66544230629065,
+    "baseline_ndcg_at_5": 0.706179590482699,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.66544230629065
+  },
+  {
+    "movieid": 6003,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9239941662222116,
+    "baseline_ndcg_at_5": 0.9879538239787089,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9239941662222116
+  },
+  {
+    "movieid": 316,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.6647467502342808,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 264,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8403399529073962,
+    "baseline_ndcg_at_5": 0.5856626251094134,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8403399529073962
+  },
+  {
+    "movieid": 741,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 7267,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9437905251661792,
+    "baseline_ndcg_at_5": 0.9278257471613418,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9437905251661792
+  },
+  {
+    "movieid": 88,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9349343659597419,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9349343659597419
+  },
+  {
+    "movieid": 870,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 292,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 546,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9244875304510924,
+    "baseline_ndcg_at_5": 0.9244875304510924,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9244875304510924
+  },
+  {
+    "movieid": 167,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7285136775001845,
+    "baseline_ndcg_at_5": 0.5972924695123232,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7285136775001845
+  },
+  {
+    "movieid": 113,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.8975399490993844,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 9,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.6456751095405561,
+    "baseline_ndcg_at_5": 0.7327383932864295,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.6456751095405561
+  },
+  {
+    "movieid": 64,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 85,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.6269292067058709,
+    "baseline_ndcg_at_5": 0.99273940647578,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.6269292067058709
+  },
+  {
+    "movieid": 96,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9891413446337513,
+    "baseline_ndcg_at_5": 0.8118947216573654,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9891413446337513
+  },
+  {
+    "movieid": 102,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7713398810938545,
+    "baseline_ndcg_at_5": 0.9088846169386638,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7713398810938545
+  },
+  {
+    "movieid": 165,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.862970438176485,
+    "baseline_ndcg_at_5": 0.862970438176485,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.862970438176485
+  },
+  {
+    "movieid": 259,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7186131189150997,
+    "baseline_ndcg_at_5": 0.8207555803845797,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7186131189150997
+  },
+  {
+    "movieid": 563,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 712,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8551760548460134,
+    "baseline_ndcg_at_5": 0.9163693527837478,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8551760548460134
+  },
+  {
+    "movieid": 963,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.9469024295259745,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 967,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.5592683108697009,
+    "baseline_ndcg_at_5": 0.5826271034141933,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.5592683108697009
+  },
+  {
+    "movieid": 978,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9439555133653573,
+    "baseline_ndcg_at_5": 0.9496583536340616,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9439555133653573
+  },
+  {
+    "movieid": 980,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.6940576657687157,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 983,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 10687,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 10641,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7108844341837509,
+    "baseline_ndcg_at_5": 0.6688571443176243,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7108844341837509
+  },
+  {
+    "movieid": 10670,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8404207565708445,
+    "baseline_ndcg_at_5": 0.7753551225305864,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8404207565708445
+  },
+  {
+    "movieid": 10684,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9409845799595433,
+    "baseline_ndcg_at_5": 0.9314852190882424,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9409845799595433
+  },
+  {
+    "movieid": 106,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9592296244131938,
+    "baseline_ndcg_at_5": 0.6946088014820204,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9592296244131938
+  },
+  {
+    "movieid": 2032,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9478815954653227,
+    "baseline_ndcg_at_5": 0.9478815954653227,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9478815954653227
+  },
+  {
+    "movieid": 2337,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.956454949323145,
+    "baseline_ndcg_at_5": 0.956454949323145,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.956454949323145
+  },
+  {
+    "movieid": 2256,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8915583386883646,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8915583386883646
+  },
+  {
+    "movieid": 25,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.9480968463600801,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 34,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9364759149279142,
+    "baseline_ndcg_at_5": 0.9659238902765536,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9364759149279142
+  },
+  {
+    "movieid": 66,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9329445066320563,
+    "baseline_ndcg_at_5": 0.9329445066320563,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9329445066320563
+  },
+  {
+    "movieid": 71,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.9125299483251055,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 87,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9329445066320563,
+    "baseline_ndcg_at_5": 0.9397677784787497,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9329445066320563
+  },
+  {
+    "movieid": 19,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9835230984902238,
+    "baseline_ndcg_at_5": 0.8397034265781295,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9835230984902238
+  },
+  {
+    "movieid": 37,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9322978750325865,
+    "baseline_ndcg_at_5": 0.9444537180991301,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9322978750325865
+  },
+  {
+    "movieid": 152,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.9250256699929476,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 605,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.8698687319194839,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 53,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9762940786437024,
+    "baseline_ndcg_at_5": 0.8692416898160298,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9762940786437024
+  },
+  {
+    "movieid": 158,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.956454949323145,
+    "baseline_ndcg_at_5": 0.8874376769083276,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.956454949323145
+  },
+  {
+    "movieid": 103,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9409845799595433,
+    "baseline_ndcg_at_5": 0.9641175064768848,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9409845799595433
+  },
+  {
+    "movieid": 230,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9659238902765536,
+    "baseline_ndcg_at_5": 0.9478815954653227,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9659238902765536
+  },
+  {
+    "movieid": 430,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.9840352219951628,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 437,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8352618319893308,
+    "baseline_ndcg_at_5": 0.7852575367701851,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8352618319893308
+  },
+  {
+    "movieid": 101,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 0.8113522454598129,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 853,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8443019660324382,
+    "baseline_ndcg_at_5": 0.8850729764703047,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8443019660324382
+  },
+  {
+    "movieid": 935,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.776122526443096,
+    "baseline_ndcg_at_5": 0.6952465876170592,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.776122526443096
+  },
+  {
+    "movieid": 1080,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8975399490993844,
+    "baseline_ndcg_at_5": 0.9155822439106152,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8975399490993844
+  },
+  {
+    "movieid": 1081,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9739428717881103,
+    "baseline_ndcg_at_5": 0.8101556604709256,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9739428717881103
+  },
+  {
+    "movieid": 928,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9659238902765536,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9659238902765536
+  },
+  {
+    "movieid": 946,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.964273415916436,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.964273415916436
+  },
+  {
+    "movieid": 4423,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.8539316501572936,
+    "baseline_ndcg_at_5": 0.8687949224876582,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.8539316501572936
+  },
+  {
+    "movieid": 773,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9504088699980561,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9504088699980561
+  },
+  {
+    "movieid": 874,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 1.0,
+    "baseline_ndcg_at_5": 1.0,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 3128,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.9171614320403716,
+    "baseline_ndcg_at_5": 0.7285136775001845,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.9171614320403716
+  },
+  {
+    "movieid": 9754,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.6924824032902038,
+    "baseline_ndcg_at_5": 0.3559372600700176,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.6924824032902038
+  },
+  {
+    "movieid": 1213,
+    "weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "ndcg_at_5": 0.7772464726644945,
+    "baseline_ndcg_at_5": 0.7420128817394331,
+    "restricted_weights": [
+      0.91,
+      0.04,
+      0.05
+    ],
+    "restricted_ndcg_at_5": 0.7772464726644945
+  }
+]

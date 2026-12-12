@@ -1,0 +1,95 @@
+{
+  "candidate_count": 3882,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 4757,
+      "title": "Podokkhep",
+      "year_released": 2006,
+      "score": 3.73,
+      "positive_support": 3.73,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 8968,
+      "title": "Zack and Miri Make a Porno",
+      "year_released": 2008,
+      "score": 3.61,
+      "positive_support": 3.61,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 10158,
+      "title": "About Fate",
+      "year_released": 2022,
+      "score": 3.48,
+      "positive_support": 3.48,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 9315,
+      "title": "Bill & Ted Face the Music",
+      "year_released": 2020,
+      "score": 3.28,
+      "positive_support": 3.28,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 7948,
+      "title": "Heart Attack",
+      "year_released": 2015,
+      "score": 3.17,
+      "positive_support": 3.17,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 1814,
+      "title": "An Unfinished Life",
+      "year_released": 2005,
+      "score": 2.91,
+      "positive_support": 2.91,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 981,
+      "title": "Fēn Shǒu Dà Shī",
+      "year_released": 2014,
+      "score": 2.86,
+      "positive_support": 2.86,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 7925,
+      "title": "One Day",
+      "year_released": 2011,
+      "score": 2.787,
+      "positive_support": 2.887,
+      "negative_penalty": 0.1
+    },
+    {
+      "rank_no": 9,
+      "movieid": 9016,
+      "title": "Zuǒ Ěr",
+      "year_released": 2015,
+      "score": 2.787,
+      "positive_support": 2.887,
+      "negative_penalty": 0.1
+    },
+    {
+      "rank_no": 10,
+      "movieid": 7246,
+      "title": "The Man in Grey",
+      "year_released": 1943,
+      "score": 2.777,
+      "positive_support": 2.877,
+      "negative_penalty": 0.1
+    }
+  ]
+}

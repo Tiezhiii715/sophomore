@@ -1,0 +1,232 @@
+{
+  "movies": [
+    {
+      "id": 194,
+      "title": "Amélie",
+      "original_title": "Le Fabuleux Destin d'Amélie Poulain",
+      "year": 2001,
+      "release_date": "2001-04-25",
+      "overview": "At a tiny Parisian café, the adorable yet painfully shy Amélie accidentally discovers a gift for helping others. Soon Amelie is spending her days as a matchmaker, guardian angel, and all-around do-gooder. But when she bumps into a handsome stranger, will she find the courage to become the star of her very own love story?",
+      "countries": "[{\"iso_3166_1\": \"FR\", \"name\": \"France\"}, {\"iso_3166_1\": \"DE\", \"name\": \"Germany\"}]",
+      "genres": "[{\"id\": 35, \"name\": \"Comedy\"}, {\"id\": 10749, \"name\": \"Romance\"}]",
+      "directors": "[2419]",
+      "actors": "[2405, 2406, 2407, 2410, 2408, 2411, 1654, 2412, 2413, 2414, 2415, 2416, 2409, 2417, 32092, 231607, 119199, 77736, 13689, 18177, 1145445, 1377960, 1952050, 2652267, 2652268, 2652288, 144955, 1457125, 28462, 1527640, 1086615, 1177480, 583312, 1379561, 240388, 2652292, 585017, 238388, 51099, 333422, 1376239, 1117146, 1326530, 231608, 1336073, 2652295, 935429, 17618, 49677, 1129857, 2652297, 2652299, 117115, 1914332, 2652301, 2652303, 64592, 2652305, 73506, 230076, 1319824, 1176105, 2652306, 1469823, 578093, 1195532, 553215, 123827, 2652307, 98195, 2259444, 1270534, 236132, 133747]",
+      "runtime": 122,
+      "imdb_id": "tt0211915",
+      "language": "fr",
+      "votes": 12187,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "天使爱美丽",
+      "director_ids": [
+        2419
+      ],
+      "actor_ids": [
+        2405,
+        2406,
+        2407,
+        2410,
+        2408
+      ]
+    },
+    {
+      "id": 1173076,
+      "title": "Johnny Keep Walking!",
+      "original_title": "年会不能停！",
+      "year": 2023,
+      "release_date": "2023-12-29",
+      "overview": "Fitter Hu Jianlin was transferred to the headquarters by accident when the group was laying off employees. He is full of jokes because he is incompatible with the environment of the big factory. Human resources manager Ma Jie, who was caught up in the \"wrong adjustment\" incident, was forced to go around hiding it in order to keep his job. Is he able to keep his job after this mistake?",
+      "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 35, \"name\": \"Comedy\"}]",
+      "directors": "[1958906]",
+      "actors": "[1292116, 1627281, 2611997, 1134976, 1258617, 124995, 2146585, 4507792, 4554581, 4554611, 4554615, 4554563, 4617693, 4763094, 4453149, 4965376, 1510988]",
+      "runtime": 117,
+      "imdb_id": "tt27922369",
+      "language": "zh",
+      "votes": 95,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_2.jsonl",
+      "chinese_title": "年会不能停！",
+      "director_ids": [
+        1958906
+      ],
+      "actor_ids": [
+        1292116,
+        1627281,
+        2611997,
+        1134976,
+        1258617
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": 2405,
+      "name": "Audrey Tautou",
+      "aliases": [
+        "Одрі Тоту",
+        "Одри Тоту",
+        "오드리 토투",
+        "奥黛丽·塔图",
+        "Audrey Justine Tautou",
+        "اودری توتو"
+      ],
+      "name_candidates": [
+        14396
+      ],
+      "external_match": null
+    },
+    {
+      "id": 2406,
+      "name": "Mathieu Kassovitz",
+      "aliases": [],
+      "name_candidates": [
+        7343
+      ],
+      "external_match": 7343
+    },
+    {
+      "id": 2407,
+      "name": "Rufus",
+      "aliases": [
+        "Rufus Narcy",
+        "Monsieur Rufus",
+        "Jacques Narcy",
+        "Руфус",
+        "Жак Нарси",
+        "Рюфюс"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 2408,
+      "name": "Jamel Debbouze",
+      "aliases": [
+        "Djamel Debbouze",
+        "Jamel Debouze",
+        "자멜 드부즈",
+        "جمال دبوز"
+      ],
+      "name_candidates": [
+        3480
+      ],
+      "external_match": null
+    },
+    {
+      "id": 2410,
+      "name": "Serge Merlin",
+      "aliases": [
+        "Serge Merle"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 2419,
+      "name": "Jean-Pierre Jeunet",
+      "aliases": [
+        " Jean Pierre Jeunet",
+        "Жан-Пьер Жёне",
+        "让-皮埃尔·热内"
+      ],
+      "name_candidates": [
+        6960
+      ],
+      "external_match": 6960
+    },
+    {
+      "id": 1134976,
+      "name": "Wang Xun",
+      "aliases": [
+        "王迅",
+        "松鼠迅",
+        "迅哥",
+        "Xun Wang",
+        "大松鼠"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1627281,
+      "name": "White-K",
+      "aliases": [
+        "白客",
+        "Bak Hak",
+        "White K",
+        "White. K",
+        "羅宏明 ",
+        "Luo Hong Ming",
+        "Luo Hong-ming",
+        "White.K",
+        "罗宏明"
+      ],
+      "name_candidates": [
+        7186
+      ],
+      "external_match": 7186
+    },
+    {
+      "id": 1292116,
+      "name": "Dong Chengpeng",
+      "aliases": [
+        "大鹏",
+        "Da Peng",
+        "董成鹏",
+        "Chengpeng Dong",
+        "Peng Da",
+        "大鵬"
+      ],
+      "name_candidates": [
+        11408
+      ],
+      "external_match": null
+    },
+    {
+      "id": 1258617,
+      "name": "Sun Yizhou",
+      "aliases": [
+        "孙艺洲",
+        "Sean Sun",
+        "Yi-zhou Sun",
+        "孫藝洲",
+        "Sean Sun Yi-Zhou",
+        "Sun Yi Zhou"
+      ],
+      "name_candidates": [
+        18549
+      ],
+      "external_match": 18549
+    },
+    {
+      "id": 1958906,
+      "name": "Dong Runnian",
+      "aliases": [
+        "Runnian Dong"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 2611997,
+      "name": "Sabrina Zhuang",
+      "aliases": [
+        "Sabrina",
+        "Zhuang Dafei ",
+        "سابرینا ژوانگ",
+        "莊達菲",
+        "Zhuang Da Fei",
+        "Dafei Zhuang",
+        "Чжуан Да Фэй"
+      ],
+      "name_candidates": [
+        20366
+      ],
+      "external_match": 20366
+    }
+  ],
+  "cast_scope": "all source directors and first five source cast members per added movie"
+}

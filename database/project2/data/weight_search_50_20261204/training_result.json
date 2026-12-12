@@ -1,0 +1,67 @@
+{
+  "frozen_at": "2026-12-04T17:44:54.965323+08:00",
+  "status": "Training completed; weights frozen; waiting for ten user-supplied validation movies.",
+  "training_queries": 50,
+  "judged_pairs": 300,
+  "judgment_grade_counts": {
+    "0": 40,
+    "1": 86,
+    "2": 96,
+    "3": 78
+  },
+  "search_combinations": 506,
+  "search_range": {
+    "synopsis": [
+      0.5,
+      1.0
+    ],
+    "genres": [
+      0,
+      0.5
+    ],
+    "directors": [
+      0,
+      0.1
+    ],
+    "step": 0.01
+  },
+  "selected_weights": {
+    "synopsis": 0.66,
+    "genres": 0.26,
+    "directors": 0.08
+  },
+  "original_weights": {
+    "synopsis": 0.8,
+    "genres": 0.17,
+    "directors": 0.03
+  },
+  "selected_training_metrics": {
+    "mean_ndcg_at_5": 0.8544060179720983,
+    "mean_pairwise_accuracy": 0.7363927738927738,
+    "mean_precision_at_3_in_judged_pool": 0.7533333333333332
+  },
+  "original_training_metrics": {
+    "mean_ndcg_at_5": 0.8425242172665235,
+    "mean_pairwise_accuracy": 0.7210703185703186,
+    "mean_precision_at_3_in_judged_pool": 0.7266666666666667
+  },
+  "synopsis_only_training_metrics": {
+    "mean_ndcg_at_5": 0.7426586369075622,
+    "mean_pairwise_accuracy": 0.535032634032634,
+    "mean_precision_at_3_in_judged_pool": 0.5466666666666666
+  },
+  "queries_improved": 15,
+  "queries_unchanged": 25,
+  "queries_worsened": 10,
+  "leave_one_query_out_mean_ndcg_at_5": 0.8298583711668798,
+  "best_primary_metric_tie_count": 1,
+  "frozen_judgments_sha256": "c79f025c886f9e3038b49e35580772eeeb1c25112c28012ea71b3f432f48b2c2",
+  "frozen_config_sha256": "c96b6947a059fc8de55f0a707b5858a20db86dc6c70f3b4eed6d06cbfea2668f",
+  "snapshot_sha256": "07a3702caa364a444a8291eaecee0dc87bd0c8e4a3eaed731f1488ebfeb52b3e",
+  "limitations": [
+    "Assistant reference judgments, not user ratings or independent human ground truth.",
+    "Training NDCG@5 is measured within each fixed six-candidate pool, not full-catalog retrieval quality.",
+    "Optimum is relative to the frozen labels, sampled pools and searched grid; it is not a universal best.",
+    "The ten external validation movies have not been supplied or evaluated."
+  ]
+}

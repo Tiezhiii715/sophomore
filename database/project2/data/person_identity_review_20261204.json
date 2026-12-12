@@ -1,0 +1,4888 @@
+{
+  "possible_existing_duplicates": [
+    {
+      "tmdb_id": 202,
+      "source_name": "Charlie Kaufman",
+      "source_born": 1958,
+      "mapped_peopleid": 16492,
+      "alternatives": [
+        {
+          "peopleid": 7363,
+          "name": "Charlie Kaufman",
+          "born": 1958,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4291,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 454,
+      "source_name": "Michael Peña",
+      "source_born": 1976,
+      "mapped_peopleid": 16497,
+      "alternatives": [
+        {
+          "peopleid": 11405,
+          "name": "Michael Pena",
+          "born": 1976,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4803,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 480,
+      "source_name": "Gary Lewis",
+      "source_born": 1958,
+      "mapped_peopleid": 16498,
+      "alternatives": [
+        {
+          "peopleid": 8568,
+          "name": "Gary Lewis",
+          "born": 1958,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1643,
+      "source_name": "Adrian Rawlins",
+      "source_born": 1958,
+      "mapped_peopleid": 16506,
+      "alternatives": [
+        {
+          "peopleid": 12126,
+          "name": "Adrian Rawlins",
+          "born": 1958,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 2887,
+      "source_name": "Tom Waits",
+      "source_born": 1949,
+      "mapped_peopleid": 16518,
+      "alternatives": [
+        {
+          "peopleid": 15239,
+          "name": "Tom Waits",
+          "born": 1949,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              459,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 4654,
+      "source_name": "Jeremy Davies",
+      "source_born": 1969,
+      "mapped_peopleid": 16529,
+      "alternatives": [
+        {
+          "peopleid": 3375,
+          "name": "Jeremy Davies",
+          "born": 1969,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6518,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 4796,
+      "source_name": "Alexander Beyer",
+      "source_born": 1973,
+      "mapped_peopleid": 16532,
+      "alternatives": [
+        {
+          "peopleid": 1280,
+          "name": "Alexander Beyer",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              37,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 5374,
+      "source_name": "Jim Parsons",
+      "source_born": 1973,
+      "mapped_peopleid": 16542,
+      "alternatives": [
+        {
+          "peopleid": 11278,
+          "name": "Jim Parsons",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5737,
+              "A"
+            ],
+            [
+              7972,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 6519,
+      "source_name": "Randeep Hooda",
+      "source_born": 1976,
+      "mapped_peopleid": 16551,
+      "alternatives": [
+        {
+          "peopleid": 6346,
+          "name": "Randeep Hooda",
+          "born": 1976,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4669,
+              "A"
+            ],
+            [
+              4806,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 8792,
+      "source_name": "Lynn Cohen",
+      "source_born": 1933,
+      "mapped_peopleid": 16568,
+      "alternatives": [
+        {
+          "peopleid": 2816,
+          "name": "Lynn Cohen",
+          "born": 1933,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7030,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 9711,
+      "source_name": "Maaya Sakamoto",
+      "source_born": 1980,
+      "mapped_peopleid": 16574,
+      "alternatives": [
+        {
+          "peopleid": 12814,
+          "name": "Maaya Sakamoto",
+          "born": 1980,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7828,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 10061,
+      "source_name": "Othon Bastos",
+      "source_born": 1933,
+      "mapped_peopleid": 16578,
+      "alternatives": [
+        {
+          "peopleid": 977,
+          "name": "Othon Bastos",
+          "born": 1933,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 10917,
+      "source_name": "Simon Abkarian",
+      "source_born": 1962,
+      "mapped_peopleid": 16582,
+      "alternatives": [
+        {
+          "peopleid": 33,
+          "name": "Simon Abkarian",
+          "born": 1962,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              892,
+              "A"
+            ],
+            [
+              5898,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 10991,
+      "source_name": "Bonnie Wright",
+      "source_born": 1991,
+      "mapped_peopleid": 16585,
+      "alternatives": [
+        {
+          "peopleid": 15862,
+          "name": "Bonnie Wright",
+          "born": 1991,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1847,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 11864,
+      "source_name": "Ryan Phillippe",
+      "source_born": 1974,
+      "mapped_peopleid": 16594,
+      "alternatives": [
+        {
+          "peopleid": 11516,
+          "name": "Ryan Phillippe",
+          "born": 1974,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              278,
+              "A"
+            ],
+            [
+              513,
+              "A"
+            ],
+            [
+              1195,
+              "A"
+            ],
+            [
+              1963,
+              "A"
+            ],
+            [
+              4803,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 13275,
+      "source_name": "Tadanobu Asano",
+      "source_born": 1973,
+      "mapped_peopleid": 14271,
+      "alternatives": [
+        {
+          "peopleid": 526,
+          "name": "Tadanobu Asano",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 14407,
+      "source_name": "Matt LeBlanc",
+      "source_born": 1967,
+      "mapped_peopleid": 16597,
+      "alternatives": [
+        {
+          "peopleid": 8343,
+          "name": "Matt LeBlanc",
+          "born": 1967,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8144,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 16328,
+      "source_name": "Adam Brooks",
+      "source_born": 1956,
+      "mapped_peopleid": 16611,
+      "alternatives": [
+        {
+          "peopleid": 1825,
+          "name": "Adam Brooks",
+          "born": 1956,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2116,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 17817,
+      "source_name": "Merab Ninidze",
+      "source_born": 1965,
+      "mapped_peopleid": 16633,
+      "alternatives": [
+        {
+          "peopleid": 10739,
+          "name": "Merab Ninidze",
+          "born": 1965,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              3539,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 18271,
+      "source_name": "Toby Huss",
+      "source_born": 1966,
+      "mapped_peopleid": 16641,
+      "alternatives": [
+        {
+          "peopleid": 6577,
+          "name": "Toby Huss",
+          "born": 1966,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6518,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 18844,
+      "source_name": "John Madden",
+      "source_born": 1949,
+      "mapped_peopleid": 16645,
+      "alternatives": [
+        {
+          "peopleid": 9296,
+          "name": "John Madden",
+          "born": 1949,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              303,
+              "D"
+            ],
+            [
+              4654,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 20442,
+      "source_name": "Roschdy Zem",
+      "source_born": 1965,
+      "mapped_peopleid": 16669,
+      "alternatives": [
+        {
+          "peopleid": 16242,
+          "name": "Roschdy Zem",
+          "born": 1965,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6262,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 20588,
+      "source_name": "Vincenzo Amato",
+      "source_born": 1966,
+      "mapped_peopleid": 16670,
+      "alternatives": [
+        {
+          "peopleid": 283,
+          "name": "Vincenzo Amato",
+          "born": 1966,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 24011,
+      "source_name": "Jia Zhangke",
+      "source_born": 1970,
+      "mapped_peopleid": 16697,
+      "alternatives": [
+        {
+          "peopleid": 6972,
+          "name": "Zhangke Jia",
+          "born": 1970,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9112,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        },
+        {
+          "peopleid": 7398,
+          "name": "Jiazhang Ke",
+          "born": 1970,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9090,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 27459,
+      "source_name": "Ernesto Alterio",
+      "source_born": 1970,
+      "mapped_peopleid": 16713,
+      "alternatives": [
+        {
+          "peopleid": 265,
+          "name": "Ernesto Alterio",
+          "born": 1970,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5504,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 27545,
+      "source_name": "Bruce Altman",
+      "source_born": 1955,
+      "mapped_peopleid": 16714,
+      "alternatives": [
+        {
+          "peopleid": 268,
+          "name": "Bruce Altman",
+          "born": 1955,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 28662,
+      "source_name": "Yunjin Kim",
+      "source_born": 1973,
+      "mapped_peopleid": 16719,
+      "alternatives": [
+        {
+          "peopleid": 7652,
+          "name": "Yunjin Kim",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5052,
+              "A"
+            ],
+            [
+              9072,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 28675,
+      "source_name": "Laurent Stocker",
+      "source_born": 1973,
+      "mapped_peopleid": 16720,
+      "alternatives": [
+        {
+          "peopleid": 14018,
+          "name": "Laurent Stocker",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2226,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 29234,
+      "source_name": "Joe Anderson",
+      "source_born": 1982,
+      "mapped_peopleid": 16721,
+      "alternatives": [
+        {
+          "peopleid": 329,
+          "name": "Joe Anderson",
+          "born": 1982,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              3076,
+              "A"
+            ],
+            [
+              8688,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 31508,
+      "source_name": "Reed Diamond",
+      "source_born": 1967,
+      "mapped_peopleid": 16734,
+      "alternatives": [
+        {
+          "peopleid": 3651,
+          "name": "Reed Diamond",
+          "born": 1967,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 34398,
+      "source_name": "Bill Fagerbakke",
+      "source_born": 1957,
+      "mapped_peopleid": 16751,
+      "alternatives": [
+        {
+          "peopleid": 4311,
+          "name": "Bill Fagerbakke",
+          "born": 1957,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8810,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 36801,
+      "source_name": "Adam Scott",
+      "source_born": 1973,
+      "mapped_peopleid": 16762,
+      "alternatives": [
+        {
+          "peopleid": 13126,
+          "name": "Adam Scott",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1876,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 37154,
+      "source_name": "John Magaro",
+      "source_born": 1983,
+      "mapped_peopleid": 16764,
+      "alternatives": [
+        {
+          "peopleid": 9325,
+          "name": "John Magaro",
+          "born": 1983,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2296,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 38666,
+      "source_name": "Tania Raymonde",
+      "source_born": 1988,
+      "mapped_peopleid": 16772,
+      "alternatives": [
+        {
+          "peopleid": 12141,
+          "name": "Tania Raymonde",
+          "born": 1988,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 51894,
+      "source_name": "J. A. Bayona",
+      "source_born": 1975,
+      "mapped_peopleid": 16825,
+      "alternatives": [
+        {
+          "peopleid": 7146,
+          "name": "Juan Antonio Bayona",
+          "born": 1975,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5126,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        },
+        {
+          "peopleid": 1020,
+          "name": "J.A. Bayona",
+          "born": 1975,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5126,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 52479,
+      "source_name": "Eli Craig",
+      "source_born": 1972,
+      "mapped_peopleid": 16830,
+      "alternatives": [
+        {
+          "peopleid": 3062,
+          "name": "Eli Craig",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2085,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 52605,
+      "source_name": "Eva Longoria",
+      "source_born": 1975,
+      "mapped_peopleid": 16831,
+      "alternatives": [
+        {
+          "peopleid": 8846,
+          "name": "Eva Longoria",
+          "born": 1975,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1849,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 52745,
+      "source_name": "Bruno Bichir",
+      "source_born": 1967,
+      "mapped_peopleid": 16833,
+      "alternatives": [
+        {
+          "peopleid": 1334,
+          "name": "Bruno Bichir",
+          "born": 1967,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8330,
+              "A"
+            ],
+            [
+              8892,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 52776,
+      "source_name": "Dagmara Dominczyk",
+      "source_born": 1976,
+      "mapped_peopleid": 16836,
+      "alternatives": [
+        {
+          "peopleid": 3747,
+          "name": "Dagmara Dominczyk",
+          "born": 1976,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5200,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 54526,
+      "source_name": "Paco Plaza",
+      "source_born": 1973,
+      "mapped_peopleid": 16855,
+      "alternatives": [
+        {
+          "peopleid": 11625,
+          "name": "Paco Plaza",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4228,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 54918,
+      "source_name": "Vincent Elbaz",
+      "source_born": 1971,
+      "mapped_peopleid": 16862,
+      "alternatives": [
+        {
+          "peopleid": 4132,
+          "name": "Vincent Elbaz",
+          "born": 1971,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4201,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 55075,
+      "source_name": "Jeff Wadlow",
+      "source_born": 1976,
+      "mapped_peopleid": 16864,
+      "alternatives": [
+        {
+          "peopleid": 15218,
+          "name": "Jeff Wadlow",
+          "born": 1973,
+          "birth_agrees": false,
+          "shared_movie_role_evidence": [
+            [
+              2078,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": true,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 55086,
+      "source_name": "Cam Gigandet",
+      "source_born": 1982,
+      "mapped_peopleid": 16867,
+      "alternatives": [
+        {
+          "peopleid": 5134,
+          "name": "Cam Gigandet",
+          "born": 1982,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8392,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 58593,
+      "source_name": "Ko Shibasaki",
+      "source_born": 1981,
+      "mapped_peopleid": 16909,
+      "alternatives": [
+        {
+          "peopleid": 13439,
+          "name": "Ko Shibasaki",
+          "born": 1981,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8293,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 59129,
+      "source_name": "Óscar Jaenada",
+      "source_born": 1975,
+      "mapped_peopleid": 16916,
+      "alternatives": [
+        {
+          "peopleid": 6812,
+          "name": "Óscar Jaenada",
+          "born": 1975,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7692,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 59269,
+      "source_name": "Elio Germano",
+      "source_born": 1980,
+      "mapped_peopleid": 16920,
+      "alternatives": [
+        {
+          "peopleid": 5079,
+          "name": "Elio Germano",
+          "born": 1980,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 59817,
+      "source_name": "Jaimie Alexander",
+      "source_born": 1984,
+      "mapped_peopleid": 16924,
+      "alternatives": [
+        {
+          "peopleid": 202,
+          "name": "Jaimie Alexander",
+          "born": 1984,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6262,
+              "A"
+            ],
+            [
+              8856,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 63312,
+      "source_name": "Yvonne Strahovski",
+      "source_born": 1982,
+      "mapped_peopleid": 16964,
+      "alternatives": [
+        {
+          "peopleid": 14061,
+          "name": "Yvonne Strahovski",
+          "born": 1982,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8723,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 63362,
+      "source_name": "Ned Dennehy",
+      "source_born": 1965,
+      "mapped_peopleid": 16965,
+      "alternatives": [
+        {
+          "peopleid": 3552,
+          "name": "Ned Dennehy",
+          "born": 1965,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 63436,
+      "source_name": "Gianna Jun",
+      "source_born": 1981,
+      "mapped_peopleid": 7162,
+      "alternatives": [
+        {
+          "peopleid": 7160,
+          "name": "Gianna Jun",
+          "born": 1976,
+          "birth_agrees": false,
+          "shared_movie_role_evidence": [
+            [
+              106,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": true,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 64227,
+      "source_name": "Brandon Trost",
+      "source_born": 1981,
+      "mapped_peopleid": 16973,
+      "alternatives": [
+        {
+          "peopleid": 14753,
+          "name": "Brandon Trost",
+          "born": 1981,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 64439,
+      "source_name": "Fan Bingbing",
+      "source_born": 1981,
+      "mapped_peopleid": 4332,
+      "alternatives": [
+        {
+          "peopleid": 1361,
+          "name": "Fanbing Bing",
+          "born": 1981,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9004,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 66525,
+      "source_name": "Jesse García",
+      "source_born": 1982,
+      "mapped_peopleid": 16985,
+      "alternatives": [
+        {
+          "peopleid": 4955,
+          "name": "Jesse Garcia",
+          "born": 1982,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4568,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 69488,
+      "source_name": "Nanni Moretti",
+      "source_born": 1953,
+      "mapped_peopleid": 17000,
+      "alternatives": [
+        {
+          "peopleid": 10237,
+          "name": "Nanni Moretti",
+          "born": 1953,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1995,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 71051,
+      "source_name": "Wang Baoqiang",
+      "source_born": 1984,
+      "mapped_peopleid": 17007,
+      "alternatives": [
+        {
+          "peopleid": 15309,
+          "name": "Baoqiang Wang",
+          "born": 1984,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7237,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        },
+        {
+          "peopleid": 11887,
+          "name": "Wangbao Qiang",
+          "born": 1984,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              976,
+              "A"
+            ],
+            [
+              9052,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 71507,
+      "source_name": "Marc-André Grondin",
+      "source_born": 1984,
+      "mapped_peopleid": 17012,
+      "alternatives": [
+        {
+          "peopleid": 5518,
+          "name": "Marc-André Grondin",
+          "born": 1984,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6655,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 72842,
+      "source_name": "Christian Schwochow",
+      "source_born": 1978,
+      "mapped_peopleid": 17021,
+      "alternatives": [
+        {
+          "peopleid": 13109,
+          "name": "Christian Schwochow",
+          "born": 1978,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 74158,
+      "source_name": "Katherine Parkinson",
+      "source_born": 1978,
+      "mapped_peopleid": 17028,
+      "alternatives": [
+        {
+          "peopleid": 11261,
+          "name": "Katherine Parkinson",
+          "born": 1977,
+          "birth_agrees": false,
+          "shared_movie_role_evidence": [
+            [
+              8989,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": true,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 74618,
+      "source_name": "Katrina Bowden",
+      "source_born": 1988,
+      "mapped_peopleid": 17030,
+      "alternatives": [
+        {
+          "peopleid": 1637,
+          "name": "Katrina Bowden",
+          "born": 1988,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1965,
+              "A"
+            ],
+            [
+              2085,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 74688,
+      "source_name": "Keke Palmer",
+      "source_born": 1993,
+      "mapped_peopleid": 17033,
+      "alternatives": [
+        {
+          "peopleid": 11154,
+          "name": "Keke Palmer",
+          "born": 1993,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 74862,
+      "source_name": "Masanobu Ando",
+      "source_born": 1975,
+      "mapped_peopleid": 17035,
+      "alternatives": [
+        {
+          "peopleid": 355,
+          "name": "Masanobu Ando",
+          "born": 1975,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 74929,
+      "source_name": "Madison Pettis",
+      "source_born": 1998,
+      "mapped_peopleid": 17036,
+      "alternatives": [
+        {
+          "peopleid": 11498,
+          "name": "Madison Pettis",
+          "born": 1998,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8676,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 74930,
+      "source_name": "Hayes MacArthur",
+      "source_born": 1977,
+      "mapped_peopleid": 17037,
+      "alternatives": [
+        {
+          "peopleid": 9048,
+          "name": "Hayes MacArthur",
+          "born": 1977,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1737,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 75043,
+      "source_name": "Peter Flinth",
+      "source_born": 1964,
+      "mapped_peopleid": 17041,
+      "alternatives": [
+        {
+          "peopleid": 4591,
+          "name": "Peter Flinth",
+          "born": 1964,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1845,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 75604,
+      "source_name": "Yul Vazquez",
+      "source_born": 1965,
+      "mapped_peopleid": 17044,
+      "alternatives": [
+        {
+          "peopleid": 15032,
+          "name": "Yul Vazquez",
+          "born": 1965,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1827,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 76110,
+      "source_name": "Stephen Amell",
+      "source_born": 1981,
+      "mapped_peopleid": 17050,
+      "alternatives": [
+        {
+          "peopleid": 290,
+          "name": "Stephen Amell",
+          "born": 1981,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8594,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 77923,
+      "source_name": "Kazuya Tsurumaki",
+      "source_born": 1966,
+      "mapped_peopleid": 17062,
+      "alternatives": [
+        {
+          "peopleid": 14795,
+          "name": "Kazuya Tsurumaki",
+          "born": 1966,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4001,
+              "D"
+            ],
+            [
+              7827,
+              "D"
+            ],
+            [
+              7828,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 77927,
+      "source_name": "Megumi Ogata",
+      "source_born": 1965,
+      "mapped_peopleid": 17063,
+      "alternatives": [
+        {
+          "peopleid": 10944,
+          "name": "Megumi Ogata",
+          "born": 1965,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4001,
+              "A"
+            ],
+            [
+              7827,
+              "A"
+            ],
+            [
+              7828,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 77964,
+      "source_name": "Mike Barker",
+      "source_born": 1965,
+      "mapped_peopleid": 17065,
+      "alternatives": [
+        {
+          "peopleid": 883,
+          "name": "Mike Barker",
+          "born": 1965,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1989,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 78329,
+      "source_name": "Lorraine Ashbourne",
+      "source_born": 1961,
+      "mapped_peopleid": 17074,
+      "alternatives": [
+        {
+          "peopleid": 537,
+          "name": "Lorraine Ashbourne",
+          "born": 1961,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2625,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 80737,
+      "source_name": "Carlos Espejel",
+      "source_born": 1972,
+      "mapped_peopleid": 17096,
+      "alternatives": [
+        {
+          "peopleid": 4244,
+          "name": "Carlos Espejel",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8330,
+              "A"
+            ],
+            [
+              8892,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 80738,
+      "source_name": "Angélica Vale",
+      "source_born": 1975,
+      "mapped_peopleid": 17097,
+      "alternatives": [
+        {
+          "peopleid": 14943,
+          "name": "Angélica Vale",
+          "born": 1975,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8330,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 80978,
+      "source_name": "Brian Goodman",
+      "source_born": 1963,
+      "mapped_peopleid": 17101,
+      "alternatives": [
+        {
+          "peopleid": 5283,
+          "name": "Brian Goodman",
+          "born": 1963,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5623,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 81133,
+      "source_name": "Amy Acker",
+      "source_born": 1976,
+      "mapped_peopleid": 17105,
+      "alternatives": [
+        {
+          "peopleid": 52,
+          "name": "Amy Acker",
+          "born": 1976,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 82104,
+      "source_name": "Danai Gurira",
+      "source_born": 1978,
+      "mapped_peopleid": 17117,
+      "alternatives": [
+        {
+          "peopleid": 5588,
+          "name": "Danai Gurira",
+          "born": 1978,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9202,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 82288,
+      "source_name": "Jackie Berroyer",
+      "source_born": 1946,
+      "mapped_peopleid": 17120,
+      "alternatives": [
+        {
+          "peopleid": 1246,
+          "name": "Jackie Berroyer",
+          "born": 1946,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4201,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 82700,
+      "source_name": "Mario Casas",
+      "source_born": 1986,
+      "mapped_peopleid": 17122,
+      "alternatives": [
+        {
+          "peopleid": 2239,
+          "name": "Mario Casas",
+          "born": 1986,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7884,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 83271,
+      "source_name": "Glen Powell",
+      "source_born": 1988,
+      "mapped_peopleid": 17129,
+      "alternatives": [
+        {
+          "peopleid": 11733,
+          "name": "Glen Powell",
+          "born": 1988,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8989,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 83768,
+      "source_name": "Yuko Miyamura",
+      "source_born": 1972,
+      "mapped_peopleid": 17132,
+      "alternatives": [
+        {
+          "peopleid": 10077,
+          "name": "Yūko Miyamura",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4001,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 84507,
+      "source_name": "Kazuya Nakai",
+      "source_born": 1967,
+      "mapped_peopleid": 17145,
+      "alternatives": [
+        {
+          "peopleid": 10495,
+          "name": "Kazuya Nakai",
+          "born": 1967,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8322,
+              "A"
+            ],
+            [
+              9069,
+              "A"
+            ],
+            [
+              9070,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 84933,
+      "source_name": "Mary J. Blige",
+      "source_born": 1971,
+      "mapped_peopleid": 17154,
+      "alternatives": [
+        {
+          "peopleid": 1450,
+          "name": "Mary J. Blige",
+          "born": 1971,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 85477,
+      "source_name": "Trace Adkins",
+      "source_born": 1962,
+      "mapped_peopleid": 17159,
+      "alternatives": [
+        {
+          "peopleid": 87,
+          "name": "Trace Adkins",
+          "born": 1962,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              4803,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 86498,
+      "source_name": "Gabriel Iglesias",
+      "source_born": 1976,
+      "mapped_peopleid": 17165,
+      "alternatives": [
+        {
+          "peopleid": 6639,
+          "name": "Gabriel Iglesias",
+          "born": 1976,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1737,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 86653,
+      "source_name": "Carter Jenkins",
+      "source_born": 1991,
+      "mapped_peopleid": 17167,
+      "alternatives": [
+        {
+          "peopleid": 6927,
+          "name": "Carter Jenkins",
+          "born": 1991,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1784,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 86654,
+      "source_name": "Austin Butler",
+      "source_born": 1991,
+      "mapped_peopleid": 17168,
+      "alternatives": [
+        {
+          "peopleid": 1982,
+          "name": "Austin Butler",
+          "born": 1991,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1784,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 87341,
+      "source_name": "Selton Mello",
+      "source_born": 1972,
+      "mapped_peopleid": 17174,
+      "alternatives": [
+        {
+          "peopleid": 9811,
+          "name": "Selton Mello",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 89843,
+      "source_name": "Oscar Kightley",
+      "source_born": 1969,
+      "mapped_peopleid": 17196,
+      "alternatives": [
+        {
+          "peopleid": 7589,
+          "name": "Oscar Kightley",
+          "born": 1969,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7056,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 90133,
+      "source_name": "Akemi Okamura",
+      "source_born": 1969,
+      "mapped_peopleid": 17197,
+      "alternatives": [
+        {
+          "peopleid": 10974,
+          "name": "Akemi Okamura",
+          "born": 1969,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8322,
+              "A"
+            ],
+            [
+              9069,
+              "A"
+            ],
+            [
+              9070,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 90496,
+      "source_name": "Masako Nozawa",
+      "source_born": 1936,
+      "mapped_peopleid": 17199,
+      "alternatives": [
+        {
+          "peopleid": 10819,
+          "name": "Masako Nozawa",
+          "born": 1936,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2172,
+              "A"
+            ],
+            [
+              7792,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 90561,
+      "source_name": "Shuichi Ikeda",
+      "source_born": 1949,
+      "mapped_peopleid": 17203,
+      "alternatives": [
+        {
+          "peopleid": 6645,
+          "name": "Shūichi Ikeda",
+          "born": 1949,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7768,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 93377,
+      "source_name": "Janel Parrish",
+      "source_born": 1988,
+      "mapped_peopleid": 17224,
+      "alternatives": [
+        {
+          "peopleid": 11271,
+          "name": "Janel Parrish",
+          "born": 1988,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1870,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 93999,
+      "source_name": "Park Hee-soon",
+      "source_born": 1970,
+      "mapped_peopleid": 17232,
+      "alternatives": [
+        {
+          "peopleid": 11221,
+          "name": "Hee-soon Park",
+          "born": 1970,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8902,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 96614,
+      "source_name": "Song Jia",
+      "source_born": 1980,
+      "mapped_peopleid": 17253,
+      "alternatives": [
+        {
+          "peopleid": 6969,
+          "name": "Song Jia",
+          "born": 1980,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5675,
+              "A"
+            ],
+            [
+              9004,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        },
+        {
+          "peopleid": 13787,
+          "name": "Jia Song",
+          "born": 1980,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8485,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 111640,
+      "source_name": "Munetaka Aoki",
+      "source_born": 1980,
+      "mapped_peopleid": 17319,
+      "alternatives": [
+        {
+          "peopleid": 418,
+          "name": "Munetaka Aoki",
+          "born": 1980,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 111683,
+      "source_name": "Jason Mantzoukas",
+      "source_born": 1972,
+      "mapped_peopleid": 17321,
+      "alternatives": [
+        {
+          "peopleid": 9474,
+          "name": "Jason Mantzoukas",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8625,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 113224,
+      "source_name": "Michaela Watkins",
+      "source_born": 1971,
+      "mapped_peopleid": 17329,
+      "alternatives": [
+        {
+          "peopleid": 15410,
+          "name": "Michaela Watkins",
+          "born": 1971,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8625,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 114366,
+      "source_name": "Checco Zalone",
+      "source_born": 1977,
+      "mapped_peopleid": 17340,
+      "alternatives": [
+        {
+          "peopleid": 16218,
+          "name": "Checco Zalone",
+          "born": 1977,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2017,
+              "A"
+            ],
+            [
+              6808,
+              "A"
+            ],
+            [
+              7690,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 114460,
+      "source_name": "Alexandra Jiménez",
+      "source_born": 1980,
+      "mapped_peopleid": 17342,
+      "alternatives": [
+        {
+          "peopleid": 6983,
+          "name": "Alexandra Jiménez",
+          "born": 1980,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8517,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 115290,
+      "source_name": "Lee Sun-kyun",
+      "source_born": 1975,
+      "mapped_peopleid": 17346,
+      "alternatives": [
+        {
+          "peopleid": 8443,
+          "name": "Sun-kyun Lee",
+          "born": 1975,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9175,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 118178,
+      "source_name": "Virginie Efira",
+      "source_born": 1977,
+      "mapped_peopleid": 17358,
+      "alternatives": [
+        {
+          "peopleid": 4082,
+          "name": "Virginie Efira",
+          "born": 1977,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8108,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 118606,
+      "source_name": "Janus Metz",
+      "source_born": 1974,
+      "mapped_peopleid": 17363,
+      "alternatives": [
+        {
+          "peopleid": 11382,
+          "name": "Janus Metz Pedersen",
+          "born": 1974,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7326,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 118711,
+      "source_name": "Xu Zheng",
+      "source_born": 1972,
+      "mapped_peopleid": 17364,
+      "alternatives": [
+        {
+          "peopleid": 16302,
+          "name": "Xu Zheng",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9094,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 119199,
+      "source_name": "Claude Perron",
+      "source_born": 1966,
+      "mapped_peopleid": 17370,
+      "alternatives": [
+        {
+          "peopleid": 11451,
+          "name": "Claude Perron",
+          "born": 1966,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2223,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 124402,
+      "source_name": "Masaki Okada",
+      "source_born": 1989,
+      "mapped_peopleid": 17406,
+      "alternatives": [
+        {
+          "peopleid": 10968,
+          "name": "Masaki Okada",
+          "born": 1989,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7313,
+              "A"
+            ],
+            [
+              8000,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 124644,
+      "source_name": "Lio Tipton",
+      "source_born": 1988,
+      "mapped_peopleid": 17407,
+      "alternatives": [
+        {
+          "peopleid": 14592,
+          "name": "Analeigh Tipton",
+          "born": 1988,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8927,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 124748,
+      "source_name": "Chris Renaud",
+      "source_born": 1966,
+      "mapped_peopleid": 17410,
+      "alternatives": [
+        {
+          "peopleid": 12257,
+          "name": "Chris Renaud",
+          "born": 1966,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2170,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 126486,
+      "source_name": "Riccardo Milani",
+      "source_born": 1958,
+      "mapped_peopleid": 17420,
+      "alternatives": [
+        {
+          "peopleid": 9928,
+          "name": "Riccardo Milani",
+          "born": 1958,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5671,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 126778,
+      "source_name": "Eddie Peng Yu-Yan",
+      "source_born": 1982,
+      "mapped_peopleid": 17423,
+      "alternatives": [
+        {
+          "peopleid": 11409,
+          "name": "Eddie Peng",
+          "born": 1982,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              987,
+              "A"
+            ],
+            [
+              9013,
+              "A"
+            ],
+            [
+              9028,
+              "A"
+            ],
+            [
+              9052,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 128026,
+      "source_name": "Huang Bo",
+      "source_born": 1974,
+      "mapped_peopleid": 17433,
+      "alternatives": [
+        {
+          "peopleid": 1478,
+          "name": "Huang Bo",
+          "born": 1974,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9094,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 128629,
+      "source_name": "Crystal Reed",
+      "source_born": 1985,
+      "mapped_peopleid": 17438,
+      "alternatives": [
+        {
+          "peopleid": 12189,
+          "name": "Crystal Reed",
+          "born": 1985,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8191,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 130984,
+      "source_name": "Jerry Lee",
+      "source_born": 1978,
+      "mapped_peopleid": 17450,
+      "alternatives": [
+        {
+          "peopleid": 8593,
+          "name": "Chen Li",
+          "born": 1978,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9089,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 137467,
+      "source_name": "Ben Wheatley",
+      "source_born": 1972,
+      "mapped_peopleid": 17484,
+      "alternatives": [
+        {
+          "peopleid": 15570,
+          "name": "Ben Wheatley",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5972,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 138781,
+      "source_name": "Robert Eggers",
+      "source_born": 1983,
+      "mapped_peopleid": 17488,
+      "alternatives": [
+        {
+          "peopleid": 4091,
+          "name": "Robert Eggers",
+          "born": 1983,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6356,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 142776,
+      "source_name": "Sylvain Marcel",
+      "source_born": 1964,
+      "mapped_peopleid": 17514,
+      "alternatives": [
+        {
+          "peopleid": 9489,
+          "name": "Sylvain Marcel",
+          "born": 1964,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              12,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 144216,
+      "source_name": "Ciara Bravo",
+      "source_born": 1997,
+      "mapped_peopleid": 17523,
+      "alternatives": [
+        {
+          "peopleid": 1723,
+          "name": "Ciara Bravo",
+          "born": 1997,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7626,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 144536,
+      "source_name": "Shinsuke Sato",
+      "source_born": 1970,
+      "mapped_peopleid": 17526,
+      "alternatives": [
+        {
+          "peopleid": 12960,
+          "name": "Shinsuke Sato",
+          "born": 1970,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7893,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 148881,
+      "source_name": "Aarif Rahman",
+      "source_born": 1987,
+      "mapped_peopleid": 17560,
+      "alternatives": [
+        {
+          "peopleid": 11968,
+          "name": "Aarif Rahman",
+          "born": 1987,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1977,
+              "A"
+            ],
+            [
+              6208,
+              "A"
+            ],
+            [
+              9031,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        },
+        {
+          "peopleid": 8376,
+          "name": "Aarif Lee",
+          "born": 1987,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9031,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 150698,
+      "source_name": "Song Joong-ki",
+      "source_born": 1985,
+      "mapped_peopleid": 17570,
+      "alternatives": [
+        {
+          "peopleid": 13788,
+          "name": "Joong-ki Song",
+          "born": 1985,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7546,
+              "A"
+            ],
+            [
+              8614,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 154000,
+      "source_name": "Essence Atkins",
+      "source_born": 1972,
+      "mapped_peopleid": 17573,
+      "alternatives": [
+        {
+          "peopleid": 585,
+          "name": "Essence Atkins",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1737,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 161932,
+      "source_name": "Jim Rash",
+      "source_born": 1971,
+      "mapped_peopleid": 17585,
+      "alternatives": [
+        {
+          "peopleid": 12100,
+          "name": "Jim Rash",
+          "born": 1971,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5981,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 164094,
+      "source_name": "Marin Ireland",
+      "source_born": 1979,
+      "mapped_peopleid": 17587,
+      "alternatives": [
+        {
+          "peopleid": 6708,
+          "name": "Marin Ireland",
+          "born": 1979,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              3244,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 165424,
+      "source_name": "Danny Sapani",
+      "source_born": 1970,
+      "mapped_peopleid": 17590,
+      "alternatives": [
+        {
+          "peopleid": 12920,
+          "name": "Danny Sapani",
+          "born": 1970,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7321,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 167564,
+      "source_name": "Paul Sparks",
+      "source_born": 1971,
+      "mapped_peopleid": 17593,
+      "alternatives": [
+        {
+          "peopleid": 13836,
+          "name": "Paul Sparks",
+          "born": 1971,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              3244,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 183812,
+      "source_name": "Jason O'Mara",
+      "source_born": 1972,
+      "mapped_peopleid": 17614,
+      "alternatives": [
+        {
+          "peopleid": 10898,
+          "name": "Jason O'Mara",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7321,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 188229,
+      "source_name": "Mr. Lawrence",
+      "source_born": 1969,
+      "mapped_peopleid": 17621,
+      "alternatives": [
+        {
+          "peopleid": 8307,
+          "name": "Doug Lawrence",
+          "born": 1969,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8810,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 191228,
+      "source_name": "Victoria Justice",
+      "source_born": 1993,
+      "mapped_peopleid": 17625,
+      "alternatives": [
+        {
+          "peopleid": 7180,
+          "name": "Victoria Justice",
+          "born": 1993,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9041,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 198847,
+      "source_name": "Jessie T. Usher",
+      "source_born": 1992,
+      "mapped_peopleid": 14922,
+      "alternatives": [
+        {
+          "peopleid": 14921,
+          "name": "Jessie Usher",
+          "born": 1992,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 202032,
+      "source_name": "Ralph Ineson",
+      "source_born": 1969,
+      "mapped_peopleid": 17632,
+      "alternatives": [
+        {
+          "peopleid": 6678,
+          "name": "Ralph Ineson",
+          "born": 1969,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6356,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 221115,
+      "source_name": "Daren Kagasoff",
+      "source_born": 1987,
+      "mapped_peopleid": 17693,
+      "alternatives": [
+        {
+          "peopleid": 7195,
+          "name": "Daren Kagasoff",
+          "born": 1987,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8331,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 221980,
+      "source_name": "Nathan Stewart-Jarrett",
+      "source_born": 1985,
+      "mapped_peopleid": 17701,
+      "alternatives": [
+        {
+          "peopleid": 14007,
+          "name": "Nathan Stewart-Jarrett",
+          "born": 1985,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2937,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 223532,
+      "source_name": "Grégory Gadebois",
+      "source_born": 1976,
+      "mapped_peopleid": 17708,
+      "alternatives": [
+        {
+          "peopleid": 4878,
+          "name": "Grégory Gadebois",
+          "born": 1976,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2850,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 230659,
+      "source_name": "Takeru Satoh",
+      "source_born": 1989,
+      "mapped_peopleid": 17745,
+      "alternatives": [
+        {
+          "peopleid": 12962,
+          "name": "Takeru Satoh",
+          "born": 1989,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 232006,
+      "source_name": "Nat Wolff",
+      "source_born": 1994,
+      "mapped_peopleid": 17754,
+      "alternatives": [
+        {
+          "peopleid": 15781,
+          "name": "Nat Wolff",
+          "born": 1994,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1786,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 233590,
+      "source_name": "Yoshitsugu Matsuoka",
+      "source_born": 1986,
+      "mapped_peopleid": 17764,
+      "alternatives": [
+        {
+          "peopleid": 9693,
+          "name": "Yoshitsugu Matsuoka",
+          "born": 1986,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8576,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 444211,
+      "source_name": "Shelley Hennig",
+      "source_born": 1987,
+      "mapped_peopleid": 17805,
+      "alternatives": [
+        {
+          "peopleid": 6089,
+          "name": "Shelley Hennig",
+          "born": 1987,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8331,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 452205,
+      "source_name": "Bobby Moynihan",
+      "source_born": 1977,
+      "mapped_peopleid": 17811,
+      "alternatives": [
+        {
+          "peopleid": 10328,
+          "name": "Bobby Moynihan",
+          "born": 1977,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8802,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 459980,
+      "source_name": "André Holland",
+      "source_born": 1979,
+      "mapped_peopleid": 17815,
+      "alternatives": [
+        {
+          "peopleid": 6292,
+          "name": "André Holland",
+          "born": 1979,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5467,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 531736,
+      "source_name": "Lee Je-hoon",
+      "source_born": 1984,
+      "mapped_peopleid": 17834,
+      "alternatives": [
+        {
+          "peopleid": 8408,
+          "name": "Je-hoon Lee",
+          "born": 1984,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7584,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 545087,
+      "source_name": "Jaime Camil",
+      "source_born": 1973,
+      "mapped_peopleid": 17848,
+      "alternatives": [
+        {
+          "peopleid": 2061,
+          "name": "Jaime Camil",
+          "born": 1973,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2200,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 572043,
+      "source_name": "Yang Mi",
+      "source_born": 1986,
+      "mapped_peopleid": 16010,
+      "alternatives": [
+        {
+          "peopleid": 9895,
+          "name": "Yang Mi",
+          "born": 1986,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 586757,
+      "source_name": "Adèle Exarchopoulos",
+      "source_born": 1993,
+      "mapped_peopleid": 17907,
+      "alternatives": [
+        {
+          "peopleid": 4294,
+          "name": "Adèle Exarchopoulos",
+          "born": 1993,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1946,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 928906,
+      "source_name": "Juliet Rylance",
+      "source_born": 1979,
+      "mapped_peopleid": 17942,
+      "alternatives": [
+        {
+          "peopleid": 12757,
+          "name": "Juliet Rylance",
+          "born": 1979,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7525,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 931254,
+      "source_name": "Tse Kwan-Ho",
+      "source_born": 1963,
+      "mapped_peopleid": 17959,
+      "alternatives": [
+        {
+          "peopleid": 14780,
+          "name": "Tse Kwan Ho",
+          "born": 1963,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2568,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 932533,
+      "source_name": "Stefano Sollima",
+      "source_born": 1966,
+      "mapped_peopleid": 17967,
+      "alternatives": [
+        {
+          "peopleid": 13759,
+          "name": "Stefano Sollima",
+          "born": 1966,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1754,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 932967,
+      "source_name": "Mahershala Ali",
+      "source_born": 1974,
+      "mapped_peopleid": 17970,
+      "alternatives": [
+        {
+          "peopleid": 215,
+          "name": "Mahershala Ali",
+          "born": 1974,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5467,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 940339,
+      "source_name": "Sean Lau Ching-Wan",
+      "source_born": 1964,
+      "mapped_peopleid": 18000,
+      "alternatives": [
+        {
+          "peopleid": 8267,
+          "name": "Sean Lau",
+          "born": 1964,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              1982,
+              "A"
+            ],
+            [
+              9098,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 970753,
+      "source_name": "Maite Perroni",
+      "source_born": 1983,
+      "mapped_peopleid": 18029,
+      "alternatives": [
+        {
+          "peopleid": 11452,
+          "name": "Maite Perroni",
+          "born": 1983,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8892,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 973667,
+      "source_name": "Rosa Salazar",
+      "source_born": 1985,
+      "mapped_peopleid": 18033,
+      "alternatives": [
+        {
+          "peopleid": 12829,
+          "name": "Rosa Salazar",
+          "born": 1985,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1005852,
+      "source_name": "Janelle Monáe",
+      "source_born": 1985,
+      "mapped_peopleid": 18064,
+      "alternatives": [
+        {
+          "peopleid": 10171,
+          "name": "Janelle Monáe",
+          "born": 1985,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5467,
+              "A"
+            ],
+            [
+              5737,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1008607,
+      "source_name": "Sophie Nélisse",
+      "source_born": 2000,
+      "mapped_peopleid": 18068,
+      "alternatives": [
+        {
+          "peopleid": 10846,
+          "name": "Sophie Nélisse",
+          "born": 2000,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              2829,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1024395,
+      "source_name": "Don Lee",
+      "source_born": 1971,
+      "mapped_peopleid": 18089,
+      "alternatives": [
+        {
+          "peopleid": 9027,
+          "name": "Dong-seok Ma",
+          "born": 1971,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8768,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1030512,
+      "source_name": "Dayo Okeniyi",
+      "source_born": 1988,
+      "mapped_peopleid": 18103,
+      "alternatives": [
+        {
+          "peopleid": 10977,
+          "name": "Dayo Okeniyi",
+          "born": 1988,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8596,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1042728,
+      "source_name": "Úrsula Corberó",
+      "source_born": 1989,
+      "mapped_peopleid": 18119,
+      "alternatives": [
+        {
+          "peopleid": 2958,
+          "name": "Úrsula Corberó",
+          "born": 1989,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8361,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1062343,
+      "source_name": "Kanna Hashimoto",
+      "source_born": 1999,
+      "mapped_peopleid": 18146,
+      "alternatives": [
+        {
+          "peopleid": 5919,
+          "name": "Kanna Hashimoto",
+          "born": 1999,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7313,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1072776,
+      "source_name": "Ayana Taketatsu",
+      "source_born": 1989,
+      "mapped_peopleid": 18161,
+      "alternatives": [
+        {
+          "peopleid": 14308,
+          "name": "Ayana Taketatsu",
+          "born": 1989,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8576,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1083010,
+      "source_name": "Letitia Wright",
+      "source_born": 1993,
+      "mapped_peopleid": 18184,
+      "alternatives": [
+        {
+          "peopleid": 15870,
+          "name": "Letitia Wright",
+          "born": 1993,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9202,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1121169,
+      "source_name": "Izïa Higelin",
+      "source_born": 1990,
+      "mapped_peopleid": 18242,
+      "alternatives": [
+        {
+          "peopleid": 6772,
+          "name": "Izïa",
+          "born": 1990,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6574,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1149129,
+      "source_name": "Alfonso Dosal",
+      "source_born": 1985,
+      "mapped_peopleid": 18290,
+      "alternatives": [
+        {
+          "peopleid": 3810,
+          "name": "Alfonso Dosal",
+          "born": 1985,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7945,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1152019,
+      "source_name": "Ashton Sanders",
+      "source_born": 1995,
+      "mapped_peopleid": 18299,
+      "alternatives": [
+        {
+          "peopleid": 12875,
+          "name": "Ashton Sanders",
+          "born": 1995,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5467,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1173214,
+      "source_name": "Tong Liya",
+      "source_born": 1984,
+      "mapped_peopleid": 18337,
+      "alternatives": [
+        {
+          "peopleid": 15958,
+          "name": "Tongli Ya",
+          "born": 1984,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9088,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1181313,
+      "source_name": "Maisie Williams",
+      "source_born": 1997,
+      "mapped_peopleid": 18356,
+      "alternatives": [
+        {
+          "peopleid": 15666,
+          "name": "Maisie Williams",
+          "born": 1997,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1181329,
+      "source_name": "Timothy Simons",
+      "source_born": 1978,
+      "mapped_peopleid": 18359,
+      "alternatives": [
+        {
+          "peopleid": 13592,
+          "name": "Timothy Simons",
+          "born": 1970,
+          "birth_agrees": false,
+          "shared_movie_role_evidence": [
+            [
+              6571,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": true,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1183917,
+      "source_name": "Lily Gladstone",
+      "source_born": 1986,
+      "mapped_peopleid": 18371,
+      "alternatives": [
+        {
+          "peopleid": 5193,
+          "name": "Lily Gladstone",
+          "born": 1986,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5468,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1222596,
+      "source_name": "Justin Hartley",
+      "source_born": 1977,
+      "mapped_peopleid": 18452,
+      "alternatives": [
+        {
+          "peopleid": 5896,
+          "name": "Justin Hartley",
+          "born": 1977,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7702,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1248340,
+      "source_name": "Haruka Tomatsu",
+      "source_born": 1990,
+      "mapped_peopleid": 18509,
+      "alternatives": [
+        {
+          "peopleid": 14636,
+          "name": "Haruka Tomatsu",
+          "born": 1990,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8576,
+              "A"
+            ],
+            [
+              8962,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1277364,
+      "source_name": "Jack Griffo",
+      "source_born": 1996,
+      "mapped_peopleid": 18586,
+      "alternatives": [
+        {
+          "peopleid": 5503,
+          "name": "Jack Griffo",
+          "born": 1996,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7626,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1277583,
+      "source_name": "Bianca A. Santos",
+      "source_born": 1990,
+      "mapped_peopleid": 18587,
+      "alternatives": [
+        {
+          "peopleid": 12910,
+          "name": "Bianca A. Santos",
+          "born": 1990,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8331,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1279598,
+      "source_name": "Ryan Zheng",
+      "source_born": 1986,
+      "mapped_peopleid": 7200,
+      "alternatives": [
+        {
+          "peopleid": 16300,
+          "name": "Kai Zheng",
+          "born": 1986,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              987,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1299243,
+      "source_name": "Uhm Ji-won",
+      "source_born": 1977,
+      "mapped_peopleid": 18652,
+      "alternatives": [
+        {
+          "peopleid": 14882,
+          "name": "Ji-won Uhm",
+          "born": 1977,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6408,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1299287,
+      "source_name": "Jin Goo",
+      "source_born": 1980,
+      "mapped_peopleid": 18654,
+      "alternatives": [
+        {
+          "peopleid": 6987,
+          "name": "Goo Jin",
+          "born": 1980,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7510,
+              "A"
+            ],
+            [
+              8294,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1344903,
+      "source_name": "Yu Hewei",
+      "source_born": 1971,
+      "mapped_peopleid": 18741,
+      "alternatives": [
+        {
+          "peopleid": 16159,
+          "name": "Hewei Yu",
+          "born": 1971,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7352,
+              "A"
+            ],
+            [
+              9040,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1350469,
+      "source_name": "Andrew Bachelor",
+      "source_born": 1988,
+      "mapped_peopleid": 18757,
+      "alternatives": [
+        {
+          "peopleid": 695,
+          "name": "Andrew Bachelor",
+          "born": 1988,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7850,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1363054,
+      "source_name": "Cosmo Jarvis",
+      "source_born": 1989,
+      "mapped_peopleid": 18787,
+      "alternatives": [
+        {
+          "peopleid": 6882,
+          "name": "Cosmo Jarvis",
+          "born": 1989,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6970,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1371049,
+      "source_name": "Billy Howle",
+      "source_born": 1989,
+      "mapped_peopleid": 18811,
+      "alternatives": [
+        {
+          "peopleid": 6436,
+          "name": "Billy Howle",
+          "born": 1989,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7327,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1373737,
+      "source_name": "Florence Pugh",
+      "source_born": 1996,
+      "mapped_peopleid": 18822,
+      "alternatives": [
+        {
+          "peopleid": 11838,
+          "name": "Florence Pugh",
+          "born": 1996,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6970,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1397778,
+      "source_name": "Anya Taylor-Joy",
+      "source_born": 1996,
+      "mapped_peopleid": 18884,
+      "alternatives": [
+        {
+          "peopleid": 14427,
+          "name": "Anya Taylor-Joy",
+          "born": 1996,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              6356,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1399531,
+      "source_name": "Billie Lourd",
+      "source_born": 1992,
+      "mapped_peopleid": 18888,
+      "alternatives": [
+        {
+          "peopleid": 8878,
+          "name": "Billie Lourd",
+          "born": 1992,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1423519,
+      "source_name": "Oona Laurence",
+      "source_born": 2002,
+      "mapped_peopleid": 18935,
+      "alternatives": [
+        {
+          "peopleid": 8279,
+          "name": "Oona Laurence",
+          "born": 2002,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8015,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1440574,
+      "source_name": "Charlie Plummer",
+      "source_born": 1999,
+      "mapped_peopleid": 18963,
+      "alternatives": [
+        {
+          "peopleid": 11636,
+          "name": "Charlie Plummer",
+          "born": 1999,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8991,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1447932,
+      "source_name": "Winston Duke",
+      "source_born": 1986,
+      "mapped_peopleid": 18979,
+      "alternatives": [
+        {
+          "peopleid": 3933,
+          "name": "Winston Duke",
+          "born": 1986,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              9202,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1483976,
+      "source_name": "Maddie Ziegler",
+      "source_born": 2002,
+      "mapped_peopleid": 19065,
+      "alternatives": [
+        {
+          "peopleid": 16324,
+          "name": "Maddie Ziegler",
+          "born": 2002,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              5945,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1505938,
+      "source_name": "Karla Sofía Gascón",
+      "source_born": 1972,
+      "mapped_peopleid": 19112,
+      "alternatives": [
+        {
+          "peopleid": 5002,
+          "name": "Carlos Gascón",
+          "born": 1972,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8295,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": true,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1544991,
+      "source_name": "Jang Jae-hyun",
+      "source_born": 1981,
+      "mapped_peopleid": 19197,
+      "alternatives": [
+        {
+          "peopleid": 6855,
+          "name": "Jae-hyun Jang",
+          "born": 1981,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              8780,
+              "D"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1573819,
+      "source_name": "Liu Haoran",
+      "source_born": 1997,
+      "mapped_peopleid": 19243,
+      "alternatives": [
+        {
+          "peopleid": 8736,
+          "name": "Haoran Liu",
+          "born": 1997,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7237,
+              "A"
+            ],
+            [
+              9096,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1631759,
+      "source_name": "Alexander Petrov",
+      "source_born": 1989,
+      "mapped_peopleid": 19325,
+      "alternatives": [
+        {
+          "peopleid": 11491,
+          "name": "Alexander Petrov",
+          "born": 1989,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 1785744,
+      "source_name": "Karry Wang",
+      "source_born": 1999,
+      "mapped_peopleid": 19581,
+      "alternatives": [
+        {
+          "peopleid": 7199,
+          "name": "Wangjun Kai",
+          "born": 1999,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7352,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 2223265,
+      "source_name": "Jackson Yee",
+      "source_born": 2000,
+      "mapped_peopleid": 20057,
+      "alternatives": [
+        {
+          "peopleid": 16067,
+          "name": "Jackson Yi",
+          "born": 2000,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [
+            [
+              7352,
+              "A"
+            ]
+          ],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": false,
+            "death": false
+          }
+        }
+      ]
+    },
+    {
+      "tmdb_id": 2368848,
+      "source_name": "Chen Hao",
+      "source_born": 1979,
+      "mapped_peopleid": 20177,
+      "alternatives": [
+        {
+          "peopleid": 5787,
+          "name": "Chen Hao",
+          "born": 1979,
+          "birth_agrees": true,
+          "shared_movie_role_evidence": [],
+          "original_metadata_conflicts": {
+            "birth": false,
+            "gender": true,
+            "death": false
+          }
+        }
+      ]
+    }
+  ],
+  "deferred_people": [
+    {
+      "source_id": 72414,
+      "reason": "Source person details unavailable"
+    },
+    {
+      "source_id": 105442,
+      "name": "Mohan Joshi",
+      "reason": "Existing name candidates need identity review",
+      "candidates": [
+        7126
+      ],
+      "strong_evidence": [],
+      "candidate_context": [
+        {
+          "peopleid": 7126,
+          "source_born": null,
+          "existing_born": 1945,
+          "shared_movie_role_evidence": []
+        }
+      ]
+    },
+    {
+      "source_id": 134340,
+      "name": "Edan Gross",
+      "reason": "Existing name candidates need identity review",
+      "candidates": [
+        5522
+      ],
+      "strong_evidence": [],
+      "candidate_context": [
+        {
+          "peopleid": 5522,
+          "source_born": null,
+          "existing_born": 1978,
+          "shared_movie_role_evidence": []
+        }
+      ]
+    },
+    {
+      "source_id": 136454,
+      "reason": "Source person details unavailable"
+    },
+    {
+      "source_id": 1037917,
+      "reason": "Source person details unavailable"
+    },
+    {
+      "source_id": 1158780,
+      "name": "Archana",
+      "reason": "Existing name candidates need identity review",
+      "candidates": [
+        451
+      ],
+      "strong_evidence": [],
+      "candidate_context": [
+        {
+          "peopleid": 451,
+          "source_born": null,
+          "existing_born": 1981,
+          "shared_movie_role_evidence": []
+        }
+      ]
+    },
+    {
+      "source_id": 1349308,
+      "reason": "Source person details unavailable"
+    }
+  ]
+}

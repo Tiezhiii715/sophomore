@@ -1,0 +1,8 @@
+{
+  "source": "assignment4/data/source_research/tmdb_crawl/audit.sqlite",
+  "movie_tmdb_id": 362682,
+  "movie_title": "Goodbye Mr. Loser",
+  "actor_tmdb_id": 1519026,
+  "actor_present": true,
+  "existing_peopleid": 13396
+}

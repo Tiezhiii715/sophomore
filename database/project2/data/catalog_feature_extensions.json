@@ -1,0 +1,126 @@
+{
+  "base_movies": 9951,
+  "extensions": [
+    {
+      "movieid": 10705,
+      "metadata_file": "task3_mcr_20261206/movie_import_verification.json",
+      "jina_vector_file": "task3_mcr_20261206/wandering_earth_jina.npy",
+      "minilm_vector_file": "task3_mcr_20261206/wandering_earth_minilm.npy"
+    },
+    {
+      "movieid": 10708,
+      "metadata_file": "task3_yjx_20261206/47002_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_20261206/47002_jina.npy",
+      "minilm_vector_file": "task3_yjx_20261206/47002_minilm.npy"
+    },
+    {
+      "movieid": 10707,
+      "metadata_file": "task3_yjx_20261206/47333_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_20261206/47333_jina.npy",
+      "minilm_vector_file": "task3_yjx_20261206/47333_minilm.npy"
+    },
+    {
+      "movieid": 10706,
+      "metadata_file": "task3_yjx_20261206/372058_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_20261206/372058_jina.npy",
+      "minilm_vector_file": "task3_yjx_20261206/372058_minilm.npy"
+    },
+    {
+      "movieid": 10709,
+      "metadata_file": "task3_yjx_20261206/406997_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_20261206/406997_jina.npy",
+      "minilm_vector_file": "task3_yjx_20261206/406997_minilm.npy"
+    },
+    {
+      "movieid": 10715,
+      "metadata_file": "task3_yjx_additional_20261206/10376_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/10376_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/10376_minilm.npy"
+    },
+    {
+      "movieid": 10713,
+      "metadata_file": "task3_yjx_additional_20261206/28178_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/28178_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/28178_minilm.npy"
+    },
+    {
+      "movieid": 10714,
+      "metadata_file": "task3_yjx_additional_20261206/43949_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/43949_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/43949_minilm.npy"
+    },
+    {
+      "movieid": 10717,
+      "metadata_file": "task3_yjx_additional_20261206/269149_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/269149_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/269149_minilm.npy"
+    },
+    {
+      "movieid": 10716,
+      "metadata_file": "task3_yjx_additional_20261206/365045_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/365045_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/365045_minilm.npy"
+    },
+    {
+      "movieid": 10711,
+      "metadata_file": "task3_yjx_additional_20261206/417419_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/417419_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/417419_minilm.npy"
+    },
+    {
+      "movieid": 10710,
+      "metadata_file": "task3_yjx_additional_20261206/532753_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/532753_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/532753_minilm.npy"
+    },
+    {
+      "movieid": 10712,
+      "metadata_file": "task3_yjx_additional_20261206/575813_catalog_metadata.json",
+      "jina_vector_file": "task3_yjx_additional_20261206/575813_jina.npy",
+      "minilm_vector_file": "task3_yjx_additional_20261206/575813_minilm.npy"
+    },
+    {
+      "movieid": 10718,
+      "metadata_file": "task3_user11_survey_20261206/194_catalog_metadata.json",
+      "jina_vector_file": "task3_user11_survey_20261206/194_jina.npy",
+      "minilm_vector_file": "task3_user11_survey_20261206/194_minilm.npy"
+    },
+    {
+      "movieid": 10719,
+      "metadata_file": "task3_user11_survey_20261206/1173076_catalog_metadata.json",
+      "jina_vector_file": "task3_user11_survey_20261206/1173076_jina.npy",
+      "minilm_vector_file": "task3_user11_survey_20261206/1173076_minilm.npy"
+    },
+    {
+      "movieid": 10724,
+      "metadata_file": "task3_danse_20261210/44708_catalog_metadata.json",
+      "jina_vector_file": "task3_danse_20261210/44708_jina.npy",
+      "minilm_vector_file": "task3_danse_20261210/44708_minilm.npy"
+    },
+    {
+      "movieid": 10721,
+      "metadata_file": "task3_danse_20261210/543762_catalog_metadata.json",
+      "jina_vector_file": "task3_danse_20261210/543762_jina.npy",
+      "minilm_vector_file": "task3_danse_20261210/543762_minilm.npy"
+    },
+    {
+      "movieid": 10722,
+      "metadata_file": "task3_danse_20261210/695932_catalog_metadata.json",
+      "jina_vector_file": "task3_danse_20261210/695932_jina.npy",
+      "minilm_vector_file": "task3_danse_20261210/695932_minilm.npy"
+    },
+    {
+      "movieid": 10720,
+      "metadata_file": "task3_danse_20261210/1391021_catalog_metadata.json",
+      "jina_vector_file": "task3_danse_20261210/1391021_jina.npy",
+      "minilm_vector_file": "task3_danse_20261210/1391021_minilm.npy"
+    },
+    {
+      "movieid": 10723,
+      "metadata_file": "task3_danse_20261210/1546855_catalog_metadata.json",
+      "jina_vector_file": "task3_danse_20261210/1546855_jina.npy",
+      "minilm_vector_file": "task3_danse_20261210/1546855_minilm.npy"
+    }
+  ],
+  "current_movies": 9971
+}

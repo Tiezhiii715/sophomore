@@ -1,0 +1,433 @@
+{
+  "started_at_utc": "2026-12-03T09:16:35Z",
+  "selection": "First movieids within four unmatched-status groups: 7/6/3/4; diagnostic sample, not random or representative.",
+  "movies": [
+    {
+      "movieid": 3,
+      "title": "Ali Zaoua, prince de la rue",
+      "year_released": 2000,
+      "country": "ma",
+      "runtime": 90,
+      "directors": [
+        "Nabil Ayouch"
+      ],
+      "actors": [
+        "Saïd Taghmaoui"
+      ],
+      "current_status": "候选证据不足，未通过匹配规则",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 31,
+      "title": "Elippathayam",
+      "year_released": 1981,
+      "country": "in",
+      "runtime": 121,
+      "directors": [
+        "Adoor Gopalakrishnan"
+      ],
+      "actors": [
+        "Jalaja",
+        "Karamana Janardanan Nair",
+        "Sharada"
+      ],
+      "current_status": "候选证据不足，未通过匹配规则",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 35,
+      "title": "Gondhalat Gondhal",
+      "year_released": 1981,
+      "country": "in",
+      "runtime": null,
+      "directors": [
+        "V.K. Naik"
+      ],
+      "actors": [
+        "Ashok Saraf",
+        "Ranjana",
+        "Ravindra Mahajani"
+      ],
+      "current_status": "候选证据不足，未通过匹配规则",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 77,
+      "title": "Pásla kone na betóne",
+      "year_released": 1982,
+      "country": "cz",
+      "runtime": null,
+      "directors": [
+        "Štefan Uher"
+      ],
+      "actors": [
+        "Milka Zimková",
+        "Veronika Jeníková"
+      ],
+      "current_status": "候选证据不足，未通过匹配规则",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 82,
+      "title": "Potomok Chingis-Khana",
+      "year_released": 1928,
+      "country": "ru",
+      "runtime": null,
+      "directors": [
+        "Vsevolod Pudovkin"
+      ],
+      "actors": [
+        "Valéry Inkijinoff"
+      ],
+      "current_status": "候选证据不足，未通过匹配规则",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 91,
+      "title": "Shankarabharanam",
+      "year_released": 1979,
+      "country": "in",
+      "runtime": 137,
+      "directors": [
+        "K. Vishwanath"
+      ],
+      "actors": [
+        "Chandra Mohan",
+        "J.V. Somayajulu",
+        "Manju Bhargavi"
+      ],
+      "current_status": "候选证据不足，未通过匹配规则",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 92,
+      "title": "Sitanda",
+      "year_released": 2006,
+      "country": "ng",
+      "runtime": null,
+      "directors": [],
+      "actors": [
+        "Ali Nuhu",
+        "Bimbo Manuel",
+        "Stephanie Okereke"
+      ],
+      "current_status": "候选证据不足，未通过匹配规则",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 17,
+      "title": "Da Nao Tian Gong",
+      "year_released": 1965,
+      "country": "cn",
+      "runtime": 106,
+      "directors": [
+        "Laiming Wan"
+      ],
+      "actors": [],
+      "current_status": "未找到符合规则且有简介的候选",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 104,
+      "title": "Vojna i mir",
+      "year_released": 1966,
+      "country": "ru",
+      "runtime": null,
+      "directors": [
+        "Sergei Bondarchuk"
+      ],
+      "actors": [
+        "Lyudmila Savelyeva",
+        "Sergei Bondarchuk",
+        "Vyacheslav Tikhonov"
+      ],
+      "current_status": "未找到符合规则且有简介的候选",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 107,
+      "title": "Zawgat Ragol Mohim",
+      "year_released": 1987,
+      "country": "eg",
+      "runtime": null,
+      "directors": [
+        "Mohamed Khan"
+      ],
+      "actors": [
+        "Ahmed Zaki",
+        "Mervat Amin"
+      ],
+      "current_status": "未找到符合规则且有简介的候选",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 171,
+      "title": "La Ta Da Wang Yu Ji",
+      "year_released": 1986,
+      "country": "cn",
+      "runtime": 85,
+      "directors": [
+        "Kōichi Mashimo",
+        "Shanchun Yan",
+        "Yunda Qian"
+      ],
+      "actors": [
+        "Chikao Otsuka",
+        "Katsuji Mori",
+        "Kyouko Tonguu",
+        "Shimazu Saeko",
+        "Toku Nishio"
+      ],
+      "current_status": "未找到符合规则且有简介的候选",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 455,
+      "title": "The Incredibly Strange Creatures Who Stopped Living and Beca",
+      "year_released": 1964,
+      "country": "us",
+      "runtime": 82,
+      "directors": [
+        "Ray Dennis Steckler"
+      ],
+      "actors": [],
+      "current_status": "未找到符合规则且有简介的候选",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 468,
+      "title": "Le Roi et l'Oiseau",
+      "year_released": 1952,
+      "country": "fr",
+      "runtime": 63,
+      "directors": [
+        "Paul Grimault"
+      ],
+      "actors": [
+        "Jean Martin",
+        "Pascal Mazzotti",
+        "Raymond Bussières"
+      ],
+      "current_status": "未找到符合规则且有简介的候选",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 22,
+      "title": "Devdas",
+      "year_released": 2002,
+      "country": "in",
+      "runtime": 128,
+      "directors": [
+        "Sanjay Leela Bhansali",
+        "Shakti Samanta"
+      ],
+      "actors": [
+        "Aishwarya Rai",
+        "Madhuri Dixit",
+        "Prosenjit Chatterjee",
+        "Shah Rukh Khan",
+        "Tapas Paul"
+      ],
+      "current_status": "多个候选均获支持，无法唯一确定",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 343,
+      "title": "Anna Christie",
+      "year_released": 1930,
+      "country": "us",
+      "runtime": 89,
+      "directors": [
+        "Clarence Brown",
+        "Jacques Feyder"
+      ],
+      "actors": [
+        "Charles Bickford",
+        "George F. Marion",
+        "Greta Garbo",
+        "Hans Junkermann",
+        "Marie Dressler"
+      ],
+      "current_status": "多个候选均获支持，无法唯一确定",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 2362,
+      "title": "Shadow of Chinatown",
+      "year_released": 1936,
+      "country": "us",
+      "runtime": 71,
+      "directors": [
+        "Robert F. Hill"
+      ],
+      "actors": [
+        "Bela Lugosi"
+      ],
+      "current_status": "多个候选均获支持，无法唯一确定",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 865,
+      "title": "You Can Count on Me",
+      "year_released": 2000,
+      "country": "us",
+      "runtime": 111,
+      "directors": [
+        "Kenneth Lonergan"
+      ],
+      "actors": [
+        "Jon Tenney",
+        "Laura Linney",
+        "Mark Ruffalo",
+        "Matthew Broderick",
+        "Rory Culkin"
+      ],
+      "current_status": "外部编号配对冲突，暂未采用",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 1303,
+      "title": "He's Just Not That Into You",
+      "year_released": 2009,
+      "country": "us",
+      "runtime": 129,
+      "directors": [
+        "Ken Kwapis"
+      ],
+      "actors": [
+        "Ben Affleck",
+        "Bradley Cooper",
+        "Drew Barrymore",
+        "Ginnifer Goodwin",
+        "Jennifer Aniston",
+        "Jennifer Connelly",
+        "Justin Long",
+        "Kevin Connolly",
+        "Kris Kristofferson",
+        "Scarlett Johansson"
+      ],
+      "current_status": "外部编号配对冲突，暂未采用",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    },
+    {
+      "movieid": 1321,
+      "title": "The Avengers",
+      "year_released": 2012,
+      "country": "us",
+      "runtime": 143,
+      "directors": [
+        "Joss Whedon"
+      ],
+      "actors": [
+        "Chris Evans",
+        "Chris Hemsworth",
+        "Clark Gregg",
+        "Cobie Smulders",
+        "Jeremy Renner",
+        "Mark Ruffalo",
+        "Robert (Jr.) Downey",
+        "Samuel L. Jackson",
+        "Scarlett Johansson",
+        "Stellan Skarsgård",
+        "Tom Hiddleston"
+      ],
+      "current_status": "外部编号配对冲突，暂未采用",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 1,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "疑似组合已逐组核查，未发现重复"
+    },
+    {
+      "movieid": 2370,
+      "title": "Gishiki",
+      "year_released": 1971,
+      "country": "jp",
+      "runtime": 123,
+      "directors": [
+        "Nagisa Oshima"
+      ],
+      "actors": [
+        "Nobuko Otowa"
+      ],
+      "current_status": "外部编号配对冲突，暂未采用",
+      "description_status": "尚未填入project2",
+      "external_id_status": "尚未写入可靠的映射",
+      "new_old_pairs_flagged_for_review": 0,
+      "deletion_status": "未删除",
+      "comparison_with_new_1500": "未命中记录的疑似重复筛选条件"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "candidate_count": 3145,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 6259,
+      "title": "Bridesmaids",
+      "year_released": 2011,
+      "score": 3.89,
+      "positive_support": 3.89,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 1552,
+      "title": "Love Me Tonight",
+      "year_released": 1932,
+      "score": 3.8,
+      "positive_support": 3.8,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 7948,
+      "title": "Heart Attack",
+      "year_released": 2015,
+      "score": 3.78,
+      "positive_support": 3.78,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 5119,
+      "title": "Alfie",
+      "year_released": 1966,
+      "score": 3.74,
+      "positive_support": 3.74,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 1994,
+      "title": "Camille redouble",
+      "year_released": 2012,
+      "score": 3.69,
+      "positive_support": 3.69,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 9579,
+      "title": "Rifkin’s Festival",
+      "year_released": 2020,
+      "score": 3.65,
+      "positive_support": 3.65,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 2224,
+      "title": "Enfin veuve",
+      "year_released": 2007,
+      "score": 3.64,
+      "positive_support": 3.64,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 918,
+      "title": "The Knack …and How to Get It",
+      "year_released": 1965,
+      "score": 3.57,
+      "positive_support": 3.57,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 4333,
+      "title": "Walking and Talking",
+      "year_released": 1996,
+      "score": 3.48,
+      "positive_support": 3.48,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9201,
+      "title": "Starting Over Again",
+      "year_released": 2014,
+      "score": 3.34,
+      "positive_support": 3.34,
+      "negative_penalty": 0.0
+    }
+  ]
+}

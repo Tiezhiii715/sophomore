@@ -1,0 +1,301 @@
+﻿查询序号,目标编号,目标电影,候选编号,候选电影,相关程度0到3,评分理由
+1,969,Interstellar,1705,Prometheus,2,团队远赴宇宙探索并面对人类未来危机
+1,969,Interstellar,8529,Star Trek Beyond,2,团队探索未知太空并应对航行危机
+1,969,Interstellar,9690,Spaceman,1,同为太空任务，核心却是婚姻与孤独
+1,969,Interstellar,9878,Books of Blood,0,仅有时空和旅程措辞，未体现太空探索主线
+1,969,Interstellar,10255,Strange World,1,未知世界探险相近，但非星际航行
+1,969,Interstellar,10416,The Great Flood,1,人类存续任务有联系，主要事件是洪灾逃生
+2,1037,Inception,1330,Identity Thief,1,盗窃与身份受损有关，但并非意识入侵
+2,1037,Inception,6347,The Spanish Prisoner,2,秘密发明、公司利益与背叛形成关联的商业阴谋
+2,1037,Inception,7333,Assassin's Creed,2,技术进入记忆与秘密组织行动，核心设定相关
+2,1037,Inception,8509,Sneakers,3,专业团队被迫实施高技术秘密盗窃并卷入阴谋
+2,1037,Inception,9478,Tenet,2,超常物理规则下的秘密谍报任务，目标与冲突相关
+2,1037,Inception,9800,The Creator,1,同为高科技秘密任务，主线是战争与追杀
+3,10191,流浪地球2,6282,Sunshine,3,太阳危机下以太空工程任务挽救地球和人类
+3,10191,流浪地球2,7845,Fantastic Four,1,超能力团队拯救地球，缺少迁徙与工程求生主线
+3,10191,流浪地球2,8020,Independence Day: Resurgence,2,全球联合依靠技术阻止人类灭绝
+3,10191,流浪地球2,9469,Project Gemini,3,地球资源危机迫使人类远赴太空寻找新家园
+3,10191,流浪地球2,9515,The Tomorrow War,2,人类面临灭绝并联合执行跨时空救援任务
+3,10191,流浪地球2,9546,Voyagers,2,为人类未来远航殖民，但主要冲突转向船内秩序
+4,10414,哪吒之魔童闹海,982,Kung Fu Panda 2,2,东方幻想英雄面对身份与过往试炼并守护同伴
+4,10414,哪吒之魔童闹海,4347,Zardoz,1,凡人与不朽者的关系有关，具体目标与冲突不同
+4,10414,哪吒之魔童闹海,7168,Nézhà Nào Hǎi,3,同一哪吒神话人物与龙族、天庭冲突
+4,10414,哪吒之魔童闹海,9070,ONE PIECE FILM Z,1,伙伴受变身影响并对抗危及大众的敌人，核心神话冲突不同
+4,10414,哪吒之魔童闹海,9376,Raya and the Last Dragon,3,人与龙的关系、牺牲复苏与修复分裂世界的冒险
+4,10414,哪吒之魔童闹海,9771,新神榜：哪吒重生,3,同为哪吒身份觉醒、重获力量并保护亲友
+5,7514,Coco,2485,El Cid,0,历史英雄征战与音乐梦想、亡灵家族探索无关
+5,7514,Coco,2494,El inmigrante latino,2,追逐音乐梦想并在旅途中遇到音乐导师
+5,7514,Coco,2842,The Mask of Zorro,0,复仇与英雄继承并非音乐和家族历史探索
+5,7514,Coco,6387,El hijo de la novia,1,家族与过去有联系，但主要是成年人的生活危机
+5,7514,Coco,6747,Una aventura llamada Menudo,1,音乐人与旅途冒险有关，未涉及家族秘密和亡灵世界
+5,7514,Coco,10284,Trolls Band Together,2,围绕音乐天赋展开家族团聚与救援之旅
+6,10642,热辣滚烫,3275,Jian Hu Nu Xia Qiu Jin,1,女性通过行动争取自主，但主线是历史革命
+6,10642,热辣滚烫,7702,The Challenger,3,弱势者接受拳击教练训练，借拳击改变生活
+6,10642,热辣滚烫,8045,Jiān Bǐng Xiá,1,失意后重新追梦有关，但电影创作与拳击训练不同
+6,10642,热辣滚烫,8865,Piklik Foh,0,赛车救妹妹的犯罪行动，不是拳击自我成长
+6,10642,热辣滚烫,9052,Jī Zhàn,3,拳击师徒关系与重建生活信心是核心
+6,10642,热辣滚烫,9066,Guru,3,年轻女性接受拳击教练训练并面对赛场外困难
+7,1216,The Matrix,3958,Commando,0,Matrix只是人物姓名；绑架救女与电脑统治无关
+7,1216,The Matrix,3994,Double Team,0,逃亡和营救家庭没有黑客反抗机器统治的主线
+7,1216,The Matrix,8509,Sneakers,2,黑客团队反抗掌握技术的强权阴谋
+7,1216,The Matrix,9509,Mars Express,2,未来人机社会的黑客与机器人秘密，核心冲突有关
+7,1216,The Matrix,9602,Atlas,2,人类与失控人工智能的对抗与信任
+7,1216,The Matrix,9648,The Matrix Resurrections,3,同一Matrix世界与Neo的记忆、现实问题
+8,1341,The Martian,1325,Gravity,3,航天事故后失联、资源紧缺并谋求生还
+8,1341,The Martian,1984,Buried,2,被困孤立环境且资源有限，依靠通讯争取生存
+8,1341,The Martian,4266,Silent Running,1,同为孤独太空任务，核心是生态保护与抗命
+8,1341,The Martian,9599,The Midnight Sky,2,孤独科学家与宇航员之间紧迫的通讯和生存任务
+8,1341,The Martian,9690,Spaceman,1,孤独宇航员有联系，主要是婚姻心理问题
+8,1341,The Martian,9847,Mickey 17,1,太空工作中的生死风险有关，简介缺少具体求生任务
+9,1325,Gravity,1206,Deep Impact,2,航天员执行高风险太空任务，兼具生存压力
+9,1325,Gravity,1341,The Martian,3,太空事故、失联、有限资源下的个人求生
+9,1325,Gravity,4221,The Quiet Earth,1,事故后孤独幸存有关，但非航天受困
+9,1325,Gravity,8634,The Butterfly Effect 2,0,事故丧失与时间旅行，核心行动不同
+9,1325,Gravity,9536,Sputnik,1,航天事故幸存相关，主线转向带回地球的威胁
+9,1325,Gravity,9599,The Midnight Sky,2,宇航返航危机与争取通讯和救援
+10,962,Avatar,337,Aliens,1,陆战队进入外星环境，但缺少保护当地文明的立场冲突
+10,962,Avatar,7568,Alien Resurrection,1,外星生物与人类生物技术有联系，主要是隔离威胁
+10,962,Avatar,8115,Lara Croft Tomb Raider: The Cradle of Life,0,Pandora和Marine只是表面词汇，主线是地球夺宝
+10,962,Avatar,9207,Avatar: Fire and Ash,3,同一潘多拉人物与族群战争、保护家园主线
+10,962,Avatar,9243,Moonfall,0,月球撞击灾难与殖民地文明立场冲突不同
+10,962,Avatar,9556,Alienoid,1,外星人与人类身体联系有关，主线是跨时空夺宝
+11,1019,Jurassic Park,1197,The Lost World: Jurassic Park,3,同一基因复活恐龙世界的探险与失控风险
+11,1019,Jurassic Park,1271,Night at the Museum,1,展馆事物复活失控有关，但核心是魔法夜班喜剧
+11,1019,Jurassic Park,1344,Jurassic World,3,同一恐龙主题公园的直接后续
+11,1019,Jurassic Park,8684,The Good Dinosaur,1,只有恐龙背景相同，主线为动物伙伴成长
+11,1019,Jurassic Park,9324,Jurassic World Dominion,3,同一恐龙复活后的生态与生存冲突
+11,1019,Jurassic Park,10648,Jurassic World Rebirth,3,恐龙遗传材料任务与孤岛受困求生
+12,1074,Terminator 2: Judgment Day,2643,The Terminator,3,同一Connor家族被追杀、时间旅行与机器统治冲突
+12,1074,Terminator 2: Judgment Day,5098,Looper,2,未来刺客跨时空行动并改变个人未来
+12,1074,Terminator 2: Judgment Day,7900,Ghosts of Girlfriends Past,0,Connor姓名和过去未来措辞重合，主线是爱情反思
+12,1074,Terminator 2: Judgment Day,8596,Terminator Genisys,3,同一Skynet机器战争对过去与未来的攻击
+12,1074,Terminator 2: Judgment Day,10340,57 Seconds,1,共享回到过去的技术，主要行动不同
+12,1074,Terminator 2: Judgment Day,10522,M3GAN 2.0,2,重启改造机器人对抗被滥用的军事人工智能
+13,351,Back to the Future,1144,Back to the Future Part III,3,同一人物穿越历史并因机器故障谋求返回
+13,351,Back to the Future,8203,Midnight in Paris,2,穿越过去并重新理解个人生活与爱情
+13,351,Back to the Future,8532,Star Trek IV: The Voyage Home,2,返回过去修复危机以挽救现在
+13,351,Back to the Future,8634,The Butterfly Effect 2,2,改变过去挽救爱情却产生时间因果后果
+13,351,Back to the Future,9847,Mickey 17,0,特殊职业反复面临死亡，没有穿越修复历史的情节
+13,351,Back to the Future,9848,The Adam Project,3,时间旅行者与年轻自我合作改变未来
+14,2745,Things to Come,969,Interstellar,1,都涉及太空旅行，缺少战后文明重建主线
+14,2745,Things to Come,2047,Cloud Atlas,2,跨越多个世纪的社会兴衰与未来文明
+14,2745,Things to Come,9546,Voyagers,2,人类未来的星际殖民与社会秩序变化
+14,2745,Things to Come,9599,The Midnight Sky,2,全球灾难后的文明存续与太空联系
+14,2745,Things to Come,9878,Books of Blood,0,只有时空旅程词汇，没有社会重建和科技演进
+14,2745,Things to Come,10363,Return to Space,1,太空发展有关，但为现实航天事业纪录
+15,1430,Sen to Chihiro no Kamikakushi,1495,Tonari no Totoro,2,少女与精灵相遇并借助超自然力量帮助家人
+15,1430,Sen to Chihiro no Kamikakushi,2067,Coraline,3,少女进入异世界并面临家庭与自我选择的威胁
+15,1430,Sen to Chihiro no Kamikakushi,6837,The Kiss,1,少女家庭遭超自然侵扰有关，但主要是恐怖威胁
+15,1430,Sen to Chihiro no Kamikakushi,9236,Stargirl,0,free-spirited只是性格形容，现实校园爱情不同
+15,1430,Sen to Chihiro no Kamikakushi,9331,The Boy and the Heron,2,少年因家庭变故接触奇异世界，成长与亲情相关
+15,1430,Sen to Chihiro no Kamikakushi,9769,Godmothered,1,魔法力量帮助现实生活有关，人物目标与冲突不同
+16,1495,Tonari no Totoro,1430,Sen to Chihiro no Kamikakushi,2,少女、精灵与家庭营救的超自然成长故事
+16,1495,Tonari no Totoro,4292,"Janghwa, Hongryeon",1,姐妹家庭与超自然现象重合，主线为家庭恐怖秘密
+16,1495,Tonari no Totoro,6356,The Witch,1,家庭迁入森林附近并遇超自然，但核心是猜疑恐惧
+16,1495,Tonari no Totoro,9264,Wolfwalkers,3,女孩随父迁居并与森林魔法生物建立友谊
+16,1495,Tonari no Totoro,9405,Gretel & Hansel,2,姐弟进入乡野森林并遭遇超自然力量
+16,1495,Tonari no Totoro,9453,Encanto,2,家族、魔法与保护亲人的成长冒险
+17,7984,How to Train Your Dragon,1453,Au hasard Balthazar,1,人对动物的对待有关，但主线为驴的一生遭遇
+17,7984,How to Train Your Dragon,1852,Arthur and the Invisibles,2,少年进入异族世界、结交伙伴并拯救家园
+17,7984,How to Train Your Dragon,1974,Brother Bear,3,少年改变对动物的看法并通过动物伙伴学会共情
+17,7984,How to Train Your Dragon,3891,The Black Cauldron,2,向往武勇的少年为动物伙伴展开冒险
+17,7984,How to Train Your Dragon,7795,Dororo,1,幻想战士与个人成长有关，主线是夺回身体与复仇
+17,7984,How to Train Your Dragon,7823,Eragon,3,少年与龙建立联系并在冒险中保护家园
+18,982,Kung Fu Panda 2,1023,Despicable Me 2,1,英雄与新反派对抗相同，缺少身世和身份探索
+18,982,Kung Fu Panda 2,1740,Chicken Little,2,弱小动物英雄与伙伴证明自己并阻止毁灭危机
+18,982,Kung Fu Panda 2,7168,Nézhà Nào Hǎi,2,东方神话英雄面对强敌并保护家园
+18,982,Kung Fu Panda 2,9136,Dung¹ Ce⁴ Sai¹ Duk⁶,1,武侠和过去创伤有关，主要是成人情感与复仇
+18,982,Kung Fu Panda 2,9217,Puss in Boots: The Last Wish,2,动物英雄反思过去并在幻想冒险中重建人生意义
+18,982,Kung Fu Panda 2,10459,Kung Fu Panda 4,3,同一Po和功夫世界，延续身份与传承问题
+19,2243,Inside Out,5725,Un amour de jeunesse,1,成长中的情绪变化有关，主线是初恋与失恋
+19,2243,Inside Out,5945,Ballerina,1,少女迁居成长相近，主要目标是舞蹈事业
+19,2243,Inside Out,7861,Fly Away Home,2,少女失去母亲后迁居，与父亲和动物建立联系
+19,2243,Inside Out,9426,"Are You There God? It's Me, Margaret.",3,十一岁女孩搬家后适应新朋友与青春期情绪
+19,2243,Inside Out,10472,Inside Out 2,3,同一Riley与拟人化情绪系统，直接成长后续
+19,2243,Inside Out,10558,Smile 2,0,Riley姓名巧合，主线为成人明星遭遇恐怖事件
+20,7807,Up,953,Eternity and a Day,2,老人在人生晚期通过旅程与相遇回顾生活
+20,7807,Up,6808,Quo vado?,1,固有生活被打破有关，人物阶段与目标不同
+20,7807,Up,7336,Lucky,3,高龄老人踏上自我探索、重新理解生命的旅程
+20,7807,Up,7613,Capture the Flag,2,孩子与祖父共同展开不可能的冒险并重建家庭关系
+20,7807,Up,8488,Shrek Forever After,2,中年遗憾引发奇异旅程并重新珍惜现有生活
+20,7807,Up,10155,Harold and the Purple Crayon,1,冒险者进入新世界体验生活有关，缺少老年重启主题
+21,1026,Finding Nemo,2170,Dr. Seuss' The Lorax,1,少年与奇异生物保护家园有关，主线并非寻找失散家人
+21,1026,Finding Nemo,3753,30 000 Leagues Under the Sea,0,Nemo是船长姓名，与鱼类家庭营救无关
+21,1026,Finding Nemo,7853,Finding Dory,3,同一鱼类伙伴群体寻找失散父母与家庭
+21,1026,Finding Nemo,9550,Rumble,0,怪兽体育训练与失散儿童营救不同
+21,1026,Finding Nemo,9771,新神榜：哪吒重生,0,哪吒能力觉醒与海洋父子寻回故事不同
+21,1026,Finding Nemo,10024,Back to the Outback,2,动物摆脱人类圈养、结伴返回自然家园
+22,1075,Toy Story,1018,Toy Story 3,3,同一玩具群体与主人分离，合作逃脱并返家
+22,1075,Toy Story,1211,Toy Story 2,3,同一玩具伙伴营救Woody并思考归属
+22,1075,Toy Story,3939,Child's Play,1,玩具获得生命相同，但主线为恶意附身而非伙伴关系
+22,1075,Toy Story,7695,Cars,2,拟人物件在意外旅程中放下竞争并建立友谊
+22,1075,Toy Story,7970,Home Alone 2: Lost in New York,1,与家人分离和玩具店有关，核心是孩子对抗窃贼
+22,1075,Toy Story,9889,Lightyear,1,角色设定衍生有关，但主线为太空任务而非玩具归属
+23,1015,Frozen,827,The Little Mermaid,2,公主、爱情与魔法试炼组成成长冒险
+23,1015,Frozen,4267,Sissi,1,公主与爱情有关，缺少魔法灾难与姐妹营救
+23,1015,Frozen,8995,Sleeping Beauty,2,公主与魔法诅咒、伙伴救援和爱情
+23,1015,Frozen,9285,Mavka: The Forest Song,2,魔法女主在爱情与保护族群之间选择
+23,1015,Frozen,9946,Once Upon a Snowman,3,同一Arendelle与Olaf，补充核心角色身世
+23,1015,Frozen,10473,Wish,2,少女借助魔法与伙伴保护社区的勇气冒险
+24,7659,Big Hero 6,1339,The Lego Movie,2,非典型主角与伙伴组队对抗科技化世界的强敌
+24,7659,Big Hero 6,3400,Kūki Ningyō,0,充气材质只是词汇巧合，核心为成人情感故事
+24,7659,Big Hero 6,7511,3 Ninjas,1,少年组队对抗犯罪有关，缺少机器人与发明主线
+24,7659,Big Hero 6,8179,Max Steel,3,少年与非人伙伴建立纽带并组合力量成为英雄
+24,7659,Big Hero 6,9462,Little Eggs: A Frozen Rescue,1,团队协作与返家救援有关，非高科技少年英雄
+24,7659,Big Hero 6,9686,Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train,1,年轻伙伴结伴执行战斗任务，但核心为除魔
+25,98,The Godfather,313,The Godfather Part II,3,同一Corleone家族的起源与犯罪事业扩张
+25,98,The Godfather,1650,The Godfather Part III,3,同一Michael家族权力、继承和赎罪的延续
+25,98,The Godfather,1873,Příběh Kmotra,2,犯罪权势人物的崛起与结局，中央犯罪人生相关
+25,98,The Godfather,3210,Salvatore Giuliano,1,西西里犯罪背景相近，主要是对匪徒死亡的追查
+25,98,The Godfather,6291,Johnny Rocco,2,黑帮家庭成员卷入谋杀与警方追查
+25,98,The Godfather,10460,The Alto Knights,3,纽约黑手党权力争夺、亲近者背叛与历史兴衰
+26,5373,Sherlock Holmes,3631,The Adventures of Sherlock Holmes,3,同一Holmes与Moriarty斗智并阻止重大犯罪
+26,5373,Sherlock Holmes,5342,The Hound of the Baskervilles,3,同一Holmes破解看似超自然的致命案件
+26,5373,Sherlock Holmes,6900,Murder by Decree,3,Holmes和Watson追查伦敦谋杀及高层掩盖
+26,5373,Sherlock Holmes,7317,"Der Mann, der Sherlock Holmes war",2,借用Holmes与Watson身份的搭档破案冒险
+26,5373,Sherlock Holmes,9308,Enola Holmes,2,同一侦探世界，妹妹独立寻找失踪家人并揭案
+26,5373,Sherlock Holmes,10161,Enola Holmes 2,2,Holmes世界中的搭档合作揭穿危险阴谋
+27,2344,The Truman Show,458,Double Indemnity,0,保险职业重合，主线为保险诈骗谋杀
+27,2344,The Truman Show,1825,50/50,0,真实故事措辞与喜剧形式不构成被拍摄人生的关联
+27,2344,The Truman Show,2938,Pitfall,0,保险职业重合，核心为婚外纠葛与犯罪
+27,2344,The Truman Show,7811,EDtv,3,普通人的完整生活被电视团队拍摄并公开展示
+27,2344,The Truman Show,8100,Kotch,0,退休者找人生意义，缺少现实被节目制造的设定
+27,2344,The Truman Show,10241,Reptile,1,揭露生活中的幻象有关，但主要是外部谋杀调查
+28,2563,Memento,851,The Whistler,2,妻子死亡认知与犯罪安排发生反转，个人追查相关
+28,2563,Memento,1537,Unforgettable,3,追查妻子谋杀并依赖异常记忆机制
+28,2563,Memento,4738,Harano Sur,2,失忆导致人生关系断裂，核心记忆困境相关
+28,2563,Memento,5062,Ang Babaeng Humayo,2,个人遭谋杀陷害后追查真相与复仇
+28,2563,Memento,8192,Sarinjayi Kieokpeop,3,记忆损伤使犯罪真相与保护亲人的判断不可靠
+28,2563,Memento,8460,Secret Window,2,婚姻创伤、犯罪威胁与自身认知可靠性问题
+29,1309,Shutter Island,957,Missing,2,失踪调查中逐步发现官方掩盖
+29,1309,Shutter Island,3614,The Deadly Affair,2,调查员在官方阻挠与个人关系中追查隐藏真相
+29,1309,Shutter Island,5739,Hacksaw Ridge,0,二战军人身份重合，但主线为战场医疗与信仰
+29,1309,Shutter Island,6674,Source Code,3,军人被置入异常调查任务，身体与现实认知受挑战
+29,1309,Shutter Island,6885,Secret Agent,1,战争背景下秘密任务与身份有关，缺少心理现实谜团
+29,1309,Shutter Island,8457,Sea of Love,2,情绪与私人关系影响侦探对危险嫌疑人的调查
+30,7696,Catch Me If You Can,2319,The General,2,真实犯罪人物实施大胆行动并逃避多方追捕
+30,7696,Catch Me If You Can,4365,D.O.A.,0,Frank与账务身份巧合，主线是受害者查找凶手
+30,7696,Catch Me If You Can,5191,Gangster Story,2,聪明罪犯实施抢劫并躲避警方与FBI
+30,7696,Catch Me If You Can,7578,American Made,2,真实飞行员卷入非法事业与官方组织的犯罪人生
+30,7696,Catch Me If You Can,8262,Naked Gun 33⅓: The Final Insult,1,执法者追查犯罪有关，主线为卧底喜剧而非诈骗者人生
+30,7696,Catch Me If You Can,10107,The Fabelmans,0,少年成长与同导演不足以联系诈骗和追捕故事
+31,8305,Ocean's Eleven,1696,12 Rounds,1,精密犯罪与感情风险有关，但主线是警察被迫解谜救人
+31,8305,Ocean's Eleven,2587,Le Cercle Rouge,3,刚出狱的罪犯组织专家团队实施精密盗窃
+31,8305,Ocean's Eleven,6601,Diamonds Are Forever,1,拉斯维加斯与珠宝犯罪相同，核心是间谍侦查
+31,8305,Ocean's Eleven,7199,Good Time,2,抢劫失败后的罪犯行动与亲属关系冲突
+31,8305,Ocean's Eleven,8306,Ocean's Thirteen,3,同一Danny团队策划对抗赌场老板的行动
+31,8305,Ocean's Eleven,8307,Ocean's Twelve,3,同一团队因前次赌场盗窃被迫再次联手作案
+32,5184,La La Land,89,"Sexo, pudor y lágrimas",1,爱情关系分裂有关，缺少艺术事业与梦想冲突
+32,5184,La La Land,2506,Fish Tank,1,年轻女性寻找生活方向有关，未体现艺术事业与双人爱情取舍
+32,5184,La La Land,6579,"Un peu, beaucoup, aveuglément",2,音乐事业要求与相处爱情形成冲突
+32,5184,La La Land,7831,Evil Dead,0,Mia姓名巧合，核心为恐怖求生
+32,5184,La La Land,8783,The Princess Diaries 2: Royal Engagement,1,女性承担事业责任并面临爱情选择，具体职业与冲突不同
+32,5184,La La Land,9579,Rifkin’s Festival,2,艺术电影环境中的夫妻感情分裂与新恋情
+33,2119,The Notebook,1636,J'accuse,2,战争背景中的爱情与关系分离
+33,2119,The Notebook,2779,Brief Ecstasy,3,年轻恋人被环境分开并在重逢中面对旧情
+33,2119,The Notebook,4568,A Beautiful Life,1,漂泊者在困难中相爱，缺少多年分离重逢主线
+33,2119,The Notebook,5049,Kanche,2,二战背景直接影响爱情故事
+33,2119,The Notebook,6889,Three Comrades,2,战后年代的爱情、友情与疾病
+33,2119,The Notebook,8978,Kabhi Kabhie,3,恋人被迫分离、另婚，多年后重逢且回忆跨越两代
+34,729,Roman Holiday,251,"Sex, Lies, and Videotape",0,Ann和采访措辞重合，主线是婚姻危机而非公主出走
+34,729,Roman Holiday,830,Les Deux Anglaises et le Continent,1,欧洲环境下恋情受到家庭限制，具体相遇与目标不同
+34,729,Roman Holiday,2224,Enfin veuve,2,优裕生活中的女性受家庭束缚并争取自由选择爱情
+34,729,Roman Holiday,2225,Enough Said,2,恋爱过程中掌握隐秘身份关联导致关系与判断冲突
+34,729,Roman Holiday,2765,Adam & Eva,1,浪漫关系与自由选择有关，但为婚后背叛与挽回
+34,729,Roman Holiday,5159,Out of Season,0,Ann和Joe姓名重合，简介没有公主记者或相应爱情目标
+35,1492,Pride & Prejudice,218,Sense and Sensibility,3,英国姐妹受继承财产与阶层婚姻制度限制而寻求爱情
+35,1492,Pride & Prejudice,700,Pride and Prejudice,3,同一Bennet姐妹与Darcy、Bingley的婚姻故事
+35,1492,Pride & Prejudice,3723,Only Two Can Play,0,婚外情与工作倦怠，缺少家族婚配及继承压力
+35,1492,Pride & Prejudice,5781,Father of the Bride,2,父母面对女儿与较高阶层家庭结婚的焦虑
+35,1492,Pride & Prejudice,6155,The Barretts of Wimpole Street,2,富裕家庭女性的爱情受到父亲权威限制
+35,1492,Pride & Prejudice,6482,Lawn Dogs,1,富裕阶层的虚伪和跨阶层联系有关，核心是儿童友谊
+36,1826,About Time,4272,Somewhere in Time,3,时间旅行直接用于追求和维系爱情
+36,1826,About Time,7726,Collateral Beauty,2,通过特殊经历理解时间、爱、失去与生命意义
+36,1826,About Time,8095,Knowing,1,家庭与未来信息有关，但主要是预测灾难
+36,1826,About Time,8238,Mr. Peabody & Sherman,2,家庭伙伴的时间旅行及其因果后果
+36,1826,About Time,10432,All of Us Strangers,1,偶遇改变成年人的情感生活，简介未显示时间机制
+36,1826,About Time,10656,Together,1,爱情与生活转折有关，但核心是超自然身体威胁
+37,8789,The Pursuit of Happyness,1186,Ransom,1,父亲保护儿子有关，主线是绑架营救
+37,8789,The Pursuit of Happyness,3709,The Phenix City Story,1,父子共同事业有关，但核心是打击犯罪
+37,8789,The Pursuit of Happyness,5735,Fences,3,处于经济与社会压力下的父亲艰难养家
+37,8789,The Pursuit of Happyness,5779,Promised Land,1,销售员经历职业转折，缺少抚养孩子与生计困境
+37,8789,The Pursuit of Happyness,6023,Life as a House,2,父亲取得儿子照护责任并重建家庭关系
+37,8789,The Pursuit of Happyness,9911,The Tender Bar,3,贫困家庭家长努力为孩子创造机会并追求职业梦想
+38,207,Forrest Gump,1175,Four Weddings and a Funeral,1,跨多次人生场合寻找爱情，缺少低预期者的历史人生
+38,207,Forrest Gump,3398,Don Jon,1,重新理解爱情幸福有关，但为成年人的情感习惯变化
+38,207,Forrest Gump,6587,Place Vendôme,1,物质与真爱的人生价值选择有关，具体经历不同
+38,207,Forrest Gump,7299,L'Argent de poche,1,弱势孩子的生活成长有关，没有跨历史的成人成就主线
+38,207,Forrest Gump,7948,Heart Attack,1,工作与爱情冲突相近，具体处境与目标不同
+38,207,Forrest Gump,9366,Words on Bathroom Walls,2,不让心理障碍定义人生，并在社会期待中追求自我与爱情
+39,301,Rain Man,1340,Ride Along 2,1,两位男性亲属共同旅行，但主要为警察追捕行动
+39,301,Rain Man,1428,Tirez sur le pianiste,1,兄弟关系与重新认识过去有关，主线为躲避黑帮
+39,301,Rain Man,2918,Nil by Mouth,1,家庭冲突有关，核心为暴力与成瘾而非兄弟旅行
+39,301,Rain Man,7706,Charley and the Angel,1,家庭成员改变相处方式有关，主要是临终反思
+39,301,Rain Man,9677,C'mon C'mon,3,男性亲属在跨国土旅途中建立改变彼此的纽带
+39,301,Rain Man,9911,The Tender Bar,2,缺位父亲背景下男性亲人的陪伴与成长关系
+40,6003,Good Will Hunting,119,High Noon,0,Will姓名重合，核心为警长面对匪徒
+40,6003,Good Will Hunting,2609,Taste of Cherry,2,陷入困境者通过与陌生人的对话重新思考生命
+40,6003,Good Will Hunting,3504,The Fearless Vampire Killers,0,教授和学生身份词汇重合，核心为吸血鬼冒险
+40,6003,Good Will Hunting,6308,My Six Convicts,3,心理学家争取违法者信任并尝试进入其内心
+40,6003,Good Will Hunting,10378,Last Seen Alive,0,Will姓名及执法冲突重合，主线是寻找失踪妻子
+40,6003,Good Will Hunting,10554,Fountain of Youth,1,聪明人物与疏远亲属的合作有关，核心为寻宝行动
+41,316,The King's Speech,606,The Madness of King George,3,英国国王的健康障碍威胁统治能力并接受治疗
+41,316,The King's Speech,1420,Richard III,1,英国王室继承与身体特征有关，主线为夺权阴谋
+41,316,The King's Speech,2289,If I Were King,1,君主与非常规人物相遇有关，缺少健康障碍与治疗关系
+41,316,The King's Speech,3031,The Life Story of David Lloyd George,1,英国战时领导人的传记背景有关，缺少具体言语障碍主线
+41,316,The King's Speech,6162,The Private Lives of Elizabeth and Essex,1,英国君主私生活与职责冲突，具体故事不同
+41,316,The King's Speech,9079,Kwansang,1,王位继承与人物判断有关，主线为宫廷夺权
+42,264,A Beautiful Mind,1748,A Single Man,2,大学知识分子经历心理困境并寻找生命意义
+42,264,A Beautiful Mind,3238,They Won't Believe Me,1,不可信的个人叙述与犯罪困境有关，缺少学术天才主线
+42,264,A Beautiful Mind,3319,You and I,0,简介只有企业家家庭，缺少相关核心事件
+42,264,A Beautiful Mind,3720,The Devil and Miss Jones,0,John姓名和秘密身份词汇重合，主线为劳资关系
+42,264,A Beautiful Mind,6180,The Prize,3,获奖知识分子卷入冷战阴谋且其判断受到质疑
+42,264,A Beautiful Mind,9419,Free Guy,2,发现自我所处现实并非所信，重建身份与人生意义
+43,741,Saving Private Ryan,646,My Darling Clementine,1,兄弟遭难相同，但主线为西部复仇
+43,741,Saving Private Ryan,3885,Beau Geste,2,兄弟参军并与部队在敌对环境中谋求生存
+43,741,Saving Private Ryan,5628,La 317e Section,3,军官带小队穿越敌境并面对伏击与生存压力
+43,741,Saving Private Ryan,7234,Dunkirk,3,二战中军官负责将处于敌境的士兵带回家
+43,741,Saving Private Ryan,7868,Stalingrad,3,二战部队在伤亡与包围中组织逃生
+43,741,Saving Private Ryan,8630,The Breed,0,兄弟姓名与受围困词汇重合，主线为度假遇袭
+44,7267,Dunkirk,51,La grande vadrouille,3,二战中英国军人与平民躲避德军并争取逃回英国
+44,7267,Dunkirk,131,The Longest Day,2,同为多国二战海滩战事，核心是登陆而非撤离
+44,7267,Dunkirk,3362,The Great Escape,2,盟军士兵集体逃离纳粹控制
+44,7267,Dunkirk,5506,Fury,2,二战小队在敌境对抗优势德军，但目标是进攻
+44,7267,Dunkirk,7234,Dunkirk,3,同一敦刻尔克撤退与军民合作营救事件
+44,7267,Dunkirk,7309,Week-end à Zuydcoote,3,同一1940年敦刻尔克撤离事件中的士兵选择
+45,88,Schindler's List,3249,Sudba Cheloveka,2,二战平民与士兵受迫害、家庭丧失的生命故事
+45,88,Schindler's List,5587,Des Teufels General,2,德国体制内部人物认识并反对纳粹战争
+45,88,Schindler's List,6101,Ni Liv,1,二战真人逃生有关，核心为个人军人逃亡
+45,88,Schindler's List,6205,Lā Bèi Rì Jì,3,德国商人在战争屠杀中保护大量受害平民的真实事件
+45,88,Schindler's List,6487,Hitlerjunge Salomon,2,犹太少年在纳粹环境中隐藏身份求生
+45,88,Schindler's List,9303,Resistance,3,二战中以行动组织保护大量受迫害孤儿
+46,870,Rocky,1092,Rocky III,3,同一Rocky借拳击重拾斗志的职业人生
+46,870,Rocky,1109,Rocky IV,3,同一Rocky训练并挑战强大拳击对手
+46,870,Rocky,6433,Beyond Glory,0,Rocky姓名巧合，主线为军校纪律与战争负疚
+46,870,Rocky,7738,Creed,3,同一拳击世界中新人接受Rocky训练追逐冠军
+46,870,Rocky,8432,Rocky Balboa,3,同一Rocky面对年龄逆境再战冠军
+46,870,Rocky,8468,Rocky,0,同名电影的犯罪与营救故事，非拳击
+47,292,Million Dollar Baby,615,The Man with the Golden Arm,1,失意者尝试职业重建有关，缺少拳击师徒主线
+47,292,Million Dollar Baby,798,The Champ,3,拳击职业重启与父辈照护关系相互交织
+47,292,Million Dollar Baby,5376,In Old Arizona,0,Dunn姓名重合，核心为西部追捕与爱情背叛
+47,292,Million Dollar Baby,6002,The Fighter,3,有个人困境的拳击教练帮助弱势拳手冲击职业冠军
+47,292,Million Dollar Baby,6062,Stigmata,0,Frankie姓名巧合，核心为宗教超自然调查
+47,292,Million Dollar Baby,7702,The Challenger,3,老教练帮助弱势拳手追逐职业机会并改变生活
+48,546,The Hustler,410,The Color of Money,3,同一Eddie台球世界中才华、自负、金钱与竞争
+48,546,The Hustler,894,The Wrestler,2,自我损耗的竞技者在职业追求与生活关系中抉择
+48,546,The Hustler,1274,Talladega Nights: The Ballad of Ricky Bobby,2,自负竞技高手被强敌打败后面临信心危机
+48,546,The Hustler,4330,Vision Quest,3,有天赋但承受代价的选手主动挑战未败冠军
+48,546,The Hustler,5323,Every Which Way but Loose,2,酒吧格斗高手与传奇对手竞争，个人关系干扰目标
+48,546,The Hustler,5659,Thousands Cheer,0,Eddie姓名与表演职业相同，核心为军中爱情和杂技
+49,167,The Sound of Music,87,Rudraveena,2,音乐挑战保守父辈与家庭秩序并改变生活
+49,167,The Sound of Music,720,The Remains of the Day,2,战前欧洲大宅中新女佣带来爱情并冲击旧秩序
+49,167,The Sound of Music,3164,From This Day Forward,1,二战前后家庭与爱情有关，缺少家庭教师和音乐
+49,167,The Sound of Music,3707,Downstairs,2,奥地利贵族宅院的新佣人改变家庭与爱情关系
+49,167,The Sound of Music,5401,Houseboat,3,女性为鳏夫及多个孩子担任家政并融入家庭
+49,167,The Sound of Music,6555,Souvenirs d'en France,1,佣人与富裕家庭成员结合，缺少照护孩子与音乐主线
+50,113,Singin' in the Rain,872,The Artist,3,1927好莱坞默片男星与年轻舞者相恋并面对有声片转型
+50,113,Singin' in the Rain,2689,Limelight,2,合唱女演员帮助歌手进入演艺圈的事业与爱情
+50,113,Singin' in the Rain,3225,Bombshell,2,电影明星与制片厂、公关和私人关系的职业冲突
+50,113,Singin' in the Rain,4375,The Gang's All Here,1,合唱女演员的爱情有关，主要阻碍为战争派驻
+50,113,Singin' in the Rain,5999,Silent Movie,2,团队在电影产业变迁和资金阻碍中创作默片
+50,113,Singin' in the Rain,9615,Babylon,3,1920年代好莱坞默片转有声片导致多人的事业兴衰

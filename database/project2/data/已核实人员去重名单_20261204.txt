@@ -1,0 +1,387 @@
+已核实人员去重名单：优先保留原库编号；全智贤保留原已映射且出生年相符的7162。先转移关系，再删除重复记录。
+
+保留 33；组内人员：33 Simon Abkarian（1962）；16582 Simon Abkarian（None）
+  TMDB=10917，规则=name_or_official_alias_and_birth_year，原库作品角色=[[892, 'A'], [5898, 'A']]
+保留 52；组内人员：52 Amy Acker（1976）；17105 Amy Acker（None）
+  TMDB=81133，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 87；组内人员：87 Trace Adkins（1962）；17159 Trace Adkins（None）
+  TMDB=85477，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4803, 'A']]
+保留 202；组内人员：202 Jaimie Alexander（1984）；16924 Jaimie Alexander（None）
+  TMDB=59817，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6262, 'A'], [8856, 'A']]
+保留 215；组内人员：215 Mahershala Ali（1974）；17970 Mahershala Ali（None）
+  TMDB=932967，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5467, 'A']]
+保留 265；组内人员：265 Ernesto Alterio（1970）；16713 Ernesto Alterio（None）
+  TMDB=27459，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5504, 'A']]
+保留 268；组内人员：268 Bruce Altman（1955）；16714 Bruce Altman（None）
+  TMDB=27545，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 283；组内人员：283 Vincenzo Amato（1966）；16670 Vincenzo Amato（None）
+  TMDB=20588，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 290；组内人员：290 Stephen Amell（1981）；17050 Stephen Amell（None）
+  TMDB=76110，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8594, 'A']]
+保留 329；组内人员：329 Joe Anderson（1982）；16721 Joe Anderson（None）
+  TMDB=29234，规则=name_or_official_alias_and_birth_year，原库作品角色=[[3076, 'A'], [8688, 'A']]
+保留 355；组内人员：355 Masanobu Ando（1975）；17035 Masanobu Ando（None）
+  TMDB=74862，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 418；组内人员：418 Munetaka Aoki（1980）；17319 Munetaka Aoki（None）
+  TMDB=111640，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 526；组内人员：526 Tadanobu Asano（1973）；14271 Asano Tadanobu（1973）
+  TMDB=13275，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 537；组内人员：537 Lorraine Ashbourne（1961）；17074 Lorraine Ashbourne（None）
+  TMDB=78329，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2625, 'A']]
+保留 585；组内人员：585 Essence Atkins（1972）；17573 Essence Atkins（None）
+  TMDB=154000，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1737, 'A']]
+保留 695；组内人员：695 Andrew Bachelor（1988）；18757 Andrew Bachelor（None）
+  TMDB=1350469，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7850, 'A']]
+保留 883；组内人员：883 Mike Barker（1965）；17065 Mike Barker（None）
+  TMDB=77964，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1989, 'D']]
+保留 977；组内人员：977 Othon Bastos（1933）；16578 Othon Bastos（None）
+  TMDB=10061，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 1020；组内人员：1020 J.A. Bayona（1975）；7146 Juan Antonio Bayona（1975）；16825 J. A. Bayona（None）
+  TMDB=51894，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5126, 'D']]
+  TMDB=51894，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5126, 'D']]
+保留 1246；组内人员：1246 Jackie Berroyer（1946）；17120 Jackie Berroyer（None）
+  TMDB=82288，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4201, 'A']]
+保留 1280；组内人员：1280 Alexander Beyer（1973）；16532 Alexander Beyer（None）
+  TMDB=4796，规则=name_or_official_alias_and_birth_year，原库作品角色=[[37, 'A']]
+保留 1334；组内人员：1334 Bruno Bichir（1967）；16833 Bruno Bichir（None）
+  TMDB=52745，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8892, 'A'], [8330, 'A']]
+保留 1361；组内人员：1361 Fanbing Bing（1981）；4332 Bingbing Fan（1981）
+  TMDB=64439，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9004, 'A']]
+保留 1450；组内人员：1450 Mary J. Blige（1971）；17154 Mary J. Blige（None）
+  TMDB=84933，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 1478；组内人员：1478 Huang Bo（1974）；17433 Huang Bo（None）
+  TMDB=128026，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9094, 'A']]
+保留 1637；组内人员：1637 Katrina Bowden（1988）；17030 Katrina Bowden（None）
+  TMDB=74618，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1965, 'A'], [2085, 'A']]
+保留 1723；组内人员：1723 Ciara Bravo（1997）；17523 Ciara Bravo（None）
+  TMDB=144216，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7626, 'A']]
+保留 1825；组内人员：1825 Adam Brooks（1956）；16611 Adam Brooks（None）
+  TMDB=16328，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2116, 'D']]
+保留 1982；组内人员：1982 Austin Butler（1991）；17168 Austin Butler（None）
+  TMDB=86654，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1784, 'A']]
+保留 2061；组内人员：2061 Jaime Camil（1973）；17848 Jaime Camil（None）
+  TMDB=545087，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2200, 'A']]
+保留 2239；组内人员：2239 Mario Casas（1986）；17122 Mario Casas（None）
+  TMDB=82700，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7884, 'A']]
+保留 2816；组内人员：2816 Lynn Cohen（1933）；16568 Lynn Cohen（None）
+  TMDB=8792，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7030, 'A']]
+保留 2958；组内人员：2958 Úrsula Corberó（1989）；18119 Úrsula Corberó（None）
+  TMDB=1042728，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8361, 'A']]
+保留 3062；组内人员：3062 Eli Craig（1972）；16830 Eli Craig（None）
+  TMDB=52479，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2085, 'D']]
+保留 3375；组内人员：3375 Jeremy Davies（1969）；16529 Jeremy Davies（None）
+  TMDB=4654，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6518, 'A']]
+保留 3552；组内人员：3552 Ned Dennehy（1965）；16965 Ned Dennehy（None）
+  TMDB=63362，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 3651；组内人员：3651 Reed Diamond（1967）；16734 Reed Diamond（None）
+  TMDB=31508，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 3747；组内人员：3747 Dagmara Dominczyk（1976）；16836 Dagmara Dominczyk（None）
+  TMDB=52776，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5200, 'A']]
+保留 3810；组内人员：3810 Alfonso Dosal（1985）；18290 Alfonso Dosal（None）
+  TMDB=1149129，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7945, 'A']]
+保留 3933；组内人员：3933 Winston Duke（1986）；18979 Winston Duke（None）
+  TMDB=1447932，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9202, 'A']]
+保留 4082；组内人员：4082 Virginie Efira（1977）；17358 Virginie Efira（None）
+  TMDB=118178，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8108, 'A']]
+保留 4091；组内人员：4091 Robert Eggers（1983）；17488 Robert Eggers（None）
+  TMDB=138781，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6356, 'D']]
+保留 4132；组内人员：4132 Vincent Elbaz（1971）；16862 Vincent Elbaz（None）
+  TMDB=54918，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4201, 'A']]
+保留 4244；组内人员：4244 Carlos Espejel（1972）；17096 Carlos Espejel（None）
+  TMDB=80737，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8892, 'A'], [8330, 'A']]
+保留 4294；组内人员：4294 Adèle Exarchopoulos（1993）；17907 Adèle Exarchopoulos（None）
+  TMDB=586757，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1946, 'A']]
+保留 4311；组内人员：4311 Bill Fagerbakke（1957）；16751 Bill Fagerbakke（None）
+  TMDB=34398，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8810, 'A']]
+保留 4591；组内人员：4591 Peter Flinth（1964）；17041 Peter Flinth（None）
+  TMDB=75043，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1845, 'D']]
+保留 4878；组内人员：4878 Grégory Gadebois（1976）；17708 Grégory Gadebois（None）
+  TMDB=223532，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2850, 'A']]
+保留 4955；组内人员：4955 Jesse Garcia（1982）；16985 Jesse García（None）
+  TMDB=66525，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4568, 'A']]
+保留 5002；组内人员：5002 Carlos Gascón（1972）；19112 Karla Sofía Gascón（None）
+  TMDB=1505938，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8295, 'A']]
+保留 5079；组内人员：5079 Elio Germano（1980）；16920 Elio Germano（None）
+  TMDB=59269，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 5134；组内人员：5134 Cam Gigandet（1982）；16867 Cam Gigandet（None）
+  TMDB=55086，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8392, 'A']]
+保留 5193；组内人员：5193 Lily Gladstone（1986）；18371 Lily Gladstone（None）
+  TMDB=1183917，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5468, 'A']]
+保留 5283；组内人员：5283 Brian Goodman（1963）；17101 Brian Goodman（None）
+  TMDB=80978，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5623, 'D']]
+保留 5503；组内人员：5503 Jack Griffo（1996）；18586 Jack Griffo（None）
+  TMDB=1277364，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7626, 'A']]
+保留 5518；组内人员：5518 Marc-André Grondin（1984）；17012 Marc-André Grondin（None）
+  TMDB=71507，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6655, 'A']]
+保留 5588；组内人员：5588 Danai Gurira（1978）；17117 Danai Gurira（None）
+  TMDB=82104，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9202, 'A']]
+保留 5896；组内人员：5896 Justin Hartley（1977）；18452 Justin Hartley（None）
+  TMDB=1222596，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7702, 'A']]
+保留 5919；组内人员：5919 Kanna Hashimoto（1999）；18146 Kanna Hashimoto（None）
+  TMDB=1062343，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7313, 'A']]
+保留 6089；组内人员：6089 Shelley Hennig（1987）；17805 Shelley Hennig（None）
+  TMDB=444211，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8331, 'A']]
+保留 6292；组内人员：6292 André Holland（1979）；17815 André Holland（None）
+  TMDB=459980，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5467, 'A']]
+保留 6346；组内人员：6346 Randeep Hooda（1976）；16551 Randeep Hooda（None）
+  TMDB=6519，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4806, 'A'], [4669, 'A']]
+保留 6436；组内人员：6436 Billy Howle（1989）；18811 Billy Howle（None）
+  TMDB=1371049，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7327, 'A']]
+保留 6577；组内人员：6577 Toby Huss（1966）；16641 Toby Huss（None）
+  TMDB=18271，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6518, 'A']]
+保留 6639；组内人员：6639 Gabriel Iglesias（1976）；17165 Gabriel Iglesias（None）
+  TMDB=86498，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1737, 'A']]
+保留 6645；组内人员：6645 Shūichi Ikeda（1949）；17203 Shuichi Ikeda（None）
+  TMDB=90561，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7768, 'A']]
+保留 6678；组内人员：6678 Ralph Ineson（1969）；17632 Ralph Ineson（None）
+  TMDB=202032，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6356, 'A']]
+保留 6708；组内人员：6708 Marin Ireland（1979）；17587 Marin Ireland（None）
+  TMDB=164094，规则=name_or_official_alias_and_birth_year，原库作品角色=[[3244, 'A']]
+保留 6772；组内人员：6772 Izïa（1990）；18242 Izïa Higelin（None）
+  TMDB=1121169，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6574, 'A']]
+保留 6812；组内人员：6812 Óscar Jaenada（1975）；16916 Óscar Jaenada（None）
+  TMDB=59129，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7692, 'A']]
+保留 6855；组内人员：6855 Jae-hyun Jang（1981）；19197 Jang Jae-hyun（None）
+  TMDB=1544991，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8780, 'D']]
+保留 6882；组内人员：6882 Cosmo Jarvis（1989）；18787 Cosmo Jarvis（None）
+  TMDB=1363054，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6970, 'A']]
+保留 6927；组内人员：6927 Carter Jenkins（1991）；17167 Carter Jenkins（None）
+  TMDB=86653，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1784, 'A']]
+保留 6969；组内人员：6969 Song Jia（1980）；13787 Jia Song（1980）；17253 Song Jia（None）
+  TMDB=96614，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5675, 'A'], [9004, 'A']]
+  TMDB=96614，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8485, 'A']]
+保留 6972；组内人员：6972 Zhangke Jia（1970）；7398 Jiazhang Ke（1970）；16697 Jia Zhangke（None）
+  TMDB=24011，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9112, 'D']]
+  TMDB=24011，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9090, 'A']]
+保留 6983；组内人员：6983 Alexandra Jiménez（1980）；17342 Alexandra Jiménez（None）
+  TMDB=114460，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8517, 'A']]
+保留 6987；组内人员：6987 Goo Jin（1980）；18654 Jin Goo（None）
+  TMDB=1299287，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7510, 'A'], [8294, 'A']]
+保留 7162；组内人员：7160 Gianna Jun（1976）；7162 Ji-hyun Jun（1981）
+  TMDB=63436，规则=Gianna Jun is Jun Ji-hyun; original rows both credit My Sassy Girl (2001). Retain original mapped id 7162, whose birth year agrees with source identity.，原库作品角色=[[106, 'A']]
+保留 7180；组内人员：7180 Victoria Justice（1993）；17625 Victoria Justice（None）
+  TMDB=191228，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9041, 'A']]
+保留 7195；组内人员：7195 Daren Kagasoff（1987）；17693 Daren Kagasoff（None）
+  TMDB=221115，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8331, 'A']]
+保留 7199；组内人员：7199 Wangjun Kai（1999）；19581 Karry Wang（None）
+  TMDB=1785744，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7352, 'A']]
+保留 7200；组内人员：7200 Zheng Kai（1986）；16300 Kai Zheng（1986）
+  TMDB=1279598，规则=name_or_official_alias_and_birth_year，原库作品角色=[[987, 'A']]
+保留 7363；组内人员：7363 Charlie Kaufman（1958）；16492 Charlie Kaufman（None）
+  TMDB=202，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4291, 'D']]
+保留 7589；组内人员：7589 Oscar Kightley（1969）；17196 Oscar Kightley（None）
+  TMDB=89843，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7056, 'A']]
+保留 7652；组内人员：7652 Yunjin Kim（1973）；16719 Yunjin Kim（None）
+  TMDB=28662，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9072, 'A'], [5052, 'A']]
+保留 8267；组内人员：8267 Sean Lau（1964）；18000 Sean Lau Ching-Wan（None）
+  TMDB=940339，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1982, 'A'], [9098, 'A']]
+保留 8279；组内人员：8279 Oona Laurence（2002）；18935 Oona Laurence（None）
+  TMDB=1423519，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8015, 'A']]
+保留 8307；组内人员：8307 Doug Lawrence（1969）；17621 Mr. Lawrence（None）
+  TMDB=188229，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8810, 'A']]
+保留 8343；组内人员：8343 Matt LeBlanc（1967）；16597 Matt LeBlanc（None）
+  TMDB=14407，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8144, 'A']]
+保留 8376；组内人员：8376 Aarif Lee（1987）；11968 Aarif Rahman（1987）；17560 Aarif Rahman（None）
+  TMDB=148881，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9031, 'A']]
+  TMDB=148881，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6208, 'A'], [9031, 'A'], [1977, 'A']]
+保留 8408；组内人员：8408 Je-hoon Lee（1984）；17834 Lee Je-hoon（None）
+  TMDB=531736，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7584, 'A']]
+保留 8443；组内人员：8443 Sun-kyun Lee（1975）；17346 Lee Sun-kyun（None）
+  TMDB=115290，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9175, 'A']]
+保留 8568；组内人员：8568 Gary Lewis（1958）；16498 Gary Lewis（None）
+  TMDB=480，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 8593；组内人员：8593 Chen Li（1978）；17450 Jerry Lee（None）
+  TMDB=130984，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9089, 'A']]
+保留 8736；组内人员：8736 Haoran Liu（1997）；19243 Liu Haoran（None）
+  TMDB=1573819，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9096, 'A'], [7237, 'A']]
+保留 8846；组内人员：8846 Eva Longoria（1975）；16831 Eva Longoria（None）
+  TMDB=52605，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1849, 'A']]
+保留 8878；组内人员：8878 Billie Lourd（1992）；18888 Billie Lourd（None）
+  TMDB=1399531，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 9027；组内人员：9027 Dong-seok Ma（1971）；18089 Don Lee（None）
+  TMDB=1024395，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8768, 'A']]
+保留 9048；组内人员：9048 Hayes MacArthur（1977）；17037 Hayes MacArthur（None）
+  TMDB=74930，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1737, 'A']]
+保留 9296；组内人员：9296 John Madden（1949）；16645 John Madden（None）
+  TMDB=18844，规则=name_or_official_alias_and_birth_year，原库作品角色=[[303, 'D'], [4654, 'D']]
+保留 9325；组内人员：9325 John Magaro（1983）；16764 John Magaro（None）
+  TMDB=37154，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2296, 'A']]
+保留 9474；组内人员：9474 Jason Mantzoukas（1972）；17321 Jason Mantzoukas（None）
+  TMDB=111683，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8625, 'A']]
+保留 9489；组内人员：9489 Sylvain Marcel（1964）；17514 Sylvain Marcel（None）
+  TMDB=142776，规则=name_or_official_alias_and_birth_year，原库作品角色=[[12, 'A']]
+保留 9693；组内人员：9693 Yoshitsugu Matsuoka（1986）；17764 Yoshitsugu Matsuoka（None）
+  TMDB=233590，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8576, 'A']]
+保留 9811；组内人员：9811 Selton Mello（1972）；17174 Selton Mello（None）
+  TMDB=87341，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 9895；组内人员：9895 Yang Mi（1986）；16010 Mi Yang（1986）
+  TMDB=572043，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 9928；组内人员：9928 Riccardo Milani（1958）；17420 Riccardo Milani（None）
+  TMDB=126486，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5671, 'D']]
+保留 10077；组内人员：10077 Yūko Miyamura（1972）；17132 Yuko Miyamura（None）
+  TMDB=83768，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4001, 'A']]
+保留 10171；组内人员：10171 Janelle Monáe（1985）；18064 Janelle Monáe（None）
+  TMDB=1005852，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5467, 'A'], [5737, 'A']]
+保留 10237；组内人员：10237 Nanni Moretti（1953）；17000 Nanni Moretti（None）
+  TMDB=69488，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1995, 'A']]
+保留 10328；组内人员：10328 Bobby Moynihan（1977）；17811 Bobby Moynihan（None）
+  TMDB=452205，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8802, 'A']]
+保留 10495；组内人员：10495 Kazuya Nakai（1967）；17145 Kazuya Nakai（None）
+  TMDB=84507，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9070, 'A'], [8322, 'A'], [9069, 'A']]
+保留 10739；组内人员：10739 Merab Ninidze（1965）；16633 Merab Ninidze（None）
+  TMDB=17817，规则=name_or_official_alias_and_birth_year，原库作品角色=[[3539, 'A']]
+保留 10819；组内人员：10819 Masako Nozawa（1936）；17199 Masako Nozawa（None）
+  TMDB=90496，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7792, 'A'], [2172, 'A']]
+保留 10846；组内人员：10846 Sophie Nélisse（2000）；18068 Sophie Nélisse（None）
+  TMDB=1008607，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2829, 'A']]
+保留 10898；组内人员：10898 Jason O'Mara（1972）；17614 Jason O'Mara（None）
+  TMDB=183812，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7321, 'A']]
+保留 10944；组内人员：10944 Megumi Ogata（1965）；17063 Megumi Ogata（None）
+  TMDB=77927，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7827, 'A'], [4001, 'A'], [7828, 'A']]
+保留 10968；组内人员：10968 Masaki Okada（1989）；17406 Masaki Okada（None）
+  TMDB=124402，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8000, 'A'], [7313, 'A']]
+保留 10974；组内人员：10974 Akemi Okamura（1969）；17197 Akemi Okamura（None）
+  TMDB=90133，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9070, 'A'], [8322, 'A'], [9069, 'A']]
+保留 10977；组内人员：10977 Dayo Okeniyi（1988）；18103 Dayo Okeniyi（None）
+  TMDB=1030512，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8596, 'A']]
+保留 11154；组内人员：11154 Keke Palmer（1993）；17033 Keke Palmer（None）
+  TMDB=74688，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 11221；组内人员：11221 Hee-soon Park（1970）；17232 Park Hee-soon（None）
+  TMDB=93999，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8902, 'A']]
+保留 11261；组内人员：11261 Katherine Parkinson（1977）；17028 Katherine Parkinson（None）
+  TMDB=74158，规则=exact_name_original_film_role_minor_birth_year_discrepancy，原库作品角色=[[8989, 'A']]
+保留 11271；组内人员：11271 Janel Parrish（1988）；17224 Janel Parrish（None）
+  TMDB=93377，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1870, 'A']]
+保留 11278；组内人员：11278 Jim Parsons（1973）；16542 Jim Parsons（None）
+  TMDB=5374，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7972, 'A'], [5737, 'A']]
+保留 11382；组内人员：11382 Janus Metz Pedersen（1974）；17363 Janus Metz（None）
+  TMDB=118606，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7326, 'D']]
+保留 11405；组内人员：11405 Michael Pena（1976）；16497 Michael Peña（None）
+  TMDB=454，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4803, 'A']]
+保留 11409；组内人员：11409 Eddie Peng（1982）；17423 Eddie Peng Yu-Yan（None）
+  TMDB=126778，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9013, 'A'], [9052, 'A'], [987, 'A'], [9028, 'A']]
+保留 11451；组内人员：11451 Claude Perron（1966）；17370 Claude Perron（None）
+  TMDB=119199，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2223, 'A']]
+保留 11452；组内人员：11452 Maite Perroni（1983）；18029 Maite Perroni（None）
+  TMDB=970753，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8892, 'A']]
+保留 11491；组内人员：11491 Alexander Petrov（1989）；19325 Alexander Petrov（None）
+  TMDB=1631759，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 11498；组内人员：11498 Madison Pettis（1998）；17036 Madison Pettis（None）
+  TMDB=74929，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8676, 'A']]
+保留 11516；组内人员：11516 Ryan Phillippe（1974）；16594 Ryan Phillippe（None）
+  TMDB=11864，规则=name_or_official_alias_and_birth_year，原库作品角色=[[278, 'A'], [1195, 'A'], [1963, 'A'], [4803, 'A'], [513, 'A']]
+保留 11625；组内人员：11625 Paco Plaza（1973）；16855 Paco Plaza（None）
+  TMDB=54526，规则=name_or_official_alias_and_birth_year，原库作品角色=[[4228, 'D']]
+保留 11636；组内人员：11636 Charlie Plummer（1999）；18963 Charlie Plummer（None）
+  TMDB=1440574，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8991, 'A']]
+保留 11733；组内人员：11733 Glen Powell（1988）；17129 Glen Powell（None）
+  TMDB=83271，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8989, 'A']]
+保留 11838；组内人员：11838 Florence Pugh（1996）；18822 Florence Pugh（None）
+  TMDB=1373737，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6970, 'A']]
+保留 11887；组内人员：11887 Wangbao Qiang（1984）；15309 Baoqiang Wang（1984）；17007 Wang Baoqiang（None）
+  TMDB=71051，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9052, 'A'], [976, 'A']]
+  TMDB=71051，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7237, 'A']]
+保留 12100；组内人员：12100 Jim Rash（1971）；17585 Jim Rash（None）
+  TMDB=161932，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5981, 'D']]
+保留 12126；组内人员：12126 Adrian Rawlins（1958）；16506 Adrian Rawlins（None）
+  TMDB=1643，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 12141；组内人员：12141 Tania Raymonde（1988）；16772 Tania Raymonde（None）
+  TMDB=38666，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 12189；组内人员：12189 Crystal Reed（1985）；17438 Crystal Reed（None）
+  TMDB=128629，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8191, 'A']]
+保留 12257；组内人员：12257 Chris Renaud（1966）；17410 Chris Renaud（None）
+  TMDB=124748，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2170, 'D']]
+保留 12757；组内人员：12757 Juliet Rylance（1979）；17942 Juliet Rylance（None）
+  TMDB=928906，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7525, 'A']]
+保留 12814；组内人员：12814 Maaya Sakamoto（1980）；16574 Maaya Sakamoto（None）
+  TMDB=9711，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7828, 'A']]
+保留 12829；组内人员：12829 Rosa Salazar（1985）；18033 Rosa Salazar（None）
+  TMDB=973667，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 12875；组内人员：12875 Ashton Sanders（1995）；18299 Ashton Sanders（None）
+  TMDB=1152019，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5467, 'A']]
+保留 12910；组内人员：12910 Bianca A. Santos（1990）；18587 Bianca A. Santos（None）
+  TMDB=1277583，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8331, 'A']]
+保留 12920；组内人员：12920 Danny Sapani（1970）；17590 Danny Sapani（None）
+  TMDB=165424，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7321, 'A']]
+保留 12960；组内人员：12960 Shinsuke Sato（1970）；17526 Shinsuke Sato（None）
+  TMDB=144536，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7893, 'D']]
+保留 12962；组内人员：12962 Takeru Satoh（1989）；17745 Takeru Satoh（None）
+  TMDB=230659，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 13109；组内人员：13109 Christian Schwochow（1978）；17021 Christian Schwochow（None）
+  TMDB=72842，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 13126；组内人员：13126 Adam Scott（1973）；16762 Adam Scott（None）
+  TMDB=36801，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1876, 'A']]
+保留 13439；组内人员：13439 Ko Shibasaki（1981）；16909 Ko Shibasaki（None）
+  TMDB=58593，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8293, 'A']]
+保留 13592；组内人员：13592 Timothy Simons（1970）；18359 Timothy Simons（None）
+  TMDB=1181329，规则=IMDb nm3985937 confirms Timothy Simons and Christine (2016), matching the original person's credit; original birth year differs.，原库作品角色=[[6571, 'A']]
+保留 13751；组内人员：13751 Kyung-gu Sol（1968）；17155 Sul Kyung-gu（None）
+  TMDB=85008，规则=official_alias_and_multiple_original_film_roles_metadata_discrepancy，原库作品角色=[[5896, 'A'], [8494, 'A'], [7724, 'A'], [8812, 'A'], [6408, 'A'], [7596, 'A'], [8867, 'A'], [3428, 'A'], [8192, 'A']]
+保留 13759；组内人员：13759 Stefano Sollima（1966）；17967 Stefano Sollima（None）
+  TMDB=932533，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1754, 'D']]
+保留 13788；组内人员：13788 Joong-ki Song（1985）；17570 Song Joong-ki（None）
+  TMDB=150698，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7546, 'A'], [8614, 'A']]
+保留 13836；组内人员：13836 Paul Sparks（1971）；17593 Paul Sparks（None）
+  TMDB=167564，规则=name_or_official_alias_and_birth_year，原库作品角色=[[3244, 'A']]
+保留 14007；组内人员：14007 Nathan Stewart-Jarrett（1985）；17701 Nathan Stewart-Jarrett（None）
+  TMDB=221980，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2937, 'A']]
+保留 14018；组内人员：14018 Laurent Stocker（1973）；16720 Laurent Stocker（None）
+  TMDB=28675，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2226, 'A']]
+保留 14061；组内人员：14061 Yvonne Strahovski（1982）；16964 Yvonne Strahovski（None）
+  TMDB=63312，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8723, 'A']]
+保留 14308；组内人员：14308 Ayana Taketatsu（1989）；18161 Ayana Taketatsu（None）
+  TMDB=1072776，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8576, 'A']]
+保留 14371；组内人员：14371 Miranda Tapsell（1987）；18141 Miranda Tapsell（None）
+  TMDB=1058107，规则=Independent name/birth/filmography corroboration for Miranda Tapsell; source snapshot lacks birth year.，原库作品角色=[]
+保留 14427；组内人员：14427 Anya Taylor-Joy（1996）；18884 Anya Taylor-Joy（None）
+  TMDB=1397778，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6356, 'A']]
+保留 14592；组内人员：14592 Analeigh Tipton（1988）；17407 Lio Tipton（None）
+  TMDB=124644，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8927, 'A']]
+保留 14636；组内人员：14636 Haruka Tomatsu（1990）；18509 Haruka Tomatsu（None）
+  TMDB=1248340，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8962, 'A'], [8576, 'A']]
+保留 14753；组内人员：14753 Brandon Trost（1981）；16973 Brandon Trost（None）
+  TMDB=64227，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 14780；组内人员：14780 Tse Kwan Ho（1963）；17959 Tse Kwan-Ho（None）
+  TMDB=931254，规则=name_or_official_alias_and_birth_year，原库作品角色=[[2568, 'A']]
+保留 14795；组内人员：14795 Kazuya Tsurumaki（1966）；17062 Kazuya Tsurumaki（None）
+  TMDB=77923，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7827, 'D'], [4001, 'D'], [7828, 'D']]
+保留 14882；组内人员：14882 Ji-won Uhm（1977）；18652 Uhm Ji-won（None）
+  TMDB=1299243，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6408, 'A']]
+保留 14921；组内人员：14921 Jessie Usher（1992）；14922 Jessie T. Usher（1992）
+  TMDB=198847，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 14943；组内人员：14943 Angélica Vale（1975）；17097 Angélica Vale（None）
+  TMDB=80738，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8330, 'A']]
+保留 15032；组内人员：15032 Yul Vazquez（1965）；17044 Yul Vazquez（None）
+  TMDB=75604，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1827, 'A']]
+保留 15218；组内人员：15218 Jeff Wadlow（1973）；16864 Jeff Wadlow（None）
+  TMDB=55075，规则=exact_name_original_film_role_minor_birth_year_discrepancy，原库作品角色=[[2078, 'D']]
+保留 15239；组内人员：15239 Tom Waits（1949）；16518 Tom Waits（None）
+  TMDB=2887，规则=name_or_official_alias_and_birth_year，原库作品角色=[[459, 'A']]
+保留 15410；组内人员：15410 Michaela Watkins（1971）；17329 Michaela Watkins（None）
+  TMDB=113224，规则=name_or_official_alias_and_birth_year，原库作品角色=[[8625, 'A']]
+保留 15570；组内人员：15570 Ben Wheatley（1972）；17484 Ben Wheatley（None）
+  TMDB=137467，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5972, 'D']]
+保留 15666；组内人员：15666 Maisie Williams（1997）；18356 Maisie Williams（None）
+  TMDB=1181313，规则=name_or_official_alias_and_birth_year，原库作品角色=[]
+保留 15781；组内人员：15781 Nat Wolff（1994）；17754 Nat Wolff（None）
+  TMDB=232006，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1786, 'A']]
+保留 15862；组内人员：15862 Bonnie Wright（1991）；16585 Bonnie Wright（None）
+  TMDB=10991，规则=name_or_official_alias_and_birth_year，原库作品角色=[[1847, 'A']]
+保留 15870；组内人员：15870 Letitia Wright（1993）；18184 Letitia Wright（None）
+  TMDB=1083010，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9202, 'A']]
+保留 15958；组内人员：15958 Tongli Ya（1984）；18337 Tong Liya（None）
+  TMDB=1173214，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9088, 'A']]
+保留 16067；组内人员：16067 Jackson Yi（2000）；20057 Jackson Yee（None）
+  TMDB=2223265，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7352, 'A']]
+保留 16159；组内人员：16159 Hewei Yu（1971）；18741 Yu Hewei（None）
+  TMDB=1344903，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7352, 'A'], [9040, 'A']]
+保留 16212；组内人员：16212 Henry Zaga（1993）；19222 Henry Zaga（None）
+  TMDB=1563169，规则=Independent Henry/Henrique Zaga biography confirms original birth year 1993; the TMDB snapshot's 1995 is discrepant.，原库作品角色=[]
+保留 16218；组内人员：16218 Checco Zalone（1977）；17340 Checco Zalone（None）
+  TMDB=114366，规则=name_or_official_alias_and_birth_year，原库作品角色=[[7690, 'A'], [6808, 'A'], [2017, 'A']]
+保留 16242；组内人员：16242 Roschdy Zem（1965）；16669 Roschdy Zem（None）
+  TMDB=20442，规则=name_or_official_alias_and_birth_year，原库作品角色=[[6262, 'A']]
+保留 16302；组内人员：16302 Xu Zheng（1972）；17364 Xu Zheng（None）
+  TMDB=118711，规则=name_or_official_alias_and_birth_year，原库作品角色=[[9094, 'A']]
+保留 16324；组内人员：16324 Maddie Ziegler（2002）；19065 Maddie Ziegler（None）
+  TMDB=1483976，规则=name_or_official_alias_and_birth_year，原库作品角色=[[5945, 'A']]

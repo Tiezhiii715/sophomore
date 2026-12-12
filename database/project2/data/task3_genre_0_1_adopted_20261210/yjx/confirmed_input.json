@@ -1,0 +1,787 @@
+{
+  "user_name": "yjx",
+  "memberid": 13,
+  "status": "applied_and_verified",
+  "movies": [
+    {
+      "movieid": 969,
+      "tmdb_id": "157336",
+      "chinese_title": "星际穿越",
+      "year": 2014,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "movieid": 5951,
+      "tmdb_id": "207",
+      "chinese_title": "死亡诗社",
+      "year": 1989,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "movieid": 167,
+      "tmdb_id": "15121",
+      "chinese_title": "音乐之声",
+      "year": 1965,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "movieid": 317,
+      "tmdb_id": "746",
+      "chinese_title": "末代皇帝",
+      "year": 1987,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "movieid": 304,
+      "tmdb_id": "12405",
+      "chinese_title": "贫民窟的百万富翁",
+      "year": 2008,
+      "liked": false,
+      "original_aspects": [
+        1,
+        2
+      ]
+    },
+    {
+      "movieid": 5184,
+      "tmdb_id": "313369",
+      "chinese_title": "爱乐之城",
+      "year": 2016,
+      "liked": true,
+      "original_aspects": [
+        5
+      ]
+    },
+    {
+      "movieid": 10706,
+      "tmdb_id": "372058",
+      "chinese_title": "你的名字。",
+      "year": 2016,
+      "liked": true,
+      "original_aspects": [
+        3,
+        5
+      ]
+    },
+    {
+      "movieid": 8633,
+      "tmdb_id": "7350",
+      "chinese_title": "遗愿清单",
+      "year": 2007,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "movieid": 10707,
+      "tmdb_id": "47333",
+      "chinese_title": "简爱",
+      "year": 1996,
+      "liked": true,
+      "original_aspects": [
+        4
+      ]
+    },
+    {
+      "movieid": 239,
+      "tmdb_id": "770",
+      "chinese_title": "乱世佳人",
+      "year": 1939,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "movieid": 10709,
+      "tmdb_id": "406997",
+      "chinese_title": "奇迹男孩",
+      "year": 2017,
+      "liked": false,
+      "original_aspects": [
+        1
+      ]
+    },
+    {
+      "movieid": 9130,
+      "tmdb_id": "119892",
+      "chinese_title": "大闹天宫",
+      "year": 2014,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2
+      ]
+    },
+    {
+      "movieid": 10708,
+      "tmdb_id": "47002",
+      "chinese_title": "情书",
+      "year": 1995,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "movieid": 9011,
+      "tmdb_id": "10997",
+      "chinese_title": "霸王别姬",
+      "year": 1993,
+      "liked": true,
+      "original_aspects": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "sample_no": 1,
+      "chinese_title": "我不是药神",
+      "tmdb_id": "532753",
+      "year": 2018,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10710,
+      "existing_before": false
+    },
+    {
+      "sample_no": 2,
+      "chinese_title": "七月与安生",
+      "tmdb_id": "417419",
+      "year": 2016,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10711,
+      "existing_before": false
+    },
+    {
+      "sample_no": 3,
+      "chinese_title": "少年的你",
+      "tmdb_id": "575813",
+      "year": 2019,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10712,
+      "existing_before": false
+    },
+    {
+      "sample_no": 4,
+      "chinese_title": "肖申克的救赎",
+      "tmdb_id": "278",
+      "year": 1994,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 99,
+      "existing_before": false
+    },
+    {
+      "sample_no": 6,
+      "chinese_title": "阿甘正传",
+      "tmdb_id": "13",
+      "year": 1994,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 207,
+      "existing_before": false
+    },
+    {
+      "sample_no": 7,
+      "chinese_title": "美丽人生",
+      "tmdb_id": "637",
+      "year": 1997,
+      "country": "it",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 53,
+      "existing_before": false
+    },
+    {
+      "sample_no": 8,
+      "chinese_title": "忠犬八公的故事",
+      "tmdb_id": "28178",
+      "year": 2009,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10713,
+      "existing_before": false
+    },
+    {
+      "sample_no": 9,
+      "chinese_title": "放牛班的春天",
+      "tmdb_id": "5528",
+      "year": 2004,
+      "country": "fr",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 1959,
+      "existing_before": false
+    },
+    {
+      "sample_no": 10,
+      "chinese_title": "怦然心动",
+      "tmdb_id": "43949",
+      "year": 2010,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10714,
+      "existing_before": false
+    },
+    {
+      "sample_no": 11,
+      "chinese_title": "海上钢琴师",
+      "tmdb_id": "10376",
+      "year": 1998,
+      "country": "it",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10715,
+      "existing_before": false
+    },
+    {
+      "sample_no": 12,
+      "chinese_title": "海蒂和爷爷",
+      "tmdb_id": "365045",
+      "year": 2015,
+      "country": "de",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10716,
+      "existing_before": false
+    },
+    {
+      "sample_no": 13,
+      "chinese_title": "心灵捕手",
+      "tmdb_id": "489",
+      "year": 1997,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 6003,
+      "existing_before": false
+    },
+    {
+      "sample_no": 14,
+      "chinese_title": "寻梦环游记",
+      "tmdb_id": "354912",
+      "year": 2017,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 7514,
+      "existing_before": false
+    },
+    {
+      "sample_no": 15,
+      "chinese_title": "飞屋环游记",
+      "tmdb_id": "14160",
+      "year": 2009,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 7807,
+      "existing_before": false
+    },
+    {
+      "sample_no": 16,
+      "chinese_title": "疯狂动物城",
+      "tmdb_id": "269149",
+      "year": 2016,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5,
+      "movieid": 10717,
+      "existing_before": false
+    }
+  ],
+  "normalized_choices": [
+    {
+      "liked": true,
+      "movieid": 53,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 107
+    },
+    {
+      "liked": true,
+      "movieid": 99,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 105
+    },
+    {
+      "liked": true,
+      "movieid": 167,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 71
+    },
+    {
+      "liked": true,
+      "movieid": 167,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 72
+    },
+    {
+      "liked": true,
+      "movieid": 167,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 73
+    },
+    {
+      "liked": true,
+      "movieid": 167,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 74
+    },
+    {
+      "liked": true,
+      "movieid": 207,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 106
+    },
+    {
+      "liked": true,
+      "movieid": 239,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 87
+    },
+    {
+      "liked": true,
+      "movieid": 239,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 88
+    },
+    {
+      "liked": true,
+      "movieid": 239,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 89
+    },
+    {
+      "liked": true,
+      "movieid": 239,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": 8473,
+      "reasonid": 90
+    },
+    {
+      "liked": false,
+      "movieid": 304,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 79
+    },
+    {
+      "liked": false,
+      "movieid": 304,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 80
+    },
+    {
+      "liked": true,
+      "movieid": 317,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 75
+    },
+    {
+      "liked": true,
+      "movieid": 317,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 76
+    },
+    {
+      "liked": true,
+      "movieid": 317,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 77
+    },
+    {
+      "liked": true,
+      "movieid": 317,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 78
+    },
+    {
+      "liked": true,
+      "movieid": 969,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 63
+    },
+    {
+      "liked": true,
+      "movieid": 969,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 64
+    },
+    {
+      "liked": true,
+      "movieid": 969,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 65
+    },
+    {
+      "liked": true,
+      "movieid": 969,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 66
+    },
+    {
+      "liked": true,
+      "movieid": 1959,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 109
+    },
+    {
+      "liked": true,
+      "movieid": 5184,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 81
+    },
+    {
+      "liked": true,
+      "movieid": 5951,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 67
+    },
+    {
+      "liked": true,
+      "movieid": 5951,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 68
+    },
+    {
+      "liked": true,
+      "movieid": 5951,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 69
+    },
+    {
+      "liked": true,
+      "movieid": 5951,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 70
+    },
+    {
+      "liked": true,
+      "movieid": 6003,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 113
+    },
+    {
+      "liked": true,
+      "movieid": 7514,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 114
+    },
+    {
+      "liked": true,
+      "movieid": 7807,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 115
+    },
+    {
+      "liked": true,
+      "movieid": 8633,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 83
+    },
+    {
+      "liked": true,
+      "movieid": 8633,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 84
+    },
+    {
+      "liked": true,
+      "movieid": 8633,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 85
+    },
+    {
+      "liked": true,
+      "movieid": 9011,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 98
+    },
+    {
+      "liked": true,
+      "movieid": 9011,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 99
+    },
+    {
+      "liked": true,
+      "movieid": 9011,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 100
+    },
+    {
+      "liked": true,
+      "movieid": 9011,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 101
+    },
+    {
+      "liked": true,
+      "movieid": 9130,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 92
+    },
+    {
+      "liked": true,
+      "movieid": 9130,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 93
+    },
+    {
+      "liked": true,
+      "movieid": 10706,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 82
+    },
+    {
+      "liked": true,
+      "movieid": 10707,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": 4891,
+      "reasonid": 86
+    },
+    {
+      "liked": true,
+      "movieid": 10708,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 94
+    },
+    {
+      "liked": true,
+      "movieid": 10708,
+      "aspectid": 2,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 95
+    },
+    {
+      "liked": true,
+      "movieid": 10708,
+      "aspectid": 3,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 96
+    },
+    {
+      "liked": true,
+      "movieid": 10708,
+      "aspectid": 4,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 97
+    },
+    {
+      "liked": false,
+      "movieid": 10709,
+      "aspectid": 1,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 91
+    },
+    {
+      "liked": true,
+      "movieid": 10710,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 102
+    },
+    {
+      "liked": true,
+      "movieid": 10711,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 103
+    },
+    {
+      "liked": true,
+      "movieid": 10712,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 104
+    },
+    {
+      "liked": true,
+      "movieid": 10713,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 108
+    },
+    {
+      "liked": true,
+      "movieid": 10714,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 110
+    },
+    {
+      "liked": true,
+      "movieid": 10715,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 111
+    },
+    {
+      "liked": true,
+      "movieid": 10716,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 112
+    },
+    {
+      "liked": true,
+      "movieid": 10717,
+      "aspectid": 5,
+      "memberid": 13,
+      "peopleid": null,
+      "reasonid": 116
+    }
+  ],
+  "rated_movies": 29,
+  "positive_movies": 27,
+  "negative_movies": 2,
+  "choice_count": 54,
+  "overall_specific_policy": "Preserve original selections; when specific aspects coexist with overall, score only specifics. The overall attitude stays in movie_feedback.",
+  "latest_input_file": "input.json",
+  "verification_file": "saved_preferences.json",
+  "recommendation_status": "Not recomputed after this addition; prior recommendation lists are historical."
+}

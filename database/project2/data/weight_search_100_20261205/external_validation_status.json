@@ -1,0 +1,12 @@
+{
+  "supplied_movieids": [
+    9271,
+    9399,
+    9611,
+    10667,
+    252
+  ],
+  "queries_executed": 5,
+  "results": "data/validation_5_20261205/verification.json",
+  "weights_unchanged": true
+}

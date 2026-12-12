@@ -1,0 +1,30 @@
+{
+  "verified_on": "2026-11-26",
+  "deadline": "2026-12-20",
+  "data_source": "project2@localhost",
+  "database": "project2",
+  "host": "localhost",
+  "port": 5432,
+  "source_file": "C:/Users/HUAWEI/Desktop/filmdb(1).sql",
+  "source_sha256": "9275F067D6A407CBBFE6487C19975F46315EA21264A34B3AF5DAC3AE3FA582B9",
+  "import_statements_executed": 76144,
+  "verification_sql": "sql/00_verify_baseline.sql",
+  "baseline_matches": true,
+  "public_base_tables": 11,
+  "table_rows": {
+    "merge_people": 5,
+    "countries": 185,
+    "movies": 9204,
+    "people": 16489,
+    "credits": 46850,
+    "forum_members": 10,
+    "forum_topics": 3,
+    "forum_posts": 9,
+    "films_francais": 11,
+    "alt_titles": 3365,
+    "movie_title_ft_index2": 0
+  },
+  "admin_data_source_removed": true,
+  "earlier_unused_database_retained": "filmdb_project2",
+  "next_step": "Discuss the original schema and proposed changes before implementing Project 2 features."
+}

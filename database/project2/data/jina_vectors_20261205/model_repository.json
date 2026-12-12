@@ -1,0 +1,146 @@
+{
+  "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+  "revision": "a75863a1a1ada69eda80f20ae26b5f40b4a823bc",
+  "files": [
+    {
+      "name": ".gitattributes",
+      "size": 2915
+    },
+    {
+      "name": "1_Pooling/config.json",
+      "size": 312
+    },
+    {
+      "name": "README.md",
+      "size": 9435
+    },
+    {
+      "name": "config.json",
+      "size": 1361
+    },
+    {
+      "name": "config_sentence_transformers.json",
+      "size": 275
+    },
+    {
+      "name": "configuration_eurobert.py",
+      "size": 12138
+    },
+    {
+      "name": "model.safetensors",
+      "size": 423543712
+    },
+    {
+      "name": "modeling_eurobert.py",
+      "size": 48990
+    },
+    {
+      "name": "modules.json",
+      "size": 349
+    },
+    {
+      "name": "onnx/model.onnx",
+      "size": 90982
+    },
+    {
+      "name": "onnx/model.onnx_data",
+      "size": 849161216
+    },
+    {
+      "name": "onnx/model_fp16.onnx",
+      "size": 91921
+    },
+    {
+      "name": "onnx/model_fp16.onnx_data",
+      "size": 424580608
+    },
+    {
+      "name": "onnx/model_q4.onnx",
+      "size": 129099
+    },
+    {
+      "name": "onnx/model_q4.onnx_data",
+      "size": 137824256
+    },
+    {
+      "name": "onnx/model_q4f16.onnx",
+      "size": 130307
+    },
+    {
+      "name": "onnx/model_q4f16.onnx_data",
+      "size": 123503104
+    },
+    {
+      "name": "onnx/model_quantized.onnx",
+      "size": 131365
+    },
+    {
+      "name": "onnx/model_quantized.onnx_data",
+      "size": 247006208
+    },
+    {
+      "name": "tokenizer.json",
+      "size": 17210235
+    },
+    {
+      "name": "tokenizer_config.json",
+      "size": 487
+    },
+    {
+      "name": "v5-nano-text-matching-F16.gguf",
+      "size": 431396128
+    },
+    {
+      "name": "v5-nano-text-matching-IQ1_M.gguf",
+      "size": 101703232
+    },
+    {
+      "name": "v5-nano-text-matching-IQ1_S.gguf",
+      "size": 99436096
+    },
+    {
+      "name": "v5-nano-text-matching-IQ2_M.gguf",
+      "size": 113702464
+    },
+    {
+      "name": "v5-nano-text-matching-IQ2_XXS.gguf",
+      "size": 105481792
+    },
+    {
+      "name": "v5-nano-text-matching-IQ4_NL.gguf",
+      "size": 152405056
+    },
+    {
+      "name": "v5-nano-text-matching-IQ4_XS.gguf",
+      "size": 148866112
+    },
+    {
+      "name": "v5-nano-text-matching-Q2_K.gguf",
+      "size": 130176064
+    },
+    {
+      "name": "v5-nano-text-matching-Q3_K_M.gguf",
+      "size": 143152192
+    },
+    {
+      "name": "v5-nano-text-matching-Q4_K_M.gguf",
+      "size": 156966976
+    },
+    {
+      "name": "v5-nano-text-matching-Q5_K_M.gguf",
+      "size": 168910912
+    },
+    {
+      "name": "v5-nano-text-matching-Q5_K_S.gguf",
+      "size": 166560832
+    },
+    {
+      "name": "v5-nano-text-matching-Q6_K.gguf",
+      "size": 181601344
+    },
+    {
+      "name": "v5-nano-text-matching-Q8_0.gguf",
+      "size": 232883776
+    }
+  ]
+}

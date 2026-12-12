@@ -1,0 +1,25 @@
+{
+  "verified_at": "2026-12-05T09:19:26.551904+08:00",
+  "training_queries": 100,
+  "reference_judgments": 600,
+  "first_50_judgments_unchanged": true,
+  "grid_settings": 506,
+  "selected_weights": {
+    "synopsis": 0.73,
+    "genres": 0.18,
+    "directors": 0.09
+  },
+  "metrics_independently_match_sklearn": true,
+  "same_100_query_metric_comparison": {
+    "original": 0.8323942911365783,
+    "selected_on_50": 0.8434689794577883,
+    "selected_on_100": 0.8486847695820272
+  },
+  "top10_rows_verified": 2000,
+  "training_result_sha256": "e8a864cd09950ba121507265f9d2f75d66341f2e6d08dc7c36bf04548e08f8d5",
+  "judgments_sha256": "5cc3e19c3cc794a6dd70f9340f6b911bbcbe0bd20e32d8f676dda964b83f5194",
+  "config_sha256": "394b46478279c92bf8d5590b2b1ffcfdf08ca641de1f00bfca08be6135e7c797",
+  "external_validation_movies_supplied": 0,
+  "database_default_weights_changed": false,
+  "report_unchanged": true
+}

@@ -1,0 +1,856 @@
+{
+  "checked_on": "2026-12-03",
+  "original_movies_compared": 753,
+  "new_movies_compared": 1500,
+  "pairs_screened": 1129500,
+  "candidate_pairs_reviewed": 20,
+  "duplicate_pairs_identified": 0,
+  "different_film_pairs": 20,
+  "candidate_pairs_pending": 0,
+  "database_changes": "None; no movies removed and no external-id mappings added by this audit.",
+  "scope_note": "未命中筛选的组合，结论为在现有字段和记录规则下未发现重复，不是逐组独立验证每一部作品身份。原资料缺失单独记录，不将原电影是否配上外部编号作为检查前提。",
+  "decisions": [
+    {
+      "old_movieid": 1321,
+      "old_title": "The Avengers",
+      "old_year": 2012,
+      "old_runtime": 143,
+      "tmdb_id": 497698,
+      "new_title": "Black Widow",
+      "new_original_title": "Black Widow",
+      "new_year": 2021,
+      "new_runtime": 134,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        17604,
+        1245
+      ],
+      "shared_actor_names": [
+        "Jeremy Renner",
+        "Scarlett Johansson"
+      ],
+      "runtime_difference": 9,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 9309,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "同属漫威系列且共用演员，但《The Avengers》为 Joss Whedon 执导的群像电影；《Black Widow》由 Cate Shortland 执导，主要人物组合和故事不同。",
+      "old_directors": [
+        "Joss Whedon"
+      ],
+      "new_directors": [
+        "Cate Shortland"
+      ],
+      "supplemental_public_sources": [
+        "https://movies.disney.com/black-widow"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 1368,
+      "old_title": "Deep End",
+      "old_year": 1970,
+      "old_runtime": 90,
+      "tmdb_id": 785398,
+      "new_title": "EO",
+      "new_original_title": "IO",
+      "new_year": 2022,
+      "new_runtime": 88,
+      "title_agrees": false,
+      "director_agrees": true,
+      "possible_shared_source_actors": [],
+      "shared_actor_names": [],
+      "runtime_difference": 2,
+      "country_agrees": true,
+      "screen_reasons": [
+        "same_director_country_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 10048,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "均为 Jerzy Skolimowski 的作品；《Deep End》与《EO》在电影机构片目中分别列示，主演、故事主体及制作年代不同。",
+      "old_directors": [
+        "Jerzy Skolimowski"
+      ],
+      "new_directors": [
+        "Jerzy Skolimowski"
+      ],
+      "supplemental_public_sources": [
+        "https://www.bfi.org.uk/news/new-jerzy-skolimowski-season-announced-bfi-southbank"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 1956,
+      "old_title": "Bordertown",
+      "old_year": 2006,
+      "old_runtime": 100,
+      "tmdb_id": 758009,
+      "new_title": "Shotgun Wedding",
+      "new_original_title": "Shotgun Wedding",
+      "new_year": 2022,
+      "new_runtime": 101,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        27396,
+        16866
+      ],
+      "shared_actor_names": [
+        "Sônia Braga",
+        "Jennifer Lopez"
+      ],
+      "runtime_difference": 1,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 9977,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "两片共用 Jennifer Lopez、Sonia Braga；《Bordertown》由 Gregory Nava 执导，讲述记者调查；《Shotgun Wedding》由 Jason Moore 执导，讲述婚礼事件。",
+      "old_directors": [
+        "Gregory Nava"
+      ],
+      "new_directors": [
+        "Jason Moore"
+      ],
+      "supplemental_public_sources": [
+        "https://www.berlinale.de/en/2007/programme/20070017.html"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 4832,
+      "old_title": "Under the Skin",
+      "old_year": 2013,
+      "old_runtime": 108,
+      "tmdb_id": 467244,
+      "new_title": "The Zone of Interest",
+      "new_original_title": "The Zone of Interest",
+      "new_year": 2023,
+      "new_runtime": 105,
+      "title_agrees": false,
+      "director_agrees": true,
+      "possible_shared_source_actors": [],
+      "shared_actor_names": [],
+      "runtime_difference": 3,
+      "country_agrees": true,
+      "screen_reasons": [
+        "same_director_country_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 9292,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "均由 Jonathan Glazer 执导；《Under the Skin》与《The Zone of Interest》的主要演员、角色、故事背景及正式片目不同。",
+      "old_directors": [
+        "Jonathan Glazer"
+      ],
+      "new_directors": [
+        "Jonathan Glazer"
+      ],
+      "supplemental_public_sources": [
+        "https://a24films.com/films/under-the-skin",
+        "https://a24films.com/films/the-zone-of-interest"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 6046,
+      "old_title": "Xiǎo Wǔ",
+      "old_year": 1998,
+      "old_runtime": 111,
+      "tmdb_id": 1136837,
+      "new_title": "Caught by the Tides",
+      "new_original_title": "风流一代",
+      "new_year": 2025,
+      "new_runtime": 111,
+      "title_agrees": false,
+      "director_agrees": true,
+      "possible_shared_source_actors": [],
+      "shared_actor_names": [],
+      "runtime_difference": 0,
+      "country_agrees": true,
+      "screen_reasons": [
+        "same_director_country_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 10585,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "均由贾樟柯执导、片长相近；《小武》与《风流一代》是分别发行的不同作品，人物、叙事和制作时期不同。",
+      "old_directors": [
+        "Zhangke Jia"
+      ],
+      "new_directors": [
+        "Jia Zhangke"
+      ],
+      "supplemental_public_sources": [
+        "https://www.festival-cannes.com/en/f/feng-liu-yi-dai/"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 6271,
+      "old_title": "Split",
+      "old_year": 2016,
+      "old_runtime": 117,
+      "tmdb_id": 631843,
+      "new_title": "Old",
+      "new_original_title": "Old",
+      "new_year": 2021,
+      "new_runtime": 108,
+      "title_agrees": false,
+      "director_agrees": true,
+      "possible_shared_source_actors": [],
+      "shared_actor_names": [],
+      "runtime_difference": 9,
+      "country_agrees": true,
+      "screen_reasons": [
+        "same_director_country_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 9674,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "均由 M. Night Shyamalan 执导；《Split》与《Old》的主要演员和故事设定不同，环球官方分别列为两部电影。",
+      "old_directors": [
+        "M. Night Shyamalan"
+      ],
+      "new_directors": [
+        "M. Night Shyamalan"
+      ],
+      "supplemental_public_sources": [
+        "https://www.universalpicturesathome.com/movies/split",
+        "https://www.universalpicturesathome.com/movies/old"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7425,
+      "old_title": "Pritjazhenie",
+      "old_year": 2017,
+      "old_runtime": 132,
+      "tmdb_id": 514207,
+      "new_title": "Invasion",
+      "new_original_title": "Вторжение",
+      "new_year": 2020,
+      "new_runtime": 129,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        1631759,
+        82795
+      ],
+      "shared_actor_names": [
+        "Alexander Petrov",
+        "Oleg Menshikov"
+      ],
+      "runtime_difference": 3,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 9340,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《Invasion》为《Attraction》的后续作品；制作方明确将其称为续作，不是同一电影的另一译名。",
+      "old_directors": [],
+      "new_directors": [
+        "Fyodor Bondarchuk"
+      ],
+      "supplemental_public_sources": [
+        "https://studio.art-pictures.ru/novosti/na-festivale-kinotavr-proshla-prezentatsiya-filma-fyodora-bondarchuka-vtorzhenie.html"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7629,
+      "old_title": "The New Mutants",
+      "old_year": 2019,
+      "old_runtime": 116,
+      "tmdb_id": 508442,
+      "new_title": "Soul",
+      "new_original_title": "Soul",
+      "new_year": 2020,
+      "new_runtime": 101,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        8602
+      ],
+      "shared_actor_names": [
+        "Alice Braga"
+      ],
+      "runtime_difference": 15,
+      "country_agrees": true,
+      "screen_reasons": [
+        "year_within_2_and_director_or_cast_overlap"
+      ],
+      "status": "different_films",
+      "new_movieid": 9329,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Pete Docter"
+      ],
+      "supplemental_public_sources": [
+        "https://www.20thcenturystudios.com/movies/the-new-mutants",
+        "https://www.pixar.com/soul"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7629,
+      "old_title": "The New Mutants",
+      "old_year": 2019,
+      "old_runtime": 116,
+      "tmdb_id": 436969,
+      "new_title": "The Suicide Squad",
+      "new_original_title": "The Suicide Squad",
+      "new_year": 2021,
+      "new_runtime": 132,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        8602
+      ],
+      "shared_actor_names": [
+        "Alice Braga"
+      ],
+      "runtime_difference": 16,
+      "country_agrees": true,
+      "screen_reasons": [
+        "year_within_2_and_director_or_cast_overlap"
+      ],
+      "status": "different_films",
+      "new_movieid": 9258,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。",
+      "old_directors": [],
+      "new_directors": [
+        "James Gunn"
+      ],
+      "supplemental_public_sources": [
+        "https://www.20thcenturystudios.com/movies/the-new-mutants"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7629,
+      "old_title": "The New Mutants",
+      "old_year": 2019,
+      "old_runtime": 116,
+      "tmdb_id": 576845,
+      "new_title": "Last Night in Soho",
+      "new_original_title": "Last Night in Soho",
+      "new_year": 2021,
+      "new_runtime": 117,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        1397778
+      ],
+      "shared_actor_names": [
+        "Anya Taylor-Joy"
+      ],
+      "runtime_difference": 1,
+      "country_agrees": true,
+      "screen_reasons": [
+        "year_within_2_and_director_or_cast_overlap"
+      ],
+      "status": "different_films",
+      "new_movieid": 9476,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Edgar Wright"
+      ],
+      "supplemental_public_sources": [
+        "https://www.20thcenturystudios.com/movies/the-new-mutants",
+        "https://www.focusfeatures.com/last-night-in-soho"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7629,
+      "old_title": "The New Mutants",
+      "old_year": 2019,
+      "old_runtime": 116,
+      "tmdb_id": 556678,
+      "new_title": "Emma.",
+      "new_original_title": "Emma.",
+      "new_year": 2020,
+      "new_runtime": 125,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        1397778
+      ],
+      "shared_actor_names": [
+        "Anya Taylor-Joy"
+      ],
+      "runtime_difference": 9,
+      "country_agrees": false,
+      "screen_reasons": [
+        "year_within_2_and_director_or_cast_overlap"
+      ],
+      "status": "different_films",
+      "new_movieid": 9429,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Autumn de Wilde"
+      ],
+      "supplemental_public_sources": [
+        "https://www.20thcenturystudios.com/movies/the-new-mutants",
+        "https://www.focusfeatures.com/emma"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7629,
+      "old_title": "The New Mutants",
+      "old_year": 2019,
+      "old_runtime": 116,
+      "tmdb_id": 480857,
+      "new_title": "Radioactive",
+      "new_original_title": "Radioactive",
+      "new_year": 2020,
+      "new_runtime": 111,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        1397778
+      ],
+      "shared_actor_names": [
+        "Anya Taylor-Joy"
+      ],
+      "runtime_difference": 5,
+      "country_agrees": false,
+      "screen_reasons": [
+        "year_within_2_and_director_or_cast_overlap"
+      ],
+      "status": "different_films",
+      "new_movieid": 9298,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Marjane Satrapi"
+      ],
+      "supplemental_public_sources": [
+        "https://www.20thcenturystudios.com/movies/the-new-mutants"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7629,
+      "old_title": "The New Mutants",
+      "old_year": 2019,
+      "old_runtime": 116,
+      "tmdb_id": 811367,
+      "new_title": "22 vs. Earth",
+      "new_original_title": "22 vs. Earth",
+      "new_year": 2021,
+      "new_runtime": 9,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        8602
+      ],
+      "shared_actor_names": [
+        "Alice Braga"
+      ],
+      "runtime_difference": 107,
+      "country_agrees": true,
+      "screen_reasons": [
+        "year_within_2_and_director_or_cast_overlap"
+      ],
+      "status": "different_films",
+      "new_movieid": 10121,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Kevin Nolting"
+      ],
+      "supplemental_public_sources": [
+        "https://www.20thcenturystudios.com/movies/the-new-mutants",
+        "https://www.pixar.com/22-vs-earth"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7629,
+      "old_title": "The New Mutants",
+      "old_year": 2019,
+      "old_runtime": 116,
+      "tmdb_id": 659986,
+      "new_title": "The Owners",
+      "new_original_title": "The Owners",
+      "new_year": 2020,
+      "new_runtime": 92,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        1181313
+      ],
+      "shared_actor_names": [
+        "Maisie Williams"
+      ],
+      "runtime_difference": 24,
+      "country_agrees": false,
+      "screen_reasons": [
+        "year_within_2_and_director_or_cast_overlap"
+      ],
+      "status": "different_films",
+      "new_movieid": 9758,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The New Mutants》由 Josh Boone 执导，主要演员及人物身份可由发行方资料核实；与本组另一部影片仅有个别演员重合，导演、主要人物、故事设定及正式片目不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Julius Berg"
+      ],
+      "supplemental_public_sources": [
+        "https://www.20thcenturystudios.com/movies/the-new-mutants"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7788,
+      "old_title": "Doraemon Nobita no Nankyoku kachikōchi dai bōken",
+      "old_year": 2017,
+      "old_runtime": 101,
+      "tmdb_id": 810693,
+      "new_title": "Jujutsu Kaisen 0",
+      "new_original_title": "劇場版 呪術廻戦 0",
+      "new_year": 2021,
+      "new_runtime": 105,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        90567,
+        1142780
+      ],
+      "shared_actor_names": [
+        "Tomokazu Seki",
+        "Subaru Kimura"
+      ],
+      "runtime_difference": 4,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 10118,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "旧片为《哆啦A梦》南极冒险作品，新片为《咒术回战0》，属于不同系列；配音演员重合不能认定同片。",
+      "old_directors": [],
+      "new_directors": [
+        "Sunghoo Park"
+      ],
+      "supplemental_public_sources": [
+        "https://jujutsukaisen-movie.jp/news/2021_1218.html"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7790,
+      "old_title": "Doraemon Shin • Nobita no Nippon Tanjō",
+      "old_year": 2016,
+      "old_runtime": 104,
+      "tmdb_id": 810693,
+      "new_title": "Jujutsu Kaisen 0",
+      "new_original_title": "劇場版 呪術廻戦 0",
+      "new_year": 2021,
+      "new_runtime": 105,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        77931,
+        1142780
+      ],
+      "shared_actor_names": [
+        "Kotono Mitsuishi",
+        "Subaru Kimura"
+      ],
+      "runtime_difference": 1,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 10118,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "旧片为《哆啦A梦：新·大雄的日本诞生》；新片属于《咒术回战》或《转生史莱姆》系列，故事人物和正式片名不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Sunghoo Park"
+      ],
+      "supplemental_public_sources": [
+        "https://jujutsukaisen-movie.jp/news/2021_1218.html"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7790,
+      "old_title": "Doraemon Shin • Nobita no Nippon Tanjō",
+      "old_year": 2016,
+      "old_runtime": 104,
+      "tmdb_id": 876792,
+      "new_title": "That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond",
+      "new_original_title": "劇場版 転生したらスライムだった件 紅蓮の絆編",
+      "new_year": 2022,
+      "new_runtime": 108,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        552683,
+        1142780
+      ],
+      "shared_actor_names": [
+        "Hochu Otsuka",
+        "Subaru Kimura"
+      ],
+      "runtime_difference": 4,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 10253,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "旧片为《哆啦A梦：新·大雄的日本诞生》；新片属于《咒术回战》或《转生史莱姆》系列，故事人物和正式片名不同。",
+      "old_directors": [],
+      "new_directors": [
+        "Yasuhito Kikuchi"
+      ],
+      "supplemental_public_sources": [
+        "https://jujutsukaisen-movie.jp/news/2021_1218.html"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 7794,
+      "old_title": "Doraemon: Nobita no Supēsu Hīrōzu",
+      "old_year": 2015,
+      "old_runtime": 100,
+      "tmdb_id": 810693,
+      "new_title": "Jujutsu Kaisen 0",
+      "new_original_title": "劇場版 呪術廻戦 0",
+      "new_year": 2021,
+      "new_runtime": 105,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        90135,
+        90567,
+        77931,
+        1142780
+      ],
+      "shared_actor_names": [
+        "Marina Inoue",
+        "Tomokazu Seki",
+        "Kotono Mitsuishi",
+        "Subaru Kimura"
+      ],
+      "runtime_difference": 5,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 10118,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "旧片为《哆啦A梦：大雄的宇宙英雄记》，新片为《咒术回战0》，属于不同系列；配音演员重合不能认定同片。",
+      "old_directors": [],
+      "new_directors": [
+        "Sunghoo Park"
+      ],
+      "supplemental_public_sources": [
+        "https://dora-world.com/contents/2263",
+        "https://jujutsukaisen-movie.jp/news/2021_1218.html"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 8442,
+      "old_title": "Rurouni Kenshin: The Legend Ends",
+      "old_year": 2014,
+      "old_runtime": 135,
+      "tmdb_id": 602063,
+      "new_title": "Rurouni Kenshin: The Final",
+      "new_original_title": "るろうに剣心 最終章 The Final",
+      "new_year": 2021,
+      "new_runtime": 138,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        230659,
+        127891,
+        111640,
+        70209,
+        225730,
+        1084910
+      ],
+      "shared_actor_names": [
+        "Takeru Satoh",
+        "Masaharu Fukuyama",
+        "Munetaka Aoki",
+        "Yūsuke Iseya",
+        "Ryunosuke Kamiki",
+        "Emi Takei"
+      ],
+      "runtime_difference": 3,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 9558,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《The Legend Ends》与《The Final》为《浪客剑心》系列的不同续作，官方资料分别列示；共用演员和片长接近不代表同片。",
+      "old_directors": [],
+      "new_directors": [
+        "Keishi Otomo"
+      ],
+      "supplemental_public_sources": [
+        "https://wwws.warnerbros.co.jp/rurouni-kenshin2020/news/archive5.php"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    },
+    {
+      "old_movieid": 8443,
+      "old_title": "Rurouni Kenshin: Kyoto Inferno",
+      "old_year": 2014,
+      "old_runtime": 139,
+      "tmdb_id": 602063,
+      "new_title": "Rurouni Kenshin: The Final",
+      "new_original_title": "るろうに剣心 最終章 The Final",
+      "new_year": 2021,
+      "new_runtime": 138,
+      "title_agrees": false,
+      "director_agrees": false,
+      "possible_shared_source_actors": [
+        230659,
+        127891,
+        111640,
+        70209,
+        225730,
+        1084910
+      ],
+      "shared_actor_names": [
+        "Takeru Satoh",
+        "Masaharu Fukuyama",
+        "Munetaka Aoki",
+        "Yūsuke Iseya",
+        "Ryunosuke Kamiki",
+        "Emi Takei"
+      ],
+      "runtime_difference": 1,
+      "country_agrees": true,
+      "screen_reasons": [
+        "country_2_cast_and_runtime_within_10_in_any_year"
+      ],
+      "status": "different_films",
+      "new_movieid": 9558,
+      "decision_method": "逐组对照正式片名、制作资料、导演、主要演员、故事或系列关系；外部ID不是判定前提。",
+      "reason": "《Kyoto Inferno》与《The Final》为《浪客剑心》系列的不同续作，官方资料分别列示；共用演员和片长接近不代表同片。",
+      "old_directors": [],
+      "new_directors": [
+        "Keishi Otomo"
+      ],
+      "supplemental_public_sources": [
+        "https://www.warnerbros.co.jp/home_entertainment/yjko74b_o3gy/",
+        "https://wwws.warnerbros.co.jp/rurouni-kenshin2020/news/archive5.php"
+      ],
+      "local_evidence": [
+        "unresolved_753_audit.json",
+        "candidate_old_identity_evidence.json",
+        "import_payload.json"
+      ]
+    }
+  ]
+}

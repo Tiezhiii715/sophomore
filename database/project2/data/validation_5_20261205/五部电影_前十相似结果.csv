@@ -1,0 +1,51 @@
+﻿目标编号,目标电影,目标年份,排名,电影编号,电影,数据库片名,年份,总相似度,简介相似度,题材相似度,导演相似度,共同题材,共同导演
+9271,Dolittle,2020,1,5231,Dr. Dolittle,Dr. Dolittle,1998,0.6347692280513597,0.6560063772193983,0.8660254037844387,0.0,"{Comedy,Family,Fantasy}",{}
+9271,Dolittle,2020,2,9274,Jungle Cruise,Jungle Cruise,2021,0.5189397174988143,0.4903326344093555,0.8944271909999159,0.0,"{Adventure,Comedy,Family,Fantasy}",{}
+9271,Dolittle,2020,3,7923,Gulliver's Travels,Gulliver's Travels,2010,0.4668797765660818,0.39298599529600253,1.0,0.0,"{Adventure,Comedy,Family,Fantasy}",{}
+9271,Dolittle,2020,4,3860,The Adventures of Baron Munchausen,The Adventures of Baron Munchausen,1988,0.45729331747972657,0.41288869150483243,0.8660254037844387,0.0,"{Adventure,Comedy,Fantasy}",{}
+9271,Dolittle,2020,5,3040,The Swan Princess,The Swan Princess,1994,0.44740406271981537,0.39233858676689115,0.8944271909999159,0.0,"{Adventure,Comedy,Family,Fantasy}",{}
+9271,Dolittle,2020,6,9296,Artemis Fowl,Artemis Fowl,2020,0.44658890407217916,0.4268341151673687,0.75,0.0,"{Adventure,Family,Fantasy}",{}
+9271,Dolittle,2020,7,9208,The King's Daughter,The King's Daughter,2022,0.44054823980408153,0.3899502289354556,0.8660254037844387,0.0,"{Adventure,Family,Fantasy}",{}
+9271,Dolittle,2020,8,9268,Snow White,Snow White,2025,0.4402702169163632,0.4287547894558694,0.7071067811865475,0.0,"{Family,Fantasy}",{}
+9271,Dolittle,2020,9,1584,Mothra,Mothra,1961,0.4285465930131912,0.4446897870672035,0.5773502691896258,0.0,"{Adventure,Fantasy}",{}
+9271,Dolittle,2020,10,8810,The SpongeBob SquarePants Movie,The SpongeBob SquarePants Movie,2004,0.42170905114446455,0.35713994077325983,0.8944271909999159,0.0,"{Adventure,Comedy,Family,Fantasy}",{}
+9399,Ava,2020,1,7944,Haywire,Haywire,2011,0.6489491300754392,0.6876434869978746,0.8164965809277261,0.0,"{Action,Thriller}",{}
+9399,Ava,2020,2,2380,Lady Jane: Killer Betrayal,Lady Jane: Killer Betrayal,2003,0.6082671899636282,0.5866673835118195,1.0,0.0,"{Action,Crime,Thriller}",{}
+9399,Ava,2020,3,3341,Kill Bill: Volume 1,Kill Bill: Volume 1,2003,0.5969499486867393,0.6164117316708885,0.8164965809277261,0.0,"{Action,Crime}",{}
+9399,Ava,2020,4,9464,Gunpowder Milkshake,Gunpowder Milkshake,2021,0.5508863728710196,0.5080635244808489,1.0,0.0,"{Action,Crime,Thriller}",{}
+9399,Ava,2020,5,10626,A Working Man,A Working Man,2025,0.5451959970476635,0.5002684891063884,1.0,0.0,"{Action,Crime,Thriller}",{}
+9399,Ava,2020,6,10115,The Virtuoso,The Virtuoso,2021,0.5422710311685763,0.4962616865322964,1.0,0.0,"{Action,Crime,Thriller}",{}
+9399,Ava,2020,7,10136,Memory,Memory,2022,0.5337300718587601,0.4845617422722741,1.0,0.0,"{Action,Crime,Thriller}",{}
+9399,Ava,2020,8,3955,Foxy Brown,Foxy Brown,1974,0.5320425044272843,0.4822500060647731,1.0,0.0,"{Action,Crime,Thriller}",{}
+9399,Ava,2020,9,9901,Heart of Stone,Heart of Stone,2023,0.5229835204491906,0.4698404389714941,1.0,0.0,"{Action,Crime,Thriller}",{}
+9399,Ava,2020,10,6478,The Long Kiss Goodnight,The Long Kiss Goodnight,1996,0.510942220502051,0.4863803394806192,0.8660254037844387,0.0,"{Action,Crime,Thriller}",{}
+9611,A Boy Called Christmas,2021,1,6783,"The Chronicles of Narnia: The Lion, the Witch, and the Wardrobe","The Chronicles of Narnia: The Lion, the Witch, and the Wardrobe",2005,0.534376911520958,0.48544782400131226,1.0,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,2,7475,The Island at the Top of the World,The Island at the Top of the World,1974,0.5273891344666481,0.47587552666664124,1.0,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,3,9946,Once Upon a Snowman,Once Upon a Snowman,2020,0.5271342403467566,0.579741358757019,0.5773502691896258,0.0,"{Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,4,7823,Eragon,Eragon,2006,0.5221457938516244,0.5017277002334595,0.8660254037844387,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,5,4121,Labyrinth,Labyrinth,1986,0.5156965377511664,0.4598582708920087,1.0,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,6,8364,Peter Pan,Peter Pan,2003,0.513419258594513,0.4567387104034424,1.0,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,7,1852,Arthur and the Invisibles,Arthur and the Invisibles,2006,0.5088129682505235,0.4834635555744171,0.8660254037844387,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,8,1210,Stuart Little,Stuart Little,1999,0.5069941703641518,0.4809720516204834,0.8660254037844387,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,9,9328,Onward,Onward,2020,0.49883470737302815,0.49233877658843994,0.7745966692414834,0.0,"{Adventure,Family,Fantasy}",{}
+9611,A Boy Called Christmas,2021,10,8777,The Polar Express,The Polar Express,2004,0.49839860525287094,0.4691973048927014,0.8660254037844387,0.0,"{Adventure,Family,Fantasy}",{}
+10667,狗阵,2024,1,5261,風雲兒女,Fēngyǔn Érnǚ,1935,0.4899744728207588,0.4246225655078888,1.0,0.0,{Drama},{}
+10667,狗阵,2024,2,6339,戀愛與義務,Liàn'ài Yǔ Yìwù,1931,0.4815950274467468,0.4131438732147217,1.0,0.0,{Drama},{}
+10667,狗阵,2024,3,10585,风流一代,风流一代,2025,0.47845389664173127,0.40884095430374146,1.0,0.0,{Drama},{}
+10667,狗阵,2024,4,9108,桃李劫,Táolǐ Jié,1934,0.47740210465795124,0.40740014336705654,1.0,0.0,{Drama},{}
+10667,狗阵,2024,5,9017,烏鴉與麻雀,Wūyā Yŭ Máquè,1949,0.4713127941284418,0.39905862209375587,1.0,0.0,{Drama},{}
+10667,狗阵,2024,6,3529,Once Were Warriors,Once Were Warriors,1994,0.4637257260084152,0.3886653780937195,1.0,0.0,{Drama},{}
+10667,狗阵,2024,7,4463,Thodi Kodallu,Thodi Kodallu,1957,0.4619087120890617,0.38617631793022156,1.0,0.0,{Drama},{}
+10667,狗阵,2024,8,5052,Gukjesijang,Gukjesijang,2014,0.46070462639900334,0.3845268854780868,1.0,0.0,{Drama},{}
+10667,狗阵,2024,9,978,狼图腾,Láng Tú Téng,2015,0.4583535436076729,0.45352646985492373,0.7071067811865475,0.0,{Drama},{}
+10667,狗阵,2024,10,5006,Bangaru Papa,Bangaru Papa,1955,0.4570996238917001,0.37958852587904124,1.0,0.0,{Drama},{}
+252,We Feed the World,2005,1,3115,The Plow That Broke the Plains,The Plow That Broke the Plains,1936,0.6257615792751312,0.6106323003768921,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,2,9834,Money Heist: The Phenomenon,Money Heist: The Phenomenon,2020,0.5570269610269696,0.5164752890780405,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,3,1813,An Inconvenient Truth,An Inconvenient Truth,2006,0.5544004395961506,0.5128773145152749,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,4,2652,Man of Aran,Man of Aran,1934,0.5374920229618543,0.48971509994774554,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,5,9947,American Murder: The Family Next Door,American Murder: The Family Next Door,2020,0.5200775253726533,0.46585962379815515,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,6,2749,The Song of Ceylon,The Song of Ceylon,1934,0.4993347954750061,0.43744492530822754,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,7,2645,The Spanish Earth,The Spanish Earth,1937,0.4962660023570061,0.4332410991191864,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,8,2175,Draquila – L'Italia che trema,Draquila – L'Italia che trema,2010,0.49443789906050195,0.4307368480280849,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,9,1802,In The Beginning There Was Light,In The Beginning There Was Light,2010,0.47987811148166654,0.41079193353652954,1.0,0.0,{Documentary},{}
+252,We Feed the World,2005,10,2755,Nanook of the North,Nanook of the North,1922,0.4592553151575124,0.4547617733478546,0.7071067811865475,0.0,{Documentary},{}

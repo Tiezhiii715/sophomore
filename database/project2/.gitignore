@@ -1,0 +1,20 @@
+# Credentials stay local.
+.env
+.env.*
+!.env.example
+
+# Generated caches, downloads and editing backups.
+__pycache__/
+*.py[cod]
+model_cache/
+tmp/
+data/report_backups/
+data/jina_vectors_20261205/download_parts/
+Good_example_project1/
+
+# Large CSVs are published as verified gzip files.
+data/similarity_trial_20261204/features.csv
+data/jina_vectors_20261205/features_jina.csv
+
+# Upstream full dataset is available from its source.
+data/source_checks/letterboxd/data/films.parquet

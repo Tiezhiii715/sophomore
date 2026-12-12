@@ -1,0 +1,85 @@
+{
+  "candidate_count": 1565,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 9889,
+      "title": "Lightyear",
+      "year_released": 2022,
+      "tmdb_id": "718789",
+      "score": 2.57
+    },
+    {
+      "rank_no": 2,
+      "movieid": 7817,
+      "title": "Eiga Doraemon Shin Nobita to Tetsujin Heidan ~Habatake Tenshi Tachi~",
+      "year_released": 2011,
+      "tmdb_id": "137227",
+      "score": 2.28
+    },
+    {
+      "rank_no": 3,
+      "movieid": 5760,
+      "title": "The Constant Nymph",
+      "year_released": 1943,
+      "tmdb_id": "85677",
+      "score": 2.27
+    },
+    {
+      "rank_no": 4,
+      "movieid": 74,
+      "title": "Orfeu Negro",
+      "year_released": 1959,
+      "tmdb_id": "40423",
+      "score": 2.25
+    },
+    {
+      "rank_no": 5,
+      "movieid": 5050,
+      "title": "Shakespeare Wallah",
+      "year_released": 1965,
+      "tmdb_id": "109600",
+      "score": 2.25
+    },
+    {
+      "rank_no": 6,
+      "movieid": 143,
+      "title": "Devdas",
+      "year_released": 1935,
+      "tmdb_id": "848451",
+      "score": 2.14
+    },
+    {
+      "rank_no": 7,
+      "movieid": 3938,
+      "title": "Hoshi o Ou Kodomo",
+      "year_released": 2011,
+      "tmdb_id": "79707",
+      "score": 2.13
+    },
+    {
+      "rank_no": 8,
+      "movieid": 255,
+      "title": "Abismos de pasión",
+      "year_released": 1954,
+      "tmdb_id": "43328",
+      "score": 2.12
+    },
+    {
+      "rank_no": 9,
+      "movieid": 7972,
+      "title": "Home",
+      "year_released": 2015,
+      "tmdb_id": "228161",
+      "score": 2.12
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9535,
+      "title": "Phineas and Ferb the Movie: Candace Against the Universe",
+      "year_released": 2020,
+      "tmdb_id": "594328",
+      "score": 2.07
+    }
+  ]
+}

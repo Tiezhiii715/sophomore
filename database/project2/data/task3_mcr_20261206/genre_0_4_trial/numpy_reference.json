@@ -1,0 +1,95 @@
+{
+  "candidate_count": 1710,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 2917,
+      "title": "The Empire Strikes Back",
+      "year_released": 1980,
+      "score": 2.004,
+      "positive_support": 2.004,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 1099,
+      "title": "Return of the Jedi",
+      "year_released": 1983,
+      "score": 1.994,
+      "positive_support": 1.994,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 2280,
+      "title": "Star Wars: The Force Awakens",
+      "year_released": 2015,
+      "score": 1.984,
+      "positive_support": 1.984,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 9453,
+      "title": "Encanto",
+      "year_released": 2021,
+      "score": 1.88,
+      "positive_support": 1.88,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 1036,
+      "title": "Star Wars: Episode III – Revenge of the Sith",
+      "year_released": 2005,
+      "score": 1.824,
+      "positive_support": 1.824,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 3938,
+      "title": "Hoshi o Ou Kodomo",
+      "year_released": 2011,
+      "score": 1.618,
+      "positive_support": 1.618,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 7972,
+      "title": "Home",
+      "year_released": 2015,
+      "score": 1.606,
+      "positive_support": 1.606,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 979,
+      "title": "Pacific Rim",
+      "year_released": 2013,
+      "score": 1.554,
+      "positive_support": 1.554,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 9830,
+      "title": "Cosmic Sin",
+      "year_released": 2021,
+      "score": 1.524,
+      "positive_support": 1.524,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9262,
+      "title": "Dune",
+      "year_released": 2021,
+      "score": 1.49,
+      "positive_support": 1.49,
+      "negative_penalty": 0.0
+    }
+  ]
+}

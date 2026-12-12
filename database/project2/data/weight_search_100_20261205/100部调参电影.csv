@@ -1,0 +1,101 @@
+﻿序号,movieid,电影,年份,国家,轮次
+1,969,Interstellar,2014,us,原50部
+2,1037,Inception,2010,gb,原50部
+3,10191,流浪地球2,2023,cn,原50部
+4,10414,哪吒之魔童闹海,2025,cn,原50部
+5,7514,Coco,2017,us,原50部
+6,10642,热辣滚烫,2024,cn,原50部
+7,1216,The Matrix,1999,us,原50部
+8,1341,The Martian,2015,us,原50部
+9,1325,Gravity,2013,us,原50部
+10,962,Avatar,2009,us,原50部
+11,1019,Jurassic Park,1993,us,原50部
+12,1074,Terminator 2: Judgment Day,1991,us,原50部
+13,351,Back to the Future,1985,us,原50部
+14,2745,Things to Come,1936,gb,原50部
+15,1430,Sen to Chihiro no Kamikakushi,2001,jp,原50部
+16,1495,Tonari no Totoro,1988,jp,原50部
+17,7984,How to Train Your Dragon,2010,us,原50部
+18,982,Kung Fu Panda 2,2011,us,原50部
+19,2243,Inside Out,2015,us,原50部
+20,7807,Up,2009,us,原50部
+21,1026,Finding Nemo,2003,us,原50部
+22,1075,Toy Story,1995,us,原50部
+23,1015,Frozen,2013,us,原50部
+24,7659,Big Hero 6,2014,us,原50部
+25,98,The Godfather,1972,us,原50部
+26,5373,Sherlock Holmes,2009,us,原50部
+27,2344,The Truman Show,1998,us,原50部
+28,2563,Memento,2000,us,原50部
+29,1309,Shutter Island,2010,us,原50部
+30,7696,Catch Me If You Can,2002,us,原50部
+31,8305,Ocean's Eleven,2001,us,原50部
+32,5184,La La Land,2016,us,原50部
+33,2119,The Notebook,2004,us,原50部
+34,729,Roman Holiday,1953,us,原50部
+35,1492,Pride & Prejudice,2005,us,原50部
+36,1826,About Time,2013,gb,原50部
+37,8789,The Pursuit of Happyness,2006,us,原50部
+38,207,Forrest Gump,1994,us,原50部
+39,301,Rain Man,1988,us,原50部
+40,6003,Good Will Hunting,1997,us,原50部
+41,316,The King's Speech,2010,gb,原50部
+42,264,A Beautiful Mind,2001,us,原50部
+43,741,Saving Private Ryan,1998,us,原50部
+44,7267,Dunkirk,2017,gb,原50部
+45,88,Schindler's List,1993,us,原50部
+46,870,Rocky,1976,us,原50部
+47,292,Million Dollar Baby,2004,us,原50部
+48,546,The Hustler,1961,us,原50部
+49,167,The Sound of Music,1965,us,原50部
+50,113,Singin' in the Rain,1952,us,原50部
+51,9,Banshun,1949,jp,新增50部
+52,64,Mononoke-hime,1997,jp,新增50部
+53,85,Rashômon,1950,jp,新增50部
+54,96,Tampopo,1985,jp,新增50部
+55,102,Ugetsu monogatari,1953,jp,新增50部
+56,165,Shichinin no Samurai,1954,jp,新增50部
+57,259,Kikujirō no Natsu,1999,jp,新增50部
+58,563,Kagemusha,1980,jp,新增50部
+59,712,Dà Hóng Dēnglong Gāogāo Guà,1991,cn,新增50部
+60,963,Rén Zài Jiǒng Tú Zhī Tài Jiŏng,2012,cn,新增50部
+61,967,Zhì Qǔ Wēi Hǔ Shān,2014,cn,新增50部
+62,978,Láng Tú Téng,2015,cn,新增50部
+63,980,Ràng Zǐ Dàn Fēi,2010,cn,新增50部
+64,983,Dí Rén Jié Zhī Shén Dū Lóng Wáng,2013,cn,新增50部
+65,10687,浪浪山小妖怪,2025,cn,新增50部
+66,10641,飞驰人生2,2024,cn,新增50部
+67,10670,好东西,2024,cn,新增50部
+68,10684,抓娃娃,2024,cn,新增50部
+69,106,Yeopgijeogin geunyeo,2001,kr,新增50部
+70,2032,Joseon Myeongtamjeong: Gakshituku Ggotui Bimil,2011,kr,新增50部
+71,2337,Widaehan yusan,2003,kr,新增50部
+72,2256,Sirano; yeonaejojakdo,2010,kr,新增50部
+73,25,Dil Chahta Hai,2001,in,新增50部
+74,34,Gol Maal,1979,in,新增50部
+75,66,Mother India,1957,in,新增50部
+76,71,Om Shanti Om,2007,in,新增50部
+77,87,Rudraveena,1988,in,新增50部
+78,19,Das Leben der Anderen,2006,de,新增50部
+79,37,Good Bye Lenin!,2003,de,新增50部
+80,152,Das Boot,1981,de,新增50部
+81,605,M,1931,de,新增50部
+82,53,La vita è bella,1997,it,新增50部
+83,158,Ladri di biciclette,1948,it,新增50部
+84,103,Umberto D.,1952,it,新增50部
+85,230,La Grande Illusion,1937,fr,新增50部
+86,430,La Nuit américaine,1973,fr,新增50部
+87,437,La Belle et la Bête,1946,fr,新增50部
+88,101,Todo sobre mi madre,1999,sp,新增50部
+89,853,Mujeres al borde de un ataque de nervios,1988,sp,新增50部
+90,935,Central do Brasil,1998,br,新增50部
+91,1080,Cidade de Deus,2002,br,新增50部
+92,1081,Tropa de Elite,2007,br,新增50部
+93,928,A Separation,2011,ir,新增50部
+94,946,Taxi,2015,ir,新增50部
+95,4423,Close-Up,1990,ir,新增50部
+96,773,Stagecoach,1939,us,新增50部
+97,874,Unforgiven,1992,us,新增50部
+98,3128,Inside Job,2010,us,新增50部
+99,9754,The Social Dilemma,2020,us,新增50部
+100,1213,The Sixth Sense,1999,us,新增50部

@@ -1,0 +1,28 @@
+{
+  "source_revision": "7f210d8db49c98b1f2bd722213875f0fa35514cd",
+  "payload_sha256": "b778f80e5de5807f627c9f08f6ab2a66be941e342b9f7f905217db1223ab28a6",
+  "movies": 1500,
+  "source_people": 6135,
+  "reused_people": 1611,
+  "new_people": 4524,
+  "required_fields_complete": true,
+  "normalized_title_overlap_with_baseline": 0,
+  "expected_baseline": {
+    "movies_md5": "b8f6e30234fa371a5e22676c21c16711",
+    "people_md5": "e029c58a47ab725e0f910646c678868f",
+    "credits_md5": "cd52f5c4b1587639c3df14342db8264e",
+    "max_movieid": 9204,
+    "max_peopleid": 16489
+  },
+  "years": {
+    "2020": 292,
+    "2021": 317,
+    "2022": 293,
+    "2023": 238,
+    "2024": 214,
+    "2025": 142,
+    "2026": 4
+  },
+  "selection_limit": "2020-2026 candidate list accepted for import; no older movies added by this batch.",
+  "person_reuse_limit": "Name/alias and shared film/role evidence with one-to-one matches; unresolved identities remain separate."
+}

@@ -1,0 +1,122 @@
+{
+  "status": "applied_and_verified",
+  "date": "2026-12-06",
+  "database": "project2",
+  "aspect_table": "public.feedback_aspects",
+  "choice_table": "public.movie_feedback_aspects",
+  "choice_columns": [
+    "reasonid",
+    "memberid",
+    "movieid",
+    "aspectid",
+    "peopleid",
+    "liked"
+  ],
+  "aspect_ids": {
+    "1": "内容／简介",
+    "2": "题材",
+    "3": "导演",
+    "4": "演员",
+    "5": "整体"
+  },
+  "default_neighbors": 100,
+  "person_match_magnitude": 0.7,
+  "rank_magnitude": "(101-rank)/100; 1.00 for rank 1 and 0.01 for rank 100",
+  "content_ranking": "Jina synopsis cosine only",
+  "genre_ranking": "binary genre cosine; equal scores get competition rank; retain ties at rank 100",
+  "overall_ranking": {
+    "synopsis": 0.91,
+    "genres": 0.04,
+    "directors": 0.05
+  },
+  "person_ranking": "exact matching person and credited role; no top100 cap; unspecified person matches any source-film participant in that role once per choice",
+  "sign_source": "movie_feedback_aspects.liked; fallback to legacy overall only when no aspect rows exist",
+  "aggregation": "sum of independent signed contributions; no averaging by aspect count, film count or positive/negative group count",
+  "overall_exclusive": true,
+  "diversity_rerank": false,
+  "recommendation_function": "p2_similarity_trial20261204.recommend_movies",
+  "explanation_function": "p2_similarity_trial20261204.recommendation_contributions",
+  "example_query": "SELECT * FROM p2_similarity_trial20261204.recommend_movies(11,10,100);",
+  "real_feedback_state": "User11: 35 rated films, 20 positive/15 negative parent attitudes; 47 active choices, 17 negative. Latest survey replaces only its 22 films; 13 prior films retained.",
+  "verification_file": "task3_aspect_scoring_20261206/scoring_verification.json",
+  "historical_queries": "42 and 44 remain experiment history; current entry point is SQL 48",
+  "verification": {
+    "all_five_branches_checked": true,
+    "branch_sizes": {
+      "1": 100,
+      "2": 106,
+      "3": 2,
+      "4": 11,
+      "5": 100
+    },
+    "max_similarity_error": 2.0850627802104782e-07,
+    "synthetic_signs_and_contributions_match": true,
+    "real_user_top10_and_scores_match": true
+  },
+  "latest_user_input": "task3_user11_survey_20261206/current_profile.json",
+  "latest_result": "task3_user11_survey_20261206/recommendation_trial/recommendation_result.json",
+  "latest_real_user_verification": {
+    "top10_and_scores_match_numpy": true,
+    "all_contributions_match": true,
+    "all_contributions_match_with_float_tolerance": true,
+    "numeric_tie_adjustments": [],
+    "verified_contributions": 8624,
+    "read_only_run": true,
+    "rated_movies_excluded": true,
+    "catalog_movies": 9966
+  },
+  "catalog_movies": 9966,
+  "catalog_extensions_file": "catalog_feature_extensions.json",
+  "additional_users": {
+    "mcr": {
+      "memberid": 12,
+      "ratings": 8,
+      "choices": 12,
+      "negative_choices": 0,
+      "input_file": "task3_mcr_20261206/confirmed_input.json",
+      "latest_result": "task3_mcr_20261206/recommendation_result.json"
+    },
+    "yjx": {
+      "memberid": 13,
+      "ratings": 29,
+      "choices": 54,
+      "positive_movies": 27,
+      "negative_movies": 2,
+      "negative_choices": 3,
+      "input_file": "task3_yjx_additional_20261206/current_profile.json",
+      "latest_result": "task3_yjx_additional_20261206/recommendation_round2/recommendation_result.json",
+      "previous_result": "task3_yjx_20261206/recommendation_result.json",
+      "latest_verification": {
+        "top10_and_scores_match_numpy": true,
+        "all_contributions_match": false,
+        "all_contributions_match_with_float_tolerance": true,
+        "numeric_tie_adjustments": [
+          {
+            "reasonid": 106,
+            "movies": [
+              10484,
+              9760
+            ],
+            "reference_score_spread": 5.21712506529326e-08,
+            "tolerance": 1e-06
+          }
+        ],
+        "verified_contributions": 6661,
+        "read_only_run": true,
+        "rated_movies_excluded": true,
+        "catalog_movies": 9964
+      },
+      "latest_saved_preferences": "task3_yjx_additional_20261206/saved_preferences.json",
+      "recommendation_status": "Recomputed using all 29 rated films and 54 choices; Drama excluded.",
+      "latest_addition": "task3_yjx_additional_20261206/confirmed_input.json",
+      "previous_result_before_additional_likes": "task3_yjx_20261206/without_drama/recommendation_result.json"
+    }
+  },
+  "genre_exclusion": {
+    "genreid": 7,
+    "genre_name": "Drama",
+    "policy": "Remove before intersection and denominator calculations; empty sets score zero; source metadata kept.",
+    "applied_at": "2026-12-06",
+    "verification_file": "task3_yjx_20261206/without_drama/rule_verification.json"
+  }
+}

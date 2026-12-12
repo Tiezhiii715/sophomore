@@ -1,0 +1,431 @@
+{
+  "movies": [
+    {
+      "id": 372058,
+      "title": "Your Name.",
+      "original_title": "君の名は。",
+      "year": 2016,
+      "release_date": "2016-08-26",
+      "overview": "High schoolers Mitsuha and Taki are complete strangers living separate lives. But one night, they suddenly switch places. Mitsuha wakes up in Taki’s body, and he in hers. This bizarre occurrence continues to happen randomly, and the two must adjust their lives around each other.",
+      "countries": "[{\"iso_3166_1\": \"JP\", \"name\": \"Japan\"}]",
+      "genres": "[{\"id\": 16, \"name\": \"Animation\"}, {\"id\": 10749, \"name\": \"Romance\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+      "directors": "[74091]",
+      "actors": "[225730, 1369100, 1668610, 936275, 1210634, 1324666, 1344919, 219659, 148447, 89968, 87583, 3351486, 119143, 87637, 91288, 1247771, 83935, 2013665, 1435904, 1257137, 1357106, 2995659, 2603964, 2995660, 1972879, 2603957, 2877279, 2862466, 1845278, 4591796, 1256918, 2995661, 2995662, 1691564, 2995663, 2915644, 1619867, 2043195, 2995664, 2463606, 1967470, 2995665, 4591813, 2192202, 1829187, 4093283, 4093230, 1513242, 4591753, 4591767, 4591751, 1895790, 1895791]",
+      "runtime": 106,
+      "imdb_id": "tt5311514",
+      "language": "ja",
+      "votes": 12277,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "你的名字。",
+      "director_ids": [
+        74091
+      ],
+      "actor_ids": [
+        225730,
+        1369100,
+        1668610,
+        936275,
+        1210634
+      ]
+    },
+    {
+      "id": 47333,
+      "title": "Jane Eyre",
+      "original_title": "Jane Eyre",
+      "year": 1996,
+      "release_date": "1996-01-20",
+      "overview": "After a bleak childhood, Jane Eyre goes out into the world to become a governess. As she lives happily in her new position at Thornfield Hall, she meet the dark, cold, and abrupt master of the house, Mr. Rochester. Jane and her employer grow close in friendship and she soon finds herself falling in love with him. Happiness seems to have found Jane at last, but could Mr. Rochester's terrible secret be about to destroy it forever?",
+      "countries": "[{\"iso_3166_1\": \"FR\", \"name\": \"France\"}, {\"iso_3166_1\": \"IT\", \"name\": \"Italy\"}, {\"iso_3166_1\": \"GB\", \"name\": \"United Kingdom\"}, {\"iso_3166_1\": \"US\", \"name\": \"United States of America\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 10749, \"name\": \"Romance\"}]",
+      "directors": "[24657]",
+      "actors": "[227, 4273, 23709, 10690, 400, 8226, 18329, 5590, 138560, 138561, 138562, 10981, 8937, 30318, 3546, 138563, 138564, 54447, 10465, 25658, 10747, 220406, 1186985, 4739678, 112456, 127913, 1223152, 536123, 16382, 141521, 35128, 183218]",
+      "runtime": 112,
+      "imdb_id": "tt0116684",
+      "language": "en",
+      "votes": 239,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "简爱",
+      "director_ids": [
+        24657
+      ],
+      "actor_ids": [
+        227,
+        4273,
+        23709,
+        10690,
+        400
+      ]
+    },
+    {
+      "id": 47002,
+      "title": "Love Letter",
+      "original_title": "ラブレター",
+      "year": 1995,
+      "release_date": "1995-03-25",
+      "overview": "Hiroko attends the memorial service of her fiancé, Itsuki Fujii, who died in a mountain-climbing incident. Although Itsuki's mother says that their old house is gone, Hiroko records the address listed under his name in his yearbook and sends him a letter. Surprisingly, she receives a reply, and discovers it came from his old classmate, a girl who also happens to be called Itsuki Fujii.",
+      "countries": "[{\"iso_3166_1\": \"JP\", \"name\": \"Japan\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 10749, \"name\": \"Romance\"}]",
+      "directors": "[55785]",
+      "actors": "[143803, 80754, 239610, 941037, 3436, 67091, 144238, 235145, 139366, 120351, 1133641, 132776, 1155641, 2660481, 2449938, 1275381, 554233, 1405778, 1601628, 1279794, 590237, 68706, 12191, 1251422, 4800261, 4800281, 4800321, 4801755, 5004134]",
+      "runtime": 117,
+      "imdb_id": "tt0113703",
+      "language": "ja",
+      "votes": 245,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "情书",
+      "director_ids": [
+        55785
+      ],
+      "actor_ids": [
+        143803,
+        80754,
+        239610,
+        941037,
+        3436
+      ]
+    },
+    {
+      "id": 406997,
+      "title": "Wonder",
+      "original_title": "Wonder",
+      "year": 2017,
+      "release_date": "2017-11-13",
+      "overview": "The story of August Pullman – a boy with facial differences – who enters fifth grade, attending a mainstream elementary school for the first time.",
+      "countries": "[{\"iso_3166_1\": \"HK\", \"name\": \"Hong Kong\"}, {\"iso_3166_1\": \"US\", \"name\": \"United States of America\"}]",
+      "genres": "[{\"id\": 10751, \"name\": \"Family\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+      "directors": "[19311]",
+      "actors": "[1277188, 1204, 887, 1109976, 1590759, 1274210, 1668151, 25503, 1457461, 1652371, 1922192, 83948, 2324824, 1668152, 1641955, 1144353, 1782223, 1224889, 91402, 4765618, 1442063, 1782219, 587035, 62918, 169781, 1950164, 1950165, 4765626, 27396, 74370, 1397009, 1782221, 1572437, 68764, 4765641, 3081723, 1782220, 1782222, 1782225, 1950166, 4765672, 58393, 33355, 1422012, 1668153, 1272862, 1922186, 1734929, 1782224, 1922184, 1438315, 1922185, 1922187, 1922188, 1922189, 1922190, 1835695, 1922191, 1835696, 1765942, 1922193, 1922194]",
+      "runtime": 113,
+      "imdb_id": "tt2543472",
+      "language": "en",
+      "votes": 8151,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "奇迹男孩",
+      "director_ids": [
+        19311
+      ],
+      "actor_ids": [
+        1277188,
+        1204,
+        887,
+        1109976,
+        1590759
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": 225730,
+      "name": "Ryunosuke Kamiki",
+      "aliases": [
+        "카미키 류노스케",
+        "Ryuchan",
+        "Ryu",
+        "Kamisama",
+        "神木隆之介\t",
+        "Ryuunosuke Kamiki",
+        "神木 隆之介",
+        "Ryûnosuke Kamiki",
+        "ریونوسوکه کامیکی"
+      ],
+      "name_candidates": [
+        7232
+      ],
+      "external_match": 7232
+    },
+    {
+      "id": 1668610,
+      "name": "Ryo Narita",
+      "aliases": [
+        "\t成田凌",
+        "なりた りょう",
+        "Ryou Narita",
+        "Narita Ryo",
+        "Narita Ryō",
+        "Narita Ryô",
+        "Narita Ryou",
+        "Ryō Narita",
+        "Ryô Narita",
+        "成田 凌"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1210634,
+      "name": "Nobunaga Shimazaki",
+      "aliases": [
+        "島﨑 信長",
+        "نوبوناگا شیمازاکی"
+      ],
+      "name_candidates": [
+        18420
+      ],
+      "external_match": 18420
+    },
+    {
+      "id": 74091,
+      "name": "Makoto Shinkai",
+      "aliases": [
+        "Макото Шінкай",
+        "しんかい まこと",
+        "Makoto Niitsu",
+        "新海 誠",
+        "Shinkai Makoto",
+        "Макото Ниицу",
+        "ماکوتو شینکای",
+        "มาโกโตะ ชินไค",
+        "新津 誠"
+      ],
+      "name_candidates": [
+        13472
+      ],
+      "external_match": 13472
+    },
+    {
+      "id": 1369100,
+      "name": "Mone Kamishiraishi",
+      "aliases": [
+        "かみしらいし もね"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 936275,
+      "name": "Aoi Yuuki",
+      "aliases": [
+        "Aoi Yabusaki",
+        "ゆうき あおい",
+        "悠木 碧",
+        "آئویی یوکی",
+        "八武﨑 碧",
+        "Aoi Yūki"
+      ],
+      "name_candidates": [
+        17987
+      ],
+      "external_match": 17987
+    },
+    {
+      "id": 10690,
+      "name": "Anna Paquin",
+      "aliases": [
+        "Anna Helene Paquin",
+        "Άννα Πάκουιν",
+        "Анна Пэкуин",
+        "آنا پاکوین"
+      ],
+      "name_candidates": [
+        11199
+      ],
+      "external_match": 11199
+    },
+    {
+      "id": 227,
+      "name": "William Hurt",
+      "aliases": [
+        "William McChord Hurt",
+        "William M. Hurt",
+        "Bill Hurt"
+      ],
+      "name_candidates": [
+        6574
+      ],
+      "external_match": 6574
+    },
+    {
+      "id": 400,
+      "name": "Geraldine Chaplin",
+      "aliases": [
+        "Géraldine Chaplin",
+        "Geraldine Leigh Chaplin",
+        "جرالدین چاپلین"
+      ],
+      "name_candidates": [
+        2425
+      ],
+      "external_match": null
+    },
+    {
+      "id": 24657,
+      "name": "Franco Zeffirelli",
+      "aliases": [
+        "Gianfranco Corsi"
+      ],
+      "name_candidates": [
+        16235
+      ],
+      "external_match": null
+    },
+    {
+      "id": 4273,
+      "name": "Charlotte Gainsbourg",
+      "aliases": [
+        "Charlotte Lucy Gainsbourg",
+        "샤를로트 갱스부르",
+        "샤를로뜨 갱스부르",
+        "شارلوت گنزبور",
+        "夏綠蒂甘絲柏格"
+      ],
+      "name_candidates": [
+        4891
+      ],
+      "external_match": null
+    },
+    {
+      "id": 23709,
+      "name": "Joan Plowright",
+      "aliases": [
+        "Joan Ann Plowright",
+        "Baroness Olivier",
+        "Joan Ann Olivier",
+        "Dame Joan Plowright"
+      ],
+      "name_candidates": [
+        11633
+      ],
+      "external_match": null
+    },
+    {
+      "id": 55785,
+      "name": "Shunji Iwai",
+      "aliases": [
+        "이와이 슌지",
+        "lwai Shunji",
+        "Сюндзи Иваи",
+        "円都通信",
+        "いわい しゅんじ"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 3436,
+      "name": "Keiichi Suzuki",
+      "aliases": [
+        "すずき けいいち"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 941037,
+      "name": "Katsuyuki Shinohara",
+      "aliases": [
+        "筱原胜之"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 80754,
+      "name": "Etsushi Toyokawa",
+      "aliases": [
+        "토요카와 에츠시",
+        "丰川悦司"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 239610,
+      "name": "Bunjaku Han",
+      "aliases": [],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 143803,
+      "name": "Miho Nakayama",
+      "aliases": [
+        "中山美穗"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1277188,
+      "name": "Jacob Tremblay",
+      "aliases": [
+        "제이콥 트렘블레이",
+        "雅各·特倫布雷",
+        "Джейкоб Тромблей",
+        "جیکوب ترمبلی",
+        "یعقوب ترمبلی"
+      ],
+      "name_candidates": [
+        14730
+      ],
+      "external_match": 14730
+    },
+    {
+      "id": 1590759,
+      "name": "Noah Jupe",
+      "aliases": [
+        "Noah Casford Jupe",
+        "ノア・ジュープ",
+        "نوآ جوپ",
+        "نوح جوپ"
+      ],
+      "name_candidates": [
+        19271
+      ],
+      "external_match": 19271
+    },
+    {
+      "id": 19311,
+      "name": "Stephen Chbosky",
+      "aliases": [],
+      "name_candidates": [
+        16650
+      ],
+      "external_match": 16650
+    },
+    {
+      "id": 1204,
+      "name": "Julia Roberts",
+      "aliases": [
+        "Julia Fiona Roberts",
+        "Julia F. Roberts"
+      ],
+      "name_candidates": [
+        12451
+      ],
+      "external_match": 12451
+    },
+    {
+      "id": 887,
+      "name": "Owen Wilson",
+      "aliases": [
+        "Owen Cunningham Wilson",
+        "Owen C. Wilson"
+      ],
+      "name_candidates": [
+        15698
+      ],
+      "external_match": 15698
+    },
+    {
+      "id": 1109976,
+      "name": "Izabela Vidovic",
+      "aliases": [
+        "伊莎貝拉・維多維克",
+        "Bella V"
+      ],
+      "name_candidates": [
+        15104
+      ],
+      "external_match": null
+    }
+  ],
+  "cast_scope": "all source directors and first five source cast members per added movie"
+}

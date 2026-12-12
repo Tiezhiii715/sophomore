@@ -1,0 +1,14 @@
+{
+  "checked_on": "2026-12-04",
+  "confirmed_same_person": [
+    {"anchor_peopleid":18141,"candidate_peopleid":14371,"source_tmdb_id":1058107,"rule":"Independent name/birth/filmography corroboration for Miranda Tapsell; source snapshot lacks birth year.","urls":["https://www.tvmaze.com/people/83855/miranda-tapsell","https://www.imdb.com/name/nm3872555/"]},
+    {"anchor_peopleid":18359,"candidate_peopleid":13592,"source_tmdb_id":1181329,"rule":"IMDb nm3985937 confirms Timothy Simons and Christine (2016), matching the original person's credit; original birth year differs.","urls":["https://www.imdb.com/name/nm3985937/","https://www.imdb.com/title/tt4666726/"]},
+    {"anchor_peopleid":19222,"candidate_peopleid":16212,"source_tmdb_id":1563169,"rule":"Independent Henry/Henrique Zaga biography confirms original birth year 1993; the TMDB snapshot's 1995 is discrepant.","urls":["https://en.wikipedia.org/wiki/Henrique_Zaga","https://www.adorocinema.com/personalidades/personalidade-742973/biografia/","https://www.imdb.com/name/nm6723114/bio/"]},
+    {"anchor_peopleid":7162,"candidate_peopleid":7160,"source_tmdb_id":63436,"rule":"Gianna Jun is Jun Ji-hyun; original rows both credit My Sassy Girl (2001). Retain original mapped id 7162, whose birth year agrees with source identity.","urls":["https://www.imdb.com/name/nm0432428/","https://www.imdb.com/title/tt0293715/characters/nm0432428/"],"keep_peopleid":7162}
+  ],
+  "confirmed_distinct": [
+    {"peopleids":[8911,20954],"reason":"Director Lu Yang (路阳) and voice performer Lu Yang (路扬) have different identities. The new record voices Nobody (2025), not a directing credit.","urls":["https://en.wikipedia.org/wiki/Lu_Yang","https://www.iq.com/actor-info/%E8%B7%AF%E6%89%AC-lu-yang-4639426451015105?lang=zh_cn"]},
+    {"peopleids":[21960,22046],"reason":"S. Panju and R. Krishnan are separate members of the directing duo Krishnan-Panju; a shared duo alias is not an individual identity."},
+    {"peopleids":[17624,1825],"reason":"Astron-6 actor Adam Brooks (IMDb nm2726915) and filmmaker Adam Brooks (born 1956, director of Definitely Maybe) are different people."}
+  ]
+}

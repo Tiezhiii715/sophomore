@@ -1,0 +1,14 @@
+[
+  {
+    "reasonid": 106,
+    "movieid": 10484,
+    "expected": 600,
+    "actual": 610
+  },
+  {
+    "reasonid": 106,
+    "movieid": 9760,
+    "expected": 610,
+    "actual": 600
+  }
+]

@@ -1,0 +1,2426 @@
+{
+  "schema_and_integrity": {
+    "genres": [
+      {
+        "genreid": 1,
+        "genre_name": "Action"
+      },
+      {
+        "genreid": 2,
+        "genre_name": "Adventure"
+      },
+      {
+        "genreid": 3,
+        "genre_name": "Animation"
+      },
+      {
+        "genreid": 4,
+        "genre_name": "Comedy"
+      },
+      {
+        "genreid": 5,
+        "genre_name": "Crime"
+      },
+      {
+        "genreid": 6,
+        "genre_name": "Documentary"
+      },
+      {
+        "genreid": 7,
+        "genre_name": "Drama"
+      },
+      {
+        "genreid": 8,
+        "genre_name": "Family"
+      },
+      {
+        "genreid": 9,
+        "genre_name": "Fantasy"
+      },
+      {
+        "genreid": 10,
+        "genre_name": "History"
+      },
+      {
+        "genreid": 11,
+        "genre_name": "Horror"
+      },
+      {
+        "genreid": 12,
+        "genre_name": "Music"
+      },
+      {
+        "genreid": 13,
+        "genre_name": "Mystery"
+      },
+      {
+        "genreid": 14,
+        "genre_name": "Romance"
+      },
+      {
+        "genreid": 15,
+        "genre_name": "Science Fiction"
+      },
+      {
+        "genreid": 16,
+        "genre_name": "Thriller"
+      },
+      {
+        "genreid": 17,
+        "genre_name": "TV Movie"
+      },
+      {
+        "genreid": 18,
+        "genre_name": "War"
+      },
+      {
+        "genreid": 19,
+        "genre_name": "Western"
+      }
+    ],
+    "movies": {
+      "new": 1500,
+      "old": 8451,
+      "total": 9951,
+      "no_imdb": 9,
+      "no_tmdb": 0,
+      "empty_titles": 0,
+      "no_actors_old": 277,
+      "no_genres_old": 8451,
+      "recent_cn_new": 28,
+      "invalid_runtime": 204,
+      "no_directors_old": 816,
+      "empty_descriptions": 0,
+      "missing_runtime_old": 77,
+      "new_missing_required": 0,
+      "deleted_ids_remaining": 0,
+      "new_rows_unchanged_since_adjustment": true
+    },
+    "people": {
+      "without_credits": 804,
+      "empty_display_names": 0,
+      "same_display_name_groups": 169
+    },
+    "tables": [
+      {
+        "name": "alt_titles",
+        "rows": 3234,
+        "columns": [
+          {
+            "name": "titleid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 1
+          },
+          {
+            "name": "title",
+            "type": "character varying",
+            "length": 250,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "alt_titles_movieid_title_key",
+            "definition": "CREATE UNIQUE INDEX alt_titles_movieid_title_key ON public.alt_titles USING btree (movieid, title)"
+          },
+          {
+            "name": "alt_titles_pkey",
+            "definition": "CREATE UNIQUE INDEX alt_titles_pkey ON public.alt_titles USING btree (titleid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "alt_titles_movieid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (movieid) REFERENCES movies(movieid) ON DELETE CASCADE"
+          },
+          {
+            "name": "alt_titles_movieid_title_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (movieid, title)"
+          },
+          {
+            "name": "alt_titles_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (titleid)"
+          },
+          {
+            "name": "alt_titles_title_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL title"
+          },
+          {
+            "name": "alt_titles_titleid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL titleid"
+          }
+        ]
+      },
+      {
+        "name": "countries",
+        "rows": 186,
+        "columns": [
+          {
+            "name": "country_code",
+            "type": "character",
+            "length": 2,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "country_name",
+            "type": "character varying",
+            "length": 50,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "continent",
+            "type": "character varying",
+            "length": 20,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "countries_country_name_key",
+            "definition": "CREATE UNIQUE INDEX countries_country_name_key ON public.countries USING btree (country_name)"
+          },
+          {
+            "name": "countries_pkey",
+            "definition": "CREATE UNIQUE INDEX countries_pkey ON public.countries USING btree (country_code)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "continent length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length((continent)::text) <= 20))"
+          },
+          {
+            "name": "countries_continent_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL continent"
+          },
+          {
+            "name": "countries_country_code_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL country_code"
+          },
+          {
+            "name": "countries_country_name_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (country_name)"
+          },
+          {
+            "name": "countries_country_name_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL country_name"
+          },
+          {
+            "name": "countries_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (country_code)"
+          },
+          {
+            "name": "country code length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length(country_code) <= 2))"
+          },
+          {
+            "name": "country name length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length((country_name)::text) <= 50))"
+          }
+        ]
+      },
+      {
+        "name": "credits",
+        "rows": 53543,
+        "columns": [
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "peopleid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "credited_as",
+            "type": "character",
+            "length": 1,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "credits_pkey",
+            "definition": "CREATE UNIQUE INDEX credits_pkey ON public.credits USING btree (movieid, peopleid, credited_as)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "credited_as length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length(credited_as) = 1))"
+          },
+          {
+            "name": "credits_credited_as_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL credited_as"
+          },
+          {
+            "name": "credits_movieid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (movieid) REFERENCES movies(movieid)"
+          },
+          {
+            "name": "credits_movieid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL movieid"
+          },
+          {
+            "name": "credits_peopleid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (peopleid) REFERENCES people(peopleid)"
+          },
+          {
+            "name": "credits_peopleid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL peopleid"
+          },
+          {
+            "name": "credits_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (movieid, peopleid, credited_as)"
+          }
+        ]
+      },
+      {
+        "name": "data_sources",
+        "rows": 2,
+        "columns": [
+          {
+            "name": "source",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "origin_url",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "dataset_url",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 1
+          },
+          {
+            "name": "dataset_revision",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 1
+          },
+          {
+            "name": "snapshot_note",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "data_sources_pkey",
+            "definition": "CREATE UNIQUE INDEX data_sources_pkey ON public.data_sources USING btree (source)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "data_sources_origin_url_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL origin_url"
+          },
+          {
+            "name": "data_sources_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (source)"
+          },
+          {
+            "name": "data_sources_source_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL source"
+          }
+        ]
+      },
+      {
+        "name": "films_francais",
+        "rows": 11,
+        "columns": [
+          {
+            "name": "titre",
+            "type": "character varying",
+            "length": 100,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "annee",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "films_francais_pkey",
+            "definition": "CREATE UNIQUE INDEX films_francais_pkey ON public.films_francais USING btree (titre, annee)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "films_francais_annee_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL annee"
+          },
+          {
+            "name": "films_francais_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (titre, annee)"
+          },
+          {
+            "name": "films_francais_titre_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL titre"
+          }
+        ]
+      },
+      {
+        "name": "forum_members",
+        "rows": 10,
+        "columns": [
+          {
+            "name": "memberid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "name",
+            "type": "character varying",
+            "length": 30,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "registered",
+            "type": "date",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "forum_members_name_key",
+            "definition": "CREATE UNIQUE INDEX forum_members_name_key ON public.forum_members USING btree (name)"
+          },
+          {
+            "name": "forum_members_pkey",
+            "definition": "CREATE UNIQUE INDEX forum_members_pkey ON public.forum_members USING btree (memberid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "forum_members_memberid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL memberid"
+          },
+          {
+            "name": "forum_members_name_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (name)"
+          },
+          {
+            "name": "forum_members_name_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL name"
+          },
+          {
+            "name": "forum_members_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (memberid)"
+          },
+          {
+            "name": "forum_members_registered_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL registered"
+          }
+        ]
+      },
+      {
+        "name": "forum_posts",
+        "rows": 9,
+        "columns": [
+          {
+            "name": "topicid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "postid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "post_date",
+            "type": "date",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "memberid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "ancestry",
+            "type": "character varying",
+            "length": 1000,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 3
+          },
+          {
+            "name": "message",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "forum_posts_pkey",
+            "definition": "CREATE UNIQUE INDEX forum_posts_pkey ON public.forum_posts USING btree (postid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "forum_posts_memberid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (memberid) REFERENCES forum_members(memberid)"
+          },
+          {
+            "name": "forum_posts_memberid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL memberid"
+          },
+          {
+            "name": "forum_posts_message_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL message"
+          },
+          {
+            "name": "forum_posts_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (postid)"
+          },
+          {
+            "name": "forum_posts_post_date_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL post_date"
+          },
+          {
+            "name": "forum_posts_postid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL postid"
+          },
+          {
+            "name": "forum_posts_topicid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (topicid) REFERENCES forum_topics(topicid)"
+          },
+          {
+            "name": "forum_posts_topicid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL topicid"
+          }
+        ]
+      },
+      {
+        "name": "forum_topics",
+        "rows": 3,
+        "columns": [
+          {
+            "name": "topicid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "post_date",
+            "type": "date",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "memberid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "message",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "forum_topics_pkey",
+            "definition": "CREATE UNIQUE INDEX forum_topics_pkey ON public.forum_topics USING btree (topicid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "forum_topics_memberid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (memberid) REFERENCES forum_members(memberid)"
+          },
+          {
+            "name": "forum_topics_memberid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL memberid"
+          },
+          {
+            "name": "forum_topics_message_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL message"
+          },
+          {
+            "name": "forum_topics_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (topicid)"
+          },
+          {
+            "name": "forum_topics_post_date_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL post_date"
+          },
+          {
+            "name": "forum_topics_topicid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL topicid"
+          }
+        ]
+      },
+      {
+        "name": "genres",
+        "rows": 19,
+        "columns": [
+          {
+            "name": "genreid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "YES",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "genre_name",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "genres_genre_name_key",
+            "definition": "CREATE UNIQUE INDEX genres_genre_name_key ON public.genres USING btree (genre_name)"
+          },
+          {
+            "name": "genres_pkey",
+            "definition": "CREATE UNIQUE INDEX genres_pkey ON public.genres USING btree (genreid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "genres_genre_name_check",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((btrim(genre_name) <> ''::text))"
+          },
+          {
+            "name": "genres_genre_name_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (genre_name)"
+          },
+          {
+            "name": "genres_genre_name_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL genre_name"
+          },
+          {
+            "name": "genres_genreid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL genreid"
+          },
+          {
+            "name": "genres_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (genreid)"
+          }
+        ]
+      },
+      {
+        "name": "import_batches",
+        "rows": 1,
+        "columns": [
+          {
+            "name": "batch_id",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "source",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "imported_at",
+            "type": "timestamp with time zone",
+            "length": null,
+            "default": "clock_timestamp()",
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "expected_movies",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "import_batches_pkey",
+            "definition": "CREATE UNIQUE INDEX import_batches_pkey ON public.import_batches USING btree (batch_id)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "import_batches_batch_id_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL batch_id"
+          },
+          {
+            "name": "import_batches_expected_movies_check",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((expected_movies > 0))"
+          },
+          {
+            "name": "import_batches_expected_movies_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL expected_movies"
+          },
+          {
+            "name": "import_batches_imported_at_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL imported_at"
+          },
+          {
+            "name": "import_batches_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (batch_id)"
+          },
+          {
+            "name": "import_batches_source_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (source) REFERENCES data_sources(source)"
+          },
+          {
+            "name": "import_batches_source_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL source"
+          }
+        ]
+      },
+      {
+        "name": "import_runs",
+        "rows": 2,
+        "columns": [
+          {
+            "name": "run_id",
+            "type": "bigint",
+            "length": null,
+            "default": null,
+            "identity": "YES",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "batch_id",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "executed_at",
+            "type": "timestamp with time zone",
+            "length": null,
+            "default": "clock_timestamp()",
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "details",
+            "type": "jsonb",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "import_runs_pkey",
+            "definition": "CREATE UNIQUE INDEX import_runs_pkey ON public.import_runs USING btree (run_id)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "import_runs_batch_id_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (batch_id) REFERENCES import_batches(batch_id)"
+          },
+          {
+            "name": "import_runs_batch_id_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL batch_id"
+          },
+          {
+            "name": "import_runs_details_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL details"
+          },
+          {
+            "name": "import_runs_executed_at_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL executed_at"
+          },
+          {
+            "name": "import_runs_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (run_id)"
+          },
+          {
+            "name": "import_runs_run_id_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL run_id"
+          }
+        ]
+      },
+      {
+        "name": "imported_movies",
+        "rows": 1500,
+        "columns": [
+          {
+            "name": "batch_id",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "imported_movies_pkey",
+            "definition": "CREATE UNIQUE INDEX imported_movies_pkey ON public.imported_movies USING btree (batch_id, movieid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "imported_movies_batch_id_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (batch_id) REFERENCES import_batches(batch_id)"
+          },
+          {
+            "name": "imported_movies_batch_id_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL batch_id"
+          },
+          {
+            "name": "imported_movies_movieid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (movieid) REFERENCES movies(movieid)"
+          },
+          {
+            "name": "imported_movies_movieid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL movieid"
+          },
+          {
+            "name": "imported_movies_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (batch_id, movieid)"
+          }
+        ]
+      },
+      {
+        "name": "merge_people",
+        "rows": 5,
+        "columns": [
+          {
+            "name": "id",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 0
+          },
+          {
+            "name": "should_be_id",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [],
+        "constraints": []
+      },
+      {
+        "name": "movie_external_ids",
+        "rows": 19893,
+        "columns": [
+          {
+            "name": "source",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "external_id",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "movie_external_ids_pkey",
+            "definition": "CREATE UNIQUE INDEX movie_external_ids_pkey ON public.movie_external_ids USING btree (source, external_id)"
+          },
+          {
+            "name": "movie_external_ids_source_movieid_key",
+            "definition": "CREATE UNIQUE INDEX movie_external_ids_source_movieid_key ON public.movie_external_ids USING btree (source, movieid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "movie_external_ids_external_id_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL external_id"
+          },
+          {
+            "name": "movie_external_ids_movieid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (movieid) REFERENCES movies(movieid)"
+          },
+          {
+            "name": "movie_external_ids_movieid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL movieid"
+          },
+          {
+            "name": "movie_external_ids_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (source, external_id)"
+          },
+          {
+            "name": "movie_external_ids_source_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (source) REFERENCES data_sources(source)"
+          },
+          {
+            "name": "movie_external_ids_source_movieid_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (source, movieid)"
+          },
+          {
+            "name": "movie_external_ids_source_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL source"
+          }
+        ]
+      },
+      {
+        "name": "movie_feedback",
+        "rows": 0,
+        "columns": [
+          {
+            "name": "memberid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "liked",
+            "type": "boolean",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "movie_feedback_pkey",
+            "definition": "CREATE UNIQUE INDEX movie_feedback_pkey ON public.movie_feedback USING btree (memberid, movieid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "movie_feedback_liked_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL liked"
+          },
+          {
+            "name": "movie_feedback_memberid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (memberid) REFERENCES forum_members(memberid)"
+          },
+          {
+            "name": "movie_feedback_memberid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL memberid"
+          },
+          {
+            "name": "movie_feedback_movieid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (movieid) REFERENCES movies(movieid)"
+          },
+          {
+            "name": "movie_feedback_movieid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL movieid"
+          },
+          {
+            "name": "movie_feedback_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (memberid, movieid)"
+          }
+        ]
+      },
+      {
+        "name": "movie_genres",
+        "rows": 3967,
+        "columns": [
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "genreid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "movie_genres_pkey",
+            "definition": "CREATE UNIQUE INDEX movie_genres_pkey ON public.movie_genres USING btree (movieid, genreid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "movie_genres_genreid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (genreid) REFERENCES genres(genreid) ON UPDATE CASCADE"
+          },
+          {
+            "name": "movie_genres_genreid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL genreid"
+          },
+          {
+            "name": "movie_genres_movieid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (movieid) REFERENCES movies(movieid)"
+          },
+          {
+            "name": "movie_genres_movieid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL movieid"
+          },
+          {
+            "name": "movie_genres_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (movieid, genreid)"
+          }
+        ]
+      },
+      {
+        "name": "movie_title_ft_index2",
+        "rows": 0,
+        "columns": [
+          {
+            "name": "title_word",
+            "type": "character varying",
+            "length": 50,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "titleid",
+            "type": "integer",
+            "length": null,
+            "default": "1",
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "movie_title_ft_index2_pkey",
+            "definition": "CREATE UNIQUE INDEX movie_title_ft_index2_pkey ON public.movie_title_ft_index2 USING btree (title_word, movieid, titleid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "movie_title_ft_index2_movieid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (movieid) REFERENCES movies(movieid) ON DELETE CASCADE"
+          },
+          {
+            "name": "movie_title_ft_index2_movieid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL movieid"
+          },
+          {
+            "name": "movie_title_ft_index2_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (title_word, movieid, titleid)"
+          },
+          {
+            "name": "movie_title_ft_index2_title_word_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL title_word"
+          },
+          {
+            "name": "movie_title_ft_index2_titleid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (titleid) REFERENCES alt_titles(titleid)"
+          },
+          {
+            "name": "movie_title_ft_index2_titleid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL titleid"
+          }
+        ]
+      },
+      {
+        "name": "movies",
+        "rows": 9951,
+        "columns": [
+          {
+            "name": "movieid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "title",
+            "type": "character varying",
+            "length": 100,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "country",
+            "type": "character",
+            "length": 2,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "year_released",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "runtime",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 77
+          },
+          {
+            "name": "description",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "movies_pkey",
+            "definition": "CREATE UNIQUE INDEX movies_pkey ON public.movies USING btree (movieid)"
+          },
+          {
+            "name": "movies_title_country_year_released_key",
+            "definition": "CREATE UNIQUE INDEX movies_title_country_year_released_key ON public.movies USING btree (title, country, year_released)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "country length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length(country) <= 2))"
+          },
+          {
+            "name": "movies_country_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (country) REFERENCES countries(country_code)"
+          },
+          {
+            "name": "movies_country_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL country"
+          },
+          {
+            "name": "movies_movieid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL movieid"
+          },
+          {
+            "name": "movies_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (movieid)"
+          },
+          {
+            "name": "movies_title_country_year_released_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (title, country, year_released)"
+          },
+          {
+            "name": "movies_title_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL title"
+          },
+          {
+            "name": "movies_year_released_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL year_released"
+          },
+          {
+            "name": "runtime numerical",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK (((runtime + 0) = runtime))"
+          },
+          {
+            "name": "title length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length((title)::text) <= 100))"
+          },
+          {
+            "name": "year_released numerical",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK (((year_released + 0) = year_released))"
+          }
+        ]
+      },
+      {
+        "name": "people",
+        "rows": 21013,
+        "columns": [
+          {
+            "name": "peopleid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "first_name",
+            "type": "character varying",
+            "length": 30,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 4911
+          },
+          {
+            "name": "surname",
+            "type": "character varying",
+            "length": 30,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 4524
+          },
+          {
+            "name": "born",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 4524
+          },
+          {
+            "name": "died",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "YES",
+            "null_rows": 15360
+          },
+          {
+            "name": "gender",
+            "type": "character",
+            "length": 1,
+            "default": "'?'::bpchar",
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "display_name",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "people_pkey",
+            "definition": "CREATE UNIQUE INDEX people_pkey ON public.people USING btree (peopleid)"
+          },
+          {
+            "name": "people_surname_first_name_key",
+            "definition": "CREATE UNIQUE INDEX people_surname_first_name_key ON public.people USING btree (surname, first_name)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "born numerical",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK (((born + 0) = born))"
+          },
+          {
+            "name": "died numerical",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK (((died + 0) = died))"
+          },
+          {
+            "name": "first_name length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length((first_name)::text) <= 30))"
+          },
+          {
+            "name": "people_display_name_nonempty",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((btrim(display_name) <> ''::text))"
+          },
+          {
+            "name": "people_display_name_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL display_name"
+          },
+          {
+            "name": "people_gender_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL gender"
+          },
+          {
+            "name": "people_peopleid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL peopleid"
+          },
+          {
+            "name": "people_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (peopleid)"
+          },
+          {
+            "name": "people_surname_first_name_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (surname, first_name)"
+          },
+          {
+            "name": "surname length",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((length((surname)::text) <= 30))"
+          }
+        ]
+      },
+      {
+        "name": "people_aliases",
+        "rows": 18258,
+        "columns": [
+          {
+            "name": "peopleid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "alias",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "people_aliases_pkey",
+            "definition": "CREATE UNIQUE INDEX people_aliases_pkey ON public.people_aliases USING btree (peopleid, alias)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "people_aliases_alias_check",
+            "type": "c",
+            "validated": true,
+            "definition": "CHECK ((btrim(alias) <> ''::text))"
+          },
+          {
+            "name": "people_aliases_alias_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL alias"
+          },
+          {
+            "name": "people_aliases_peopleid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (peopleid) REFERENCES people(peopleid)"
+          },
+          {
+            "name": "people_aliases_peopleid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL peopleid"
+          },
+          {
+            "name": "people_aliases_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (peopleid, alias)"
+          }
+        ]
+      },
+      {
+        "name": "people_external_ids",
+        "rows": 6135,
+        "columns": [
+          {
+            "name": "source",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "external_id",
+            "type": "text",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          },
+          {
+            "name": "peopleid",
+            "type": "integer",
+            "length": null,
+            "default": null,
+            "identity": "NO",
+            "nullable": "NO",
+            "null_rows": 0
+          }
+        ],
+        "indexes": [
+          {
+            "name": "people_external_ids_pkey",
+            "definition": "CREATE UNIQUE INDEX people_external_ids_pkey ON public.people_external_ids USING btree (source, external_id)"
+          },
+          {
+            "name": "people_external_ids_source_peopleid_key",
+            "definition": "CREATE UNIQUE INDEX people_external_ids_source_peopleid_key ON public.people_external_ids USING btree (source, peopleid)"
+          }
+        ],
+        "constraints": [
+          {
+            "name": "people_external_ids_external_id_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL external_id"
+          },
+          {
+            "name": "people_external_ids_peopleid_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (peopleid) REFERENCES people(peopleid)"
+          },
+          {
+            "name": "people_external_ids_peopleid_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL peopleid"
+          },
+          {
+            "name": "people_external_ids_pkey",
+            "type": "p",
+            "validated": true,
+            "definition": "PRIMARY KEY (source, external_id)"
+          },
+          {
+            "name": "people_external_ids_source_fkey",
+            "type": "f",
+            "validated": true,
+            "definition": "FOREIGN KEY (source) REFERENCES data_sources(source)"
+          },
+          {
+            "name": "people_external_ids_source_not_null",
+            "type": "n",
+            "validated": true,
+            "definition": "NOT NULL source"
+          },
+          {
+            "name": "people_external_ids_source_peopleid_key",
+            "type": "u",
+            "validated": true,
+            "definition": "UNIQUE (source, peopleid)"
+          }
+        ]
+      }
+    ],
+    "version": "PostgreSQL 18.6 on x86_64-windows, compiled by msvc-19.44.35228, 64-bit",
+    "database": "project2",
+    "feedback": {
+      "rows": 0,
+      "likes": 0,
+      "dislikes": 0,
+      "duplicate_pairs": 0
+    },
+    "alt_titles": {
+      "empty_titles": 0,
+      "unassigned_rows": 1
+    },
+    "checked_at": "2026-12-04T05:29:03.913744+00:00",
+    "credits_roles": {
+      "A": 43773,
+      "D": 9770
+    },
+    "user_triggers": [],
+    "backup_schemas": [
+      "p2_before_adjust20261203",
+      "p2_before_exclude753_20261203",
+      "p2_original_20261203"
+    ],
+    "forum_ancestry": [
+      {
+        "postid": 1732,
+        "topicid": 1,
+        "ancestry": "0000001723"
+      },
+      {
+        "postid": 1733,
+        "topicid": 1,
+        "ancestry": "00000017230000001732"
+      },
+      {
+        "postid": 1734,
+        "topicid": 2,
+        "ancestry": "0000001725"
+      },
+      {
+        "postid": 1741,
+        "topicid": 2,
+        "ancestry": "00000017250000001734"
+      },
+      {
+        "postid": 1743,
+        "topicid": 1,
+        "ancestry": "0000001723"
+      },
+      {
+        "postid": 1747,
+        "topicid": 1,
+        "ancestry": "00000017230000001732"
+      }
+    ],
+    "genre_sequence": {
+      "is_called": true,
+      "last_value": 19
+    },
+    "merge_people_rows": [
+      {
+        "id": 1133,
+        "should_be_id": 1134
+      },
+      {
+        "id": 9822,
+        "should_be_id": 9823
+      },
+      {
+        "id": 12438,
+        "should_be_id": 12439
+      },
+      {
+        "id": 12625,
+        "should_be_id": 12626
+      },
+      {
+        "id": 12777,
+        "should_be_id": 12780
+      }
+    ],
+    "movie_countries_exists": false,
+    "foreign_key_data_checks": [
+      {
+        "table": "movies",
+        "target": "countries",
+        "constraint": "movies_country_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "credits",
+        "target": "movies",
+        "constraint": "credits_movieid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "credits",
+        "target": "people",
+        "constraint": "credits_peopleid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "forum_topics",
+        "target": "forum_members",
+        "constraint": "forum_topics_memberid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "forum_posts",
+        "target": "forum_members",
+        "constraint": "forum_posts_memberid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "forum_posts",
+        "target": "forum_topics",
+        "constraint": "forum_posts_topicid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "alt_titles",
+        "target": "movies",
+        "constraint": "alt_titles_movieid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_title_ft_index2",
+        "target": "movies",
+        "constraint": "movie_title_ft_index2_movieid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_title_ft_index2",
+        "target": "alt_titles",
+        "constraint": "movie_title_ft_index2_titleid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_external_ids",
+        "target": "movies",
+        "constraint": "movie_external_ids_movieid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_external_ids",
+        "target": "data_sources",
+        "constraint": "movie_external_ids_source_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "people_external_ids",
+        "target": "people",
+        "constraint": "people_external_ids_peopleid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "people_external_ids",
+        "target": "data_sources",
+        "constraint": "people_external_ids_source_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "people_aliases",
+        "target": "people",
+        "constraint": "people_aliases_peopleid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_genres",
+        "target": "genres",
+        "constraint": "movie_genres_genreid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_genres",
+        "target": "movies",
+        "constraint": "movie_genres_movieid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "import_batches",
+        "target": "data_sources",
+        "constraint": "import_batches_source_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "imported_movies",
+        "target": "import_batches",
+        "constraint": "imported_movies_batch_id_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "imported_movies",
+        "target": "movies",
+        "constraint": "imported_movies_movieid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "import_runs",
+        "target": "import_batches",
+        "constraint": "import_runs_batch_id_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_feedback",
+        "target": "forum_members",
+        "constraint": "movie_feedback_memberid_fkey",
+        "orphan_rows": 0
+      },
+      {
+        "table": "movie_feedback",
+        "target": "movies",
+        "constraint": "movie_feedback_movieid_fkey",
+        "orphan_rows": 0
+      }
+    ],
+    "unvalidated_constraints": 0,
+    "movie_external_id_sources": {
+      "imdb": 9942,
+      "tmdb": 9951
+    },
+    "normalized_title_year_country_groups": []
+  },
+  "data_gaps": {
+    "database": "project2",
+    "checked_at": "2026-12-04T05:31:45.836414+00:00",
+    "feedback_columns": [
+      {
+        "name": "memberid",
+        "type": "integer",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "movieid",
+        "type": "integer",
+        "default": null,
+        "nullable": "NO"
+      },
+      {
+        "name": "liked",
+        "type": "boolean",
+        "default": null,
+        "nullable": "NO"
+      }
+    ],
+    "blank_genre_names": 0,
+    "same_name_examples": [
+      {
+        "name": "aarif rahman",
+        "people": [
+          {
+            "id": 11968,
+            "born": 1987
+          },
+          {
+            "id": 17560,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "adam brooks",
+        "people": [
+          {
+            "id": 1825,
+            "born": 1956
+          },
+          {
+            "id": 16611,
+            "born": null
+          },
+          {
+            "id": 17624,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "adam scott",
+        "people": [
+          {
+            "id": 13126,
+            "born": 1973
+          },
+          {
+            "id": 16762,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "adèle exarchopoulos",
+        "people": [
+          {
+            "id": 4294,
+            "born": 1993
+          },
+          {
+            "id": 17907,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "adrian rawlins",
+        "people": [
+          {
+            "id": 12126,
+            "born": 1958
+          },
+          {
+            "id": 16506,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "akemi okamura",
+        "people": [
+          {
+            "id": 10974,
+            "born": 1969
+          },
+          {
+            "id": 17197,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "alexander beyer",
+        "people": [
+          {
+            "id": 1280,
+            "born": 1973
+          },
+          {
+            "id": 16532,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "alexander petrov",
+        "people": [
+          {
+            "id": 11491,
+            "born": 1989
+          },
+          {
+            "id": 19325,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "alexandra jiménez",
+        "people": [
+          {
+            "id": 6983,
+            "born": 1980
+          },
+          {
+            "id": 17342,
+            "born": null
+          }
+        ]
+      },
+      {
+        "name": "alfonso dosal",
+        "people": [
+          {
+            "id": 3810,
+            "born": 1985
+          },
+          {
+            "id": 18290,
+            "born": null
+          }
+        ]
+      }
+    ],
+    "blank_people_aliases": 0,
+    "merge_people_details": [
+      {
+        "id": 1133,
+        "left_person": {
+          "born": 1905,
+          "died": 1992,
+          "gender": "M",
+          "surname": "Benedek",
+          "peopleid": 1133,
+          "first_name": "László",
+          "display_name": "László Benedek"
+        },
+        "left_credits": 2,
+        "right_person": {
+          "born": 1934,
+          "died": null,
+          "gender": "M",
+          "surname": "Benegal",
+          "peopleid": 1134,
+          "first_name": "Shyam",
+          "display_name": "Shyam Benegal"
+        },
+        "should_be_id": 1134,
+        "right_credits": 6
+      },
+      {
+        "id": 9822,
+        "left_person": {
+          "born": 1965,
+          "died": null,
+          "gender": "M",
+          "surname": "Mendes",
+          "peopleid": 9822,
+          "first_name": "Sam",
+          "display_name": "Sam Mendes"
+        },
+        "left_credits": 8,
+        "right_person": {
+          "born": 1982,
+          "died": null,
+          "gender": "M",
+          "surname": "Mendez",
+          "peopleid": 9823,
+          "first_name": "Luis",
+          "display_name": "Luis Mendez"
+        },
+        "should_be_id": 9823,
+        "right_credits": 1
+      },
+      {
+        "id": 12438,
+        "left_person": {
+          "born": 1918,
+          "died": 1998,
+          "gender": "M",
+          "surname": "Robbins",
+          "peopleid": 12438,
+          "first_name": "Jerome",
+          "display_name": "Jerome Robbins"
+        },
+        "left_credits": 1,
+        "right_person": {
+          "born": 1945,
+          "died": null,
+          "gender": "M",
+          "surname": "Robbins",
+          "peopleid": 12439,
+          "first_name": "Matthew",
+          "display_name": "Matthew Robbins"
+        },
+        "should_be_id": 12439,
+        "right_credits": 1
+      },
+      {
+        "id": 12625,
+        "left_person": {
+          "born": 1948,
+          "died": null,
+          "gender": "M",
+          "surname": "Roth",
+          "peopleid": 12625,
+          "first_name": "Joe",
+          "display_name": "Joe Roth"
+        },
+        "left_credits": 2,
+        "right_person": {
+          "born": 1910,
+          "died": 1980,
+          "gender": "F",
+          "surname": "Roth",
+          "peopleid": 12626,
+          "first_name": "Lillian",
+          "display_name": "Lillian Roth"
+        },
+        "should_be_id": 12626,
+        "right_credits": 3
+      },
+      {
+        "id": 12777,
+        "left_person": {
+          "born": 1924,
+          "died": 1963,
+          "gender": "M",
+          "surname": "Sabu",
+          "peopleid": 12777,
+          "first_name": null,
+          "display_name": "Sabu"
+        },
+        "left_credits": 4,
+        "right_person": {
+          "born": 1980,
+          "died": null,
+          "gender": "F",
+          "surname": "Sackhoff",
+          "peopleid": 12780,
+          "first_name": "Katee",
+          "display_name": "Katee Sackhoff"
+        },
+        "should_be_id": 12780,
+        "right_credits": 1
+      }
+    ],
+    "runtime_distribution": [
+      {
+        "rows": 1,
+        "batch": "new",
+        "runtime": 0
+      },
+      {
+        "rows": 77,
+        "batch": "old",
+        "runtime": null
+      },
+      {
+        "rows": 203,
+        "batch": "old",
+        "runtime": 0
+      }
+    ],
+    "invalid_runtime_samples": [
+      {
+        "title": "Anna M.",
+        "movieid": 2308,
+        "runtime": 0,
+        "year_released": 2007
+      },
+      {
+        "title": "Heaven's Gate",
+        "movieid": 2327,
+        "runtime": 0,
+        "year_released": 1980
+      },
+      {
+        "title": "Spione",
+        "movieid": 2373,
+        "runtime": 0,
+        "year_released": 1928
+      },
+      {
+        "title": "Knave of Hearts",
+        "movieid": 2400,
+        "runtime": 0,
+        "year_released": 1954
+      },
+      {
+        "title": "Crooked Earth",
+        "movieid": 2410,
+        "runtime": 0,
+        "year_released": 2001
+      },
+      {
+        "title": "Amleto",
+        "movieid": 2447,
+        "runtime": 0,
+        "year_released": 1917
+      },
+      {
+        "title": "Tagebuch einer Verlorenen",
+        "movieid": 2462,
+        "runtime": 0,
+        "year_released": 1929
+      },
+      {
+        "title": "Joy of Living",
+        "movieid": 2562,
+        "runtime": 0,
+        "year_released": 1938
+      },
+      {
+        "title": "The Land of Promise",
+        "movieid": 2578,
+        "runtime": 0,
+        "year_released": 1917
+      },
+      {
+        "title": "Barbed Wire",
+        "movieid": 2682,
+        "runtime": 0,
+        "year_released": 1927
+      },
+      {
+        "title": "Things to Come",
+        "movieid": 2745,
+        "runtime": 0,
+        "year_released": 1936
+      },
+      {
+        "title": "Frankie & Alice",
+        "movieid": 2772,
+        "runtime": 0,
+        "year_released": 2010
+      }
+    ],
+    "malformed_movie_external_ids": 0,
+    "merge_people_missing_targets": 0,
+    "old_missing_genres_with_tmdb": 8451,
+    "invalid_old_runtime_unchanged": 203
+  }
+}

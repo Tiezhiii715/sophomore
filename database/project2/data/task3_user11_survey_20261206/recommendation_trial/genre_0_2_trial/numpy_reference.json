@@ -1,0 +1,95 @@
+{
+  "candidate_count": 3145,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 10257,
+      "title": "Wolfs",
+      "year_released": 2024,
+      "score": 2.79,
+      "positive_support": 2.79,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 4189,
+      "title": "Office Space",
+      "year_released": 1999,
+      "score": 2.35,
+      "positive_support": 2.75,
+      "negative_penalty": 0.4
+    },
+    {
+      "rank_no": 3,
+      "movieid": 6259,
+      "title": "Bridesmaids",
+      "year_released": 2011,
+      "score": 2.29,
+      "positive_support": 2.29,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 6945,
+      "title": "Ghulam",
+      "year_released": 1998,
+      "score": 2.27,
+      "positive_support": 2.4,
+      "negative_penalty": 0.13
+    },
+    {
+      "rank_no": 5,
+      "movieid": 2938,
+      "title": "Pitfall",
+      "year_released": 1948,
+      "score": 2.22,
+      "positive_support": 2.22,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 1552,
+      "title": "Love Me Tonight",
+      "year_released": 1932,
+      "score": 2.2,
+      "positive_support": 2.2,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 7948,
+      "title": "Heart Attack",
+      "year_released": 2015,
+      "score": 2.18,
+      "positive_support": 2.18,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 5119,
+      "title": "Alfie",
+      "year_released": 1966,
+      "score": 2.14,
+      "positive_support": 2.14,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 1994,
+      "title": "Camille redouble",
+      "year_released": 2012,
+      "score": 2.09,
+      "positive_support": 2.09,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9578,
+      "title": "The High Note",
+      "year_released": 2020,
+      "score": 2.07,
+      "positive_support": 2.07,
+      "negative_penalty": 0.0
+    }
+  ]
+}

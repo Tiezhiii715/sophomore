@@ -1,0 +1,225 @@
+{
+  "user_name": "yjx",
+  "memberid": 13,
+  "movies": [
+    {
+      "sample_no": 1,
+      "chinese_title": "我不是药神",
+      "tmdb_id": 532753,
+      "year": 2018,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 2,
+      "chinese_title": "七月与安生",
+      "tmdb_id": 417419,
+      "year": 2016,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 3,
+      "chinese_title": "少年的你",
+      "tmdb_id": 575813,
+      "year": 2019,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 4,
+      "chinese_title": "肖申克的救赎",
+      "tmdb_id": 278,
+      "year": 1994,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 5,
+      "chinese_title": "死亡诗社",
+      "tmdb_id": 207,
+      "year": 1989,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 6,
+      "chinese_title": "阿甘正传",
+      "tmdb_id": 13,
+      "year": 1994,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 7,
+      "chinese_title": "美丽人生",
+      "tmdb_id": 637,
+      "year": 1997,
+      "country": "it",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 8,
+      "chinese_title": "忠犬八公的故事",
+      "tmdb_id": 28178,
+      "year": 2009,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 9,
+      "chinese_title": "放牛班的春天",
+      "tmdb_id": 5528,
+      "year": 2004,
+      "country": "fr",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 10,
+      "chinese_title": "怦然心动",
+      "tmdb_id": 43949,
+      "year": 2010,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 11,
+      "chinese_title": "海上钢琴师",
+      "tmdb_id": 10376,
+      "year": 1998,
+      "country": "it",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 12,
+      "chinese_title": "海蒂和爷爷",
+      "tmdb_id": 365045,
+      "year": 2015,
+      "country": "de",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 13,
+      "chinese_title": "心灵捕手",
+      "tmdb_id": 489,
+      "year": 1997,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 14,
+      "chinese_title": "寻梦环游记",
+      "tmdb_id": 354912,
+      "year": 2017,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 15,
+      "chinese_title": "飞屋环游记",
+      "tmdb_id": 14160,
+      "year": 2009,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 16,
+      "chinese_title": "疯狂动物城",
+      "tmdb_id": 269149,
+      "year": 2016,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    }
+  ],
+  "missing_movies": [
+    {
+      "sample_no": 1,
+      "chinese_title": "我不是药神",
+      "tmdb_id": 532753,
+      "year": 2018,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 2,
+      "chinese_title": "七月与安生",
+      "tmdb_id": 417419,
+      "year": 2016,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 3,
+      "chinese_title": "少年的你",
+      "tmdb_id": 575813,
+      "year": 2019,
+      "country": "cn",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 8,
+      "chinese_title": "忠犬八公的故事",
+      "tmdb_id": 28178,
+      "year": 2009,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 10,
+      "chinese_title": "怦然心动",
+      "tmdb_id": 43949,
+      "year": 2010,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 11,
+      "chinese_title": "海上钢琴师",
+      "tmdb_id": 10376,
+      "year": 1998,
+      "country": "it",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 12,
+      "chinese_title": "海蒂和爷爷",
+      "tmdb_id": 365045,
+      "year": 2015,
+      "country": "de",
+      "liked": true,
+      "aspectid": 5
+    },
+    {
+      "sample_no": 16,
+      "chinese_title": "疯狂动物城",
+      "tmdb_id": 269149,
+      "year": 2016,
+      "country": "us",
+      "liked": true,
+      "aspectid": 5
+    }
+  ],
+  "duplicate_policy": "Keep existing specific preferences for Dead Poets Society; no duplicate overall vote."
+}

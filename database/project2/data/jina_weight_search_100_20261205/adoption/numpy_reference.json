@@ -1,0 +1,272 @@
+[
+  {
+    "target_movieid": 969,
+    "rank_no": 1,
+    "movieid": 1705,
+    "similarity": 0.8141968533818602,
+    "synopsis_similarity": 0.8654177875991137,
+    "genre_similarity": 0.6666666666666669,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 2,
+    "movieid": 9244,
+    "similarity": 0.7776604418513711,
+    "synopsis_similarity": 0.8252678848183563,
+    "genre_similarity": 0.6666666666666669,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 3,
+    "movieid": 2837,
+    "similarity": 0.7654666870354461,
+    "synopsis_similarity": 0.8052822239542166,
+    "genre_similarity": 0.816496580927726,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 4,
+    "movieid": 4028,
+    "similarity": 0.7578515326878112,
+    "synopsis_similarity": 0.8074258482639849,
+    "genre_similarity": 0.5773502691896258,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 5,
+    "movieid": 9878,
+    "similarity": 0.7556666611402238,
+    "synopsis_similarity": 0.8124579445293069,
+    "genre_similarity": 0.408248290463863,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 6,
+    "movieid": 7845,
+    "similarity": 0.7555318616505484,
+    "synopsis_similarity": 0.8009507637185512,
+    "genre_similarity": 0.6666666666666669,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 7,
+    "movieid": 8529,
+    "similarity": 0.7554702887194553,
+    "synopsis_similarity": 0.8008831011569105,
+    "genre_similarity": 0.6666666666666669,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 8,
+    "movieid": 10471,
+    "similarity": 0.7541918935426434,
+    "synopsis_similarity": 0.8060834971020554,
+    "genre_similarity": 0.5163977794943223,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 9,
+    "movieid": 9889,
+    "similarity": 0.7482600548613053,
+    "synopsis_similarity": 0.7968857627403519,
+    "genre_similarity": 0.5773502691896258,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 969,
+    "rank_no": 10,
+    "movieid": 10255,
+    "similarity": 0.7473141590978679,
+    "synopsis_similarity": 0.7985255471627417,
+    "genre_similarity": 0.5163977794943223,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 1,
+    "movieid": 9931,
+    "similarity": 0.7350051526121946,
+    "synopsis_similarity": 0.7823199360929776,
+    "genre_similarity": 0.5773502691896258,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 2,
+    "movieid": 9272,
+    "similarity": 0.733080913572725,
+    "synopsis_similarity": 0.780205387697956,
+    "genre_similarity": 0.5773502691896258,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 3,
+    "movieid": 9453,
+    "similarity": 0.7298634115849816,
+    "synopsis_similarity": 0.7800696830604192,
+    "genre_similarity": 0.5,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 4,
+    "movieid": 1102,
+    "similarity": 0.7059192950650016,
+    "synopsis_similarity": 0.7630464721771528,
+    "genre_similarity": 0.2886751345948129,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 5,
+    "movieid": 8539,
+    "similarity": 0.7026982470252149,
+    "synopsis_similarity": 0.7502178538738624,
+    "genre_similarity": 0.5,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 6,
+    "movieid": 3778,
+    "similarity": 0.7002929147096009,
+    "synopsis_similarity": 0.7568636366217674,
+    "genre_similarity": 0.2886751345948129,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 7,
+    "movieid": 9611,
+    "similarity": 0.6992068040105367,
+    "synopsis_similarity": 0.7429810914757711,
+    "genre_similarity": 0.5773502691896258,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 8,
+    "movieid": 1852,
+    "similarity": 0.6988485541917849,
+    "synopsis_similarity": 0.7349984111997636,
+    "genre_similarity": 0.75,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 9,
+    "movieid": 799,
+    "similarity": 0.6981351891458102,
+    "synopsis_similarity": 0.7671815265338573,
+    "genre_similarity": 0.0,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 7514,
+    "rank_no": 10,
+    "movieid": 8015,
+    "similarity": 0.6960370001116689,
+    "synopsis_similarity": 0.7394977904880042,
+    "genre_similarity": 0.5773502691896258,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 1,
+    "movieid": 5231,
+    "similarity": 0.8086843488870209,
+    "synopsis_similarity": 0.8505970689402673,
+    "genre_similarity": 0.8660254037844388,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 2,
+    "movieid": 7442,
+    "similarity": 0.7009678471937926,
+    "synopsis_similarity": 0.7576053206703297,
+    "genre_similarity": 0.2886751345948129,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 3,
+    "movieid": 9217,
+    "similarity": 0.6972012546388636,
+    "synopsis_similarity": 0.7268397439547989,
+    "genre_similarity": 0.8944271909999159,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 4,
+    "movieid": 9274,
+    "similarity": 0.6969115539525443,
+    "synopsis_similarity": 0.7265213915522502,
+    "genre_similarity": 0.8944271909999159,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 5,
+    "movieid": 7807,
+    "similarity": 0.6885091619919249,
+    "synopsis_similarity": 0.7236364417493679,
+    "genre_similarity": 0.75,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 6,
+    "movieid": 8276,
+    "similarity": 0.6879844994040804,
+    "synopsis_similarity": 0.7120708784660224,
+    "genre_similarity": 1.0,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 7,
+    "movieid": 3501,
+    "similarity": 0.6859169191916563,
+    "synopsis_similarity": 0.7226732394991147,
+    "genre_similarity": 0.7071067811865475,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 8,
+    "movieid": 8717,
+    "similarity": 0.6839911752926155,
+    "synopsis_similarity": 0.7389496372624429,
+    "genre_similarity": 0.2886751345948129,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 9,
+    "movieid": 953,
+    "similarity": 0.6831055935617407,
+    "synopsis_similarity": 0.7506654874304842,
+    "genre_similarity": 0.0,
+    "director_similarity": 0.0
+  },
+  {
+    "target_movieid": 9271,
+    "rank_no": 10,
+    "movieid": 9984,
+    "similarity": 0.6806447178802286,
+    "synopsis_similarity": 0.716879611684359,
+    "genre_similarity": 0.7071067811865475,
+    "director_similarity": 0.0
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "movieid": 207,
+    "title": "Forrest Gump",
+    "chinese_title": "阿甘正传",
+    "year": 1994
+  },
+  {
+    "movieid": 7237,
+    "title": "Táng Rén Jiē Tàn Àn",
+    "chinese_title": "唐人街探案",
+    "year": 2015
+  },
+  {
+    "movieid": 7369,
+    "title": "Xià Luò Tè Fánnǎo",
+    "chinese_title": "夏洛特烦恼",
+    "year": 2015
+  },
+  {
+    "movieid": 9002,
+    "title": "Huózhe",
+    "chinese_title": "活着",
+    "year": 1994
+  },
+  {
+    "movieid": 9082,
+    "title": "Wò Hǔ Cáng Lóng",
+    "chinese_title": "卧虎藏龙",
+    "year": 2000
+  },
+  {
+    "movieid": 10414,
+    "title": "哪吒之魔童闹海",
+    "chinese_title": "哪吒之魔童闹海",
+    "year": 2025
+  },
+  {
+    "movieid": 10641,
+    "title": "飞驰人生2",
+    "chinese_title": "飞驰人生2",
+    "year": 2024
+  },
+  {
+    "movieid": 10642,
+    "title": "热辣滚烫",
+    "chinese_title": "热辣滚烫",
+    "year": 2024
+  },
+  {
+    "movieid": 10684,
+    "title": "抓娃娃",
+    "chinese_title": "抓娃娃",
+    "year": 2024
+  }
+]

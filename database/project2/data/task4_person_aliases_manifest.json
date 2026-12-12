@@ -1,0 +1,12 @@
+{
+  "source": "Assignment 4 TMDB audit.sqlite; public identity fields only",
+  "fields": [
+    "id",
+    "name",
+    "aliases"
+  ],
+  "purpose": "Portable exact-name/alias resolution for Task 4; not sent to the language model",
+  "requested_people": 8046,
+  "exported_people": 8046,
+  "sha256": "c4b388d08d3ac1590352e9d1cf31d2d09962e8a0a8d7c35c5dd9f45ec6a023a4"
+}

@@ -1,0 +1,55 @@
+{
+  "verified_on": "2026-12-11",
+  "source_run": "results.json",
+  "source_sha256": "9b306cea22342a82460be71f7c401985abed56f2e99dbcb7230d5ec28c649a61",
+  "model": "deepseek-flash",
+  "questions": 10,
+  "nonempty_successful_results": 10,
+  "saved_plan_recompilation_matches": true,
+  "result_row_counts": [
+    1,
+    2,
+    10,
+    10,
+    5,
+    10,
+    10,
+    1,
+    11,
+    19
+  ],
+  "tokens": {
+    "prompt_tokens": 6995,
+    "completion_tokens": 516,
+    "total_tokens": 7511
+  },
+  "verification_scope": "Checks saved plans/SQL/parameters and report evidence; not independent database recomputation or model generalization accuracy.",
+  "screenshots": [
+    {
+      "file": "01_earliest_chinese.png",
+      "source_filename": "codex-clipboard-ba30d4a9-727a-4aaa-b5ca-43620e502515.png",
+      "sha256": "4dce2ca6c0404536984cf61b46a82dc12866d4e023103b025d97b2b1300bf701",
+      "modified": false
+    },
+    {
+      "file": "02_actor_director.png",
+      "source_filename": "codex-clipboard-1c30fd04-faa3-44c3-a1ac-23d63017031e.png",
+      "sha256": "486a5d0206398ab75f1adc4a0bb016ff51afb2ceaf5cd333bfc415555a28621d",
+      "modified": false
+    }
+  ],
+  "data_observations": [
+    {
+      "movieid": 8351,
+      "runtime": 444,
+      "status": "requires source verification; not changed"
+    },
+    {
+      "year_counts": {
+        "2018": 9,
+        "2019": 3
+      },
+      "status": "catalog coverage observation; no claim of real-world production counts"
+    }
+  ]
+}

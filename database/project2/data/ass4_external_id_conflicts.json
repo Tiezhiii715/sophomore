@@ -1,0 +1,657 @@
+[
+  {
+    "movieid": 865,
+    "tmdb_id": 14295,
+    "filmdb_title": "You Can Count on Me",
+    "source_title": "You Can Count on Me",
+    "source_original_title": "You Can Count on Me",
+    "filmdb_year": 2000,
+    "source_year": 2000,
+    "filmdb_country": "us",
+    "source_countries": [
+      "us"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Kenneth Lonergan"
+    ],
+    "source_director_ids": [
+      30711
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 3,
+    "matching_actors": [
+      "Mark Ruffalo",
+      "Laura Linney",
+      "Rory Culkin"
+    ],
+    "filmdb_runtime": 111,
+    "source_runtime": 111,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 112,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 1303,
+    "tmdb_id": 10184,
+    "filmdb_title": "He's Just Not That Into You",
+    "source_title": "He's Just Not That Into You",
+    "source_original_title": "He's Just Not That Into You",
+    "filmdb_year": 2009,
+    "source_year": 2009,
+    "filmdb_country": "us",
+    "source_countries": [
+      "us"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Ken Kwapis"
+    ],
+    "source_director_ids": [
+      29009
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 5,
+    "matching_actors": [
+      "Ginnifer Goodwin",
+      "Scarlett Johansson",
+      "Jennifer Aniston",
+      "Kris Kristofferson",
+      "Drew Barrymore"
+    ],
+    "filmdb_runtime": 129,
+    "source_runtime": 129,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 835,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 1321,
+    "tmdb_id": 24428,
+    "filmdb_title": "The Avengers",
+    "source_title": "The Avengers",
+    "source_original_title": "The Avengers",
+    "filmdb_year": 2012,
+    "source_year": 2012,
+    "filmdb_country": "us",
+    "source_countries": [
+      "us"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Joss Whedon"
+    ],
+    "source_director_ids": [
+      12891
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 9,
+    "matching_actors": [
+      "Mark Ruffalo",
+      "Scarlett Johansson",
+      "Stellan Skarsgård",
+      "Samuel L. Jackson",
+      "Clark Gregg",
+      "Jeremy Renner",
+      "Cobie Smulders",
+      "Chris Hemsworth",
+      "Tom Hiddleston"
+    ],
+    "filmdb_runtime": 143,
+    "source_runtime": 143,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 297,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 2370,
+    "tmdb_id": 94466,
+    "filmdb_title": "Gishiki",
+    "source_title": "The Ceremony",
+    "source_original_title": "儀式",
+    "filmdb_year": 1971,
+    "source_year": 1971,
+    "filmdb_country": "jp",
+    "source_countries": [
+      "jp"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Nagisa Oshima"
+    ],
+    "source_director_ids": [
+      46230
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 1,
+    "matching_actors": [
+      "Nobuko Otowa"
+    ],
+    "filmdb_runtime": 123,
+    "source_runtime": 123,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 220,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 2810,
+    "tmdb_id": 906,
+    "filmdb_title": "Die Drei von der Tankstelle",
+    "source_title": "The Three from the Filling Station",
+    "source_original_title": "Die Drei von der Tankstelle",
+    "filmdb_year": 1930,
+    "source_year": 1930,
+    "filmdb_country": "de",
+    "source_countries": [
+      "de"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Wilhelm Thiele"
+    ],
+    "source_director_ids": [
+      13884
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 4,
+    "matching_actors": [
+      "Heinz Rühmann",
+      "Lilian Harvey",
+      "Willy Fritsch",
+      "Oskar Karlweis"
+    ],
+    "filmdb_runtime": 99,
+    "source_runtime": 90,
+    "runtime_delta_minutes": 9,
+    "hard_three_match": true,
+    "summary_characters": 130,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 3548,
+    "tmdb_id": 64847,
+    "filmdb_title": "Kanashimi no Beradonna",
+    "source_title": "Belladonna of Sadness",
+    "source_original_title": "哀しみのベラドンナ",
+    "filmdb_year": 1973,
+    "source_year": 1973,
+    "filmdb_country": "jp",
+    "source_countries": [
+      "jp"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Eiichi Yamamoto"
+    ],
+    "source_director_ids": [
+      239934
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 0,
+    "matching_actors": [],
+    "filmdb_runtime": 89,
+    "source_runtime": 87,
+    "runtime_delta_minutes": 2,
+    "hard_three_match": true,
+    "summary_characters": 240,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 4506,
+    "tmdb_id": 210737,
+    "filmdb_title": "Yodha",
+    "source_title": "Yoddha",
+    "source_original_title": "യോദ്ധാ",
+    "filmdb_year": 1992,
+    "source_year": 1992,
+    "filmdb_country": "in",
+    "source_countries": [
+      "in"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [],
+    "source_director_ids": [
+      88796
+    ],
+    "director_agrees": false,
+    "director_missing": true,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 2,
+    "matching_actors": [
+      "Mohanlal",
+      "Puneet Issar"
+    ],
+    "filmdb_runtime": 149,
+    "source_runtime": 149,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": false,
+    "summary_characters": 128,
+    "phase": 2,
+    "rule": "same_title_year_two_actors_plus_country_or_runtime"
+  },
+  {
+    "movieid": 4767,
+    "tmdb_id": 172111,
+    "filmdb_title": "Jhanak Jhanak Payal Baje",
+    "source_title": "Jhanak Jhanak Payal Baaje",
+    "source_original_title": "Jhanak Jhanak Payal Baaje",
+    "filmdb_year": 1955,
+    "source_year": 1955,
+    "filmdb_country": "in",
+    "source_countries": [
+      "in"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "V. Shantaram"
+    ],
+    "source_director_ids": [
+      1199441
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": false,
+    "actor_overlap_count": 2,
+    "matching_actors": [
+      "Bhagwan Dada",
+      "Keshavrao Date"
+    ],
+    "filmdb_runtime": 143,
+    "source_runtime": 143,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 999,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 4782,
+    "tmdb_id": 324796,
+    "filmdb_title": "Oonche Log",
+    "source_title": "Oonche Log",
+    "source_original_title": "ऊँचे लोग",
+    "filmdb_year": 1965,
+    "source_year": 1965,
+    "filmdb_country": "in",
+    "source_countries": [
+      "in"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Phani Majumdar"
+    ],
+    "source_director_ids": [
+      558137
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 3,
+    "matching_actors": [
+      "Raaj Kumar",
+      "Deven Verma",
+      "Tarun Bose"
+    ],
+    "filmdb_runtime": 144,
+    "source_runtime": 144,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 316,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 5956,
+    "tmdb_id": 24428,
+    "filmdb_title": "Much Ado About Nothing",
+    "source_title": "The Avengers",
+    "source_original_title": "The Avengers",
+    "filmdb_year": 2012,
+    "source_year": 2012,
+    "filmdb_country": "us",
+    "source_countries": [
+      "us"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Joss Whedon"
+    ],
+    "source_director_ids": [
+      12891
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": false,
+    "actor_overlap_count": 2,
+    "matching_actors": [
+      "Clark Gregg",
+      "Jillian Morgese"
+    ],
+    "filmdb_runtime": 108,
+    "source_runtime": 143,
+    "runtime_delta_minutes": 35,
+    "hard_three_match": true,
+    "summary_characters": 297,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 6214,
+    "tmdb_id": 906,
+    "filmdb_title": "Liebeswalzer",
+    "source_title": "The Three from the Filling Station",
+    "source_original_title": "Die Drei von der Tankstelle",
+    "filmdb_year": 1930,
+    "source_year": 1930,
+    "filmdb_country": "de",
+    "source_countries": [
+      "de"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Wilhelm Thiele"
+    ],
+    "source_director_ids": [
+      13884
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": false,
+    "actor_overlap_count": 2,
+    "matching_actors": [
+      "Lilian Harvey",
+      "Willy Fritsch"
+    ],
+    "filmdb_runtime": 98,
+    "source_runtime": 90,
+    "runtime_delta_minutes": 8,
+    "hard_three_match": true,
+    "summary_characters": 130,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 6332,
+    "tmdb_id": 14295,
+    "filmdb_title": "You Can Count On Me",
+    "source_title": "You Can Count on Me",
+    "source_original_title": "You Can Count on Me",
+    "filmdb_year": 2000,
+    "source_year": 2000,
+    "filmdb_country": "us",
+    "source_countries": [
+      "us"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Kenneth Lonergan"
+    ],
+    "source_director_ids": [
+      30711
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 3,
+    "matching_actors": [
+      "Mark Ruffalo",
+      "Laura Linney",
+      "Rory Culkin"
+    ],
+    "filmdb_runtime": 111,
+    "source_runtime": 111,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 112,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 7946,
+    "tmdb_id": 10184,
+    "filmdb_title": "He's Just Not That into You",
+    "source_title": "He's Just Not That Into You",
+    "source_original_title": "He's Just Not That Into You",
+    "filmdb_year": 2009,
+    "source_year": 2009,
+    "filmdb_country": "us",
+    "source_countries": [
+      "us"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Ken Kwapis"
+    ],
+    "source_director_ids": [
+      29009
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 5,
+    "matching_actors": [
+      "Ginnifer Goodwin",
+      "Scarlett Johansson",
+      "Jennifer Aniston",
+      "Kris Kristofferson",
+      "Drew Barrymore"
+    ],
+    "filmdb_runtime": 129,
+    "source_runtime": 129,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 835,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 9056,
+    "tmdb_id": 210737,
+    "filmdb_title": "Yoddha",
+    "source_title": "Yoddha",
+    "source_original_title": "യോദ്ധാ",
+    "filmdb_year": 1992,
+    "source_year": 1992,
+    "filmdb_country": "in",
+    "source_countries": [
+      "in"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [],
+    "source_director_ids": [
+      88796
+    ],
+    "director_agrees": false,
+    "director_missing": true,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 2,
+    "matching_actors": [
+      "Mohanlal",
+      "Puneet Issar"
+    ],
+    "filmdb_runtime": 149,
+    "source_runtime": 149,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": false,
+    "summary_characters": 128,
+    "phase": 2,
+    "rule": "same_title_year_two_actors_plus_country_or_runtime"
+  },
+  {
+    "movieid": 9145,
+    "tmdb_id": 172111,
+    "filmdb_title": "Jhanak Jhanak Payal Baaje",
+    "source_title": "Jhanak Jhanak Payal Baaje",
+    "source_original_title": "Jhanak Jhanak Payal Baaje",
+    "filmdb_year": 1955,
+    "source_year": 1955,
+    "filmdb_country": "in",
+    "source_countries": [
+      "in"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "V. Shantaram"
+    ],
+    "source_director_ids": [
+      1199441
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 2,
+    "matching_actors": [
+      "Bhagwan Dada",
+      "Keshavrao Date"
+    ],
+    "filmdb_runtime": 143,
+    "source_runtime": 143,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 999,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 9146,
+    "tmdb_id": 324796,
+    "filmdb_title": "Oonche Log ऊँचे लोग",
+    "source_title": "Oonche Log",
+    "source_original_title": "ऊँचे लोग",
+    "filmdb_year": 1965,
+    "source_year": 1965,
+    "filmdb_country": "in",
+    "source_countries": [
+      "in"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Phani Majumdar"
+    ],
+    "source_director_ids": [
+      558137
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 3,
+    "matching_actors": [
+      "Raaj Kumar",
+      "Deven Verma",
+      "Tarun Bose"
+    ],
+    "filmdb_runtime": 144,
+    "source_runtime": 144,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 316,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 9160,
+    "tmdb_id": 94466,
+    "filmdb_title": "The Ceremony",
+    "source_title": "The Ceremony",
+    "source_original_title": "儀式",
+    "filmdb_year": 1971,
+    "source_year": 1971,
+    "filmdb_country": "jp",
+    "source_countries": [
+      "jp"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Nagisa Oshima"
+    ],
+    "source_director_ids": [
+      46230
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 1,
+    "matching_actors": [
+      "Nobuko Otowa"
+    ],
+    "filmdb_runtime": 123,
+    "source_runtime": 123,
+    "runtime_delta_minutes": 0,
+    "hard_three_match": true,
+    "summary_characters": 220,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  },
+  {
+    "movieid": 9161,
+    "tmdb_id": 64847,
+    "filmdb_title": "Kanashimi no Belladonna",
+    "source_title": "Belladonna of Sadness",
+    "source_original_title": "哀しみのベラドンナ",
+    "filmdb_year": 1973,
+    "source_year": 1973,
+    "filmdb_country": "jp",
+    "source_countries": [
+      "jp"
+    ],
+    "country_agrees": true,
+    "filmdb_directors": [
+      "Eiichi Yamamoto"
+    ],
+    "source_director_ids": [
+      239934
+    ],
+    "director_agrees": true,
+    "director_missing": false,
+    "director_name_conflict": false,
+    "title_agrees": true,
+    "actor_overlap_count": 0,
+    "matching_actors": [],
+    "filmdb_runtime": 86,
+    "source_runtime": 87,
+    "runtime_delta_minutes": 1,
+    "hard_three_match": true,
+    "summary_characters": 240,
+    "phase": 1,
+    "rule": "year_country_director_then_title_or_two_actors"
+  }
+]

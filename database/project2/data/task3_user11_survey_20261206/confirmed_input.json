@@ -1,0 +1,488 @@
+{
+  "memberid": 11,
+  "movies": [
+    {
+      "sample_no": 1,
+      "chinese_title": "肖申克的救赎",
+      "tmdb_id": "278",
+      "year": 1994,
+      "country": "us",
+      "liked": true,
+      "aspects": [
+        1
+      ],
+      "movieid": 99
+    },
+    {
+      "sample_no": 2,
+      "chinese_title": "霸王别姬",
+      "tmdb_id": "10997",
+      "year": 1993,
+      "country": "cn",
+      "liked": false,
+      "aspects": [
+        5
+      ],
+      "movieid": 9011
+    },
+    {
+      "sample_no": 3,
+      "chinese_title": "星际穿越",
+      "tmdb_id": "157336",
+      "year": 2014,
+      "country": "us",
+      "liked": false,
+      "aspects": [
+        2
+      ],
+      "movieid": 969
+    },
+    {
+      "sample_no": 4,
+      "chinese_title": "千与千寻",
+      "tmdb_id": "129",
+      "year": 2001,
+      "country": "jp",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 1430
+    },
+    {
+      "sample_no": 5,
+      "chinese_title": "泰坦尼克号",
+      "tmdb_id": "597",
+      "year": 1997,
+      "country": "us",
+      "liked": false,
+      "aspects": [
+        5
+      ],
+      "movieid": 100
+    },
+    {
+      "sample_no": 6,
+      "chinese_title": "天堂电影院",
+      "tmdb_id": "11216",
+      "year": 1988,
+      "country": "it",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 1675
+    },
+    {
+      "sample_no": 7,
+      "chinese_title": "三傻大闹宝莱坞",
+      "tmdb_id": "20453",
+      "year": 2009,
+      "country": "in",
+      "liked": true,
+      "aspects": [
+        1,
+        2,
+        4
+      ],
+      "movieid": 992
+    },
+    {
+      "sample_no": 8,
+      "chinese_title": "罗马假日",
+      "tmdb_id": "804",
+      "year": 1953,
+      "country": "us",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 729
+    },
+    {
+      "sample_no": 9,
+      "chinese_title": "美丽人生",
+      "tmdb_id": "637",
+      "year": 1997,
+      "country": "it",
+      "liked": false,
+      "aspects": [
+        2
+      ],
+      "movieid": 53
+    },
+    {
+      "sample_no": 10,
+      "chinese_title": "楚门的世界",
+      "tmdb_id": "37165",
+      "year": 1998,
+      "country": "us",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 2344
+    },
+    {
+      "sample_no": 11,
+      "chinese_title": "盗梦空间",
+      "tmdb_id": "27205",
+      "year": 2010,
+      "country": "us",
+      "liked": true,
+      "aspects": [
+        1
+      ],
+      "movieid": 1037
+    },
+    {
+      "sample_no": 12,
+      "chinese_title": "放牛班的春天",
+      "tmdb_id": "5528",
+      "year": 2004,
+      "country": "fr",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 1959
+    },
+    {
+      "sample_no": 13,
+      "chinese_title": "饮食男女",
+      "tmdb_id": "10451",
+      "year": 1994,
+      "country": "tw",
+      "liked": false,
+      "aspects": [
+        5
+      ],
+      "movieid": 217
+    },
+    {
+      "sample_no": 14,
+      "chinese_title": "再见列宁",
+      "tmdb_id": "338",
+      "year": 2003,
+      "country": "de",
+      "liked": false,
+      "aspects": [
+        2
+      ],
+      "movieid": 37
+    },
+    {
+      "sample_no": 15,
+      "chinese_title": "摔跤吧！爸爸",
+      "tmdb_id": "360814",
+      "year": 2016,
+      "country": "in",
+      "liked": true,
+      "aspects": [
+        1,
+        2,
+        4
+      ],
+      "movieid": 5774
+    },
+    {
+      "sample_no": 16,
+      "chinese_title": "爱乐之城",
+      "tmdb_id": "313369",
+      "year": 2016,
+      "country": "us",
+      "liked": true,
+      "aspects": [
+        1,
+        4
+      ],
+      "movieid": 5184
+    },
+    {
+      "sample_no": 17,
+      "chinese_title": "流浪地球",
+      "tmdb_id": "535167",
+      "year": 2019,
+      "country": "cn",
+      "liked": true,
+      "aspects": [
+        1
+      ],
+      "movieid": 10705
+    },
+    {
+      "sample_no": 18,
+      "chinese_title": "天使爱美丽",
+      "tmdb_id": "194",
+      "year": 2001,
+      "country": "fr",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 10718
+    },
+    {
+      "sample_no": 19,
+      "chinese_title": "火星救援",
+      "tmdb_id": "286217",
+      "year": 2015,
+      "country": "us",
+      "liked": false,
+      "aspects": [
+        5
+      ],
+      "movieid": 1341
+    },
+    {
+      "sample_no": 20,
+      "chinese_title": "莎剧演员",
+      "tmdb_id": "109600",
+      "year": 1965,
+      "country": "in",
+      "liked": false,
+      "aspects": [
+        2
+      ],
+      "movieid": 5050
+    },
+    {
+      "sample_no": 21,
+      "chinese_title": "年会不能停！",
+      "tmdb_id": "1173076",
+      "year": 2023,
+      "country": "cn",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 10719
+    },
+    {
+      "sample_no": 22,
+      "chinese_title": "机器人之梦",
+      "tmdb_id": "838240",
+      "year": 2023,
+      "country": "es",
+      "liked": true,
+      "aspects": [
+        5
+      ],
+      "movieid": 10180
+    }
+  ],
+  "missing_movies": [
+    {
+      "sample_no": 18,
+      "chinese_title": "天使爱美丽",
+      "tmdb_id": 194,
+      "year": 2001,
+      "country": "fr",
+      "liked": true,
+      "aspects": [
+        5
+      ]
+    },
+    {
+      "sample_no": 21,
+      "chinese_title": "年会不能停！",
+      "tmdb_id": 1173076,
+      "year": 2023,
+      "country": "cn",
+      "liked": true,
+      "aspects": [
+        5
+      ]
+    }
+  ],
+  "update_policy": "Latest survey replaces stated aspects and signs for its 22 films; retain preferences for other films. Unspecified actors use source cast as a group.",
+  "normalized_choices": [
+    {
+      "movieid": 99,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9011,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 969,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 1430,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 100,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 1675,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 992,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 992,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 992,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 729,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 53,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 2344,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 1037,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 1959,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 217,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 37,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 5774,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 5774,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 5774,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 5184,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 5184,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10705,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10718,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 1341,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 5050,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 10719,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10180,
+      "aspectid": 5,
+      "peopleid": null,
+      "liked": true
+    }
+  ],
+  "status": "applied_and_verified",
+  "planned_deletion": {
+    "reasonid": 44,
+    "memberid": 11,
+    "movieid": 1430,
+    "old_aspectid": 2,
+    "reason": "Replace two old specific likes with the newly specified single Overall like; retain reason15 as Overall."
+  },
+  "expected_final_counts": {
+    "movies": 35,
+    "choices": 47,
+    "positive_movies": 20,
+    "negative_movies": 15
+  },
+  "deletion_confirmation": {
+    "scope": {
+      "reasonid": 44,
+      "memberid": 11,
+      "movieid": 1430,
+      "old_aspectid": 2,
+      "reason": "Replace two old specific likes with the newly specified single Overall like; retain reason15 as Overall."
+    },
+    "user_reply": "允许，按这次调查更新",
+    "confirmed": true
+  }
+}

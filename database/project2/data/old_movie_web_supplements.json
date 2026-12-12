@@ -1,0 +1,68 @@
+{
+  "checked_on": "2026-12-04",
+  "note": "Genre labels checked against title/year/director in cited public sources; labels use the existing 19-name vocabulary. No plots are generated. Existing people are not merged by this supplement.",
+  "genres": [
+    {"movieid":23,"genres":["Comedy"],"url":"https://tv.apple.com/in/movie/dhum-dhadaka/umc.cmc.413t0xm1lxa7an53lz4o919g9"},
+    {"movieid":2265,"genres":["Drama"],"url":"https://www.imdb.com/title/tt0315255/"},
+    {"movieid":2536,"genres":["Drama","War"],"url":"https://www.imdb.com/title/tt0010020"},
+    {"movieid":4504,"genres":["Drama"],"url":"https://filmbladet.dk/film/manavoori-pandavulu"},
+    {"movieid":4507,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/idi_katha_kadu"},
+    {"movieid":4517,"genres":["Romance"],"url":"https://www.filmibeat.com/telugu/movies/meghasandesam.html"},
+    {"movieid":4536,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/seetharamaiah_gari_manavaralu"},
+    {"movieid":4589,"genres":["Drama"],"url":"https://www.netflix.com/title/81270779"},
+    {"movieid":4598,"genres":["Drama"],"url":"https://fr.wikipedia.org/wiki/Arugba","label_mapping":"Drame -> Drama"},
+    {"movieid":4600,"genres":["Drama"],"url":"https://en.wikipedia.org/wiki/Aramotu"},
+    {"movieid":4686,"genres":["Romance"],"url":"https://en.wikipedia.org/wiki/Jugnu_(1947_film)"},
+    {"movieid":4691,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/mathadana"},
+    {"movieid":4726,"genres":["Drama"],"url":"https://sinekatalog.com/en/films/shantham.html"},
+    {"movieid":4748,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/adalat_o_ekti_meye"},
+    {"movieid":4887,"genres":["Drama","Romance"],"url":"https://www.rottentomatoes.com/m/murappennu"},
+    {"movieid":4891,"genres":["Drama"],"url":"https://timesofindia.indiatimes.com/entertainment/malayalam/movie-details/ezhuthatha-kadha/amp_movieshow/67636393.cms"},
+    {"movieid":4908,"genres":["Drama"],"url":"https://static.rottentomatoes.com/m/ormakalundayirikkanam"},
+    {"movieid":4909,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/desadanam"},
+    {"movieid":4938,"genres":["Drama"],"url":"https://www.primevideo.com/detail/0RIX6QLVGVWWOCRI4QPW0E9CFL"},
+    {"movieid":4953,"genres":["Drama","Family"],"url":"https://www.cinemaazi.com/public/film/mangayar-thilakam"},
+    {"movieid":4956,"genres":["Crime","Drama"],"url":"https://www.imdb.com/title/tt0247174/"},
+    {"movieid":4963,"genres":["Drama","Romance"],"url":"https://www.imdb.com/title/tt0314428/"},
+    {"movieid":4973,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/raman_ethanai_ramanadi"},
+    {"movieid":4980,"genres":["Drama"],"url":"https://pro.imdb.com/title/tt0309965/"},
+    {"movieid":4992,"genres":["Drama"],"url":"https://www.imdb.com/title/tt3308446/"},
+    {"movieid":5003,"genres":["Drama"],"url":"https://en.wikipedia.org/wiki/Pedda_Manushulu_(1954_film)"},
+    {"movieid":5010,"genres":["Comedy","Drama"],"url":"https://www.rottentomatoes.com/m/pelli_naati_pramanalu","note":"Release year differs by one across catalogues; director and film identity agree."},
+    {"movieid":5021,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/antastulu"},
+    {"movieid":5025,"genres":["Drama"],"url":"https://en.wikipedia.org/wiki/Desamante_Manushuloyi","label_mapping":"political social-problem film -> Drama (broad vocabulary mapping)"},
+    {"movieid":5026,"genres":["Comedy","Romance"],"url":"https://www.rottentomatoes.com/m/mattilo_manikyam"},
+    {"movieid":5035,"genres":["Romance"],"url":"https://en.wikipedia.org/wiki/Sravanthi_(film)"},
+    {"movieid":5036,"genres":["Drama"],"url":"https://en.wikipedia.org/wiki/Daasi_(1988_film)"},
+    {"movieid":5038,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/ankuram"},
+    {"movieid":5068,"genres":["Drama"],"url":"https://boxofficeindex.co/film/bhaaga-pirivinai-1959/"},
+    {"movieid":5116,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/aaina_1977"},
+    {"movieid":5336,"genres":["Comedy","Drama"],"url":"https://en.wikipedia.org/wiki/With_a_Little_Help_from_Myself"},
+    {"movieid":5874,"genres":["Mystery","Thriller","Drama"],"url":"https://www.moviebuff.com/z"},
+    {"movieid":5893,"genres":["Drama"],"url":"https://www.rottentomatoes.com/m/dekh_indian_circus"},
+    {"movieid":6850,"genres":["Action","Adventure","Drama"],"url":"https://fr.wikipedia.org/wiki/Le_Corsaire_noir_(film,_1944)","label_mapping":"Action,aventure,drame -> Action,Adventure,Drama"},
+    {"movieid":6892,"genres":["Drama","Crime"],"url":"https://es.wikipedia.org/wiki/La_segunda_mujer","label_mapping":"drama criminal -> Drama,Crime"},
+    {"movieid":7273,"genres":["Drama"],"url":"https://tv.apple.com/in/movie/arohan/umc.cmc.1k631mc5x1gkal0sewzonzjho"},
+    {"movieid":7601,"genres":["Drama"],"url":"https://pro.imdb.com/title/tt0064364/"},
+    {"movieid":8261,"genres":["Drama","Music","Romance"],"url":"https://www.rottentomatoes.com/m/nagin_1954"},
+    {"movieid":8468,"genres":["Comedy","Drama","Action"],"url":"https://www.rottentomatoes.com/m/771362856"},
+    {"movieid":9030,"genres":["War"],"url":"https://www.rottentomatoes.com/m/one_and_eight"}
+  ],
+  "person_profile_ids_to_extract": [1341817,1985947,4279412,4139922,5220352],
+  "source_person_redirects": [
+    {"from":4586,"to":4139922,"name":"Pitof","film_movieid":2004,"url":"https://www.dc.com/movies/catwoman-2004"},
+    {"from":1380238,"to":5220352,"name":"Ira Wohl","film_movieid":5173,"url":"https://www.idfa.nl/en/film/bb9c7fc1-5e27-4233-8cd7-d4329073c67c/best-boy/"}
+  ],
+  "additional_directors": [
+    {"movieid":1722,"source_peopleid":1341817,"name":"Rajiv S. Ruia","url":"https://www.imdb.com/title/tt2929840/fullcredits/"},
+    {"movieid":7922,"source_peopleid":1985947,"name":"Ishaan Randeria","url":"https://www.imdb.com/title/tt5016442/fullcredits/"}
+  ],
+  "additional_cast": [
+    {"movieid":7358,"source_peopleid":11523,"name":"Georges Méliès","url":"https://www.silentera.com/PSFL/data/H/Hamlet1907.html"}
+  ],
+  "cast_exceptions": [
+    {"movieid":2498,"reason":"1933 animated short; no credited cast in the linked movie dataset. Do not invent voice actors.","url":"https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1933_film)"},
+    {"movieid":2601,"reason":"1949 abstract painted animation, with jazz music; filmmakers and musicians are not automatically actor credits.","url":"https://www.festival-cannes.com/en/f/begone-dull-care/"},
+    {"movieid":8284,"reason":"Documentary subjects Jan Rader, Patricia Keller and Necia Freeman are publicly listed, but their person identifiers are absent from the local identity dataset. Keep a specific follow-up rather than invent TMDB person IDs.","url":"https://www.currentmotionproductions.com/films/heroine"}
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "memberid": 12,
+  "catalog_movies": 9966,
+  "excluded_genre": "Drama (7)",
+  "overall_weights_unchanged": [
+    0.91,
+    0.04,
+    0.05
+  ],
+  "same_catalog_multiplier_1_top10": [
+    {
+      "rank_no": 1,
+      "movieid": 9889,
+      "title": "Lightyear",
+      "year_released": 2022,
+      "score": 2.52
+    },
+    {
+      "rank_no": 2,
+      "movieid": 2917,
+      "title": "The Empire Strikes Back",
+      "year_released": 1980,
+      "score": 2.46
+    },
+    {
+      "rank_no": 3,
+      "movieid": 1099,
+      "title": "Return of the Jedi",
+      "year_released": 1983,
+      "score": 2.45
+    },
+    {
+      "rank_no": 4,
+      "movieid": 2280,
+      "title": "Star Wars: The Force Awakens",
+      "year_released": 2015,
+      "score": 2.44
+    },
+    {
+      "rank_no": 5,
+      "movieid": 1036,
+      "title": "Star Wars: Episode III – Revenge of the Sith",
+      "year_released": 2005,
+      "score": 2.28
+    },
+    {
+      "rank_no": 6,
+      "movieid": 7817,
+      "title": "Eiga Doraemon Shin Nobita to Tetsujin Heidan ~Habatake Tenshi Tachi~",
+      "year_released": 2011,
+      "score": 2.23
+    },
+    {
+      "rank_no": 7,
+      "movieid": 10605,
+      "title": "Justice League: Crisis on Infinite Earths Part One",
+      "year_released": 2024,
+      "score": 2.22
+    },
+    {
+      "rank_no": 8,
+      "movieid": 5760,
+      "title": "The Constant Nymph",
+      "year_released": 1943,
+      "score": 2.19
+    },
+    {
+      "rank_no": 9,
+      "movieid": 74,
+      "title": "Orfeu Negro",
+      "year_released": 1959,
+      "score": 2.17
+    },
+    {
+      "rank_no": 10,
+      "movieid": 5050,
+      "title": "Shakespeare Wallah",
+      "year_released": 1965,
+      "score": 2.17
+    }
+  ],
+  "multiplier_0_1_top10": [
+    {
+      "rank_no": 1,
+      "movieid": 9453,
+      "chinese_title": "魔法满屋",
+      "year_released": 2021,
+      "score": 1.88
+    },
+    {
+      "rank_no": 2,
+      "movieid": 2917,
+      "chinese_title": "星球大战2：帝国反击战",
+      "year_released": 1980,
+      "score": 1.776
+    },
+    {
+      "rank_no": 3,
+      "movieid": 1099,
+      "chinese_title": "星球大战3：绝地归来",
+      "year_released": 1983,
+      "score": 1.766
+    },
+    {
+      "rank_no": 4,
+      "movieid": 2280,
+      "chinese_title": "星球大战7：原力觉醒",
+      "year_released": 2015,
+      "score": 1.756
+    },
+    {
+      "rank_no": 5,
+      "movieid": 1036,
+      "chinese_title": "星球大战前传3：西斯的复仇",
+      "year_released": 2005,
+      "score": 1.596
+    },
+    {
+      "rank_no": 6,
+      "movieid": 9262,
+      "chinese_title": "沙丘",
+      "year_released": 2021,
+      "score": 1.49
+    },
+    {
+      "rank_no": 7,
+      "movieid": 3938,
+      "chinese_title": "追逐繁星的孩子",
+      "year_released": 2011,
+      "score": 1.387
+    },
+    {
+      "rank_no": 8,
+      "movieid": 7972,
+      "chinese_title": "疯狂外星人",
+      "year_released": 2015,
+      "score": 1.384
+    },
+    {
+      "rank_no": 9,
+      "movieid": 979,
+      "chinese_title": "环太平洋",
+      "year_released": 2013,
+      "score": 1.326
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9830,
+      "chinese_title": "外星罪孽",
+      "year_released": 2021,
+      "score": 1.296
+    }
+  ],
+  "same_catalog_top10_overlap": 4,
+  "historical_top10_overlap": 2,
+  "historical_caveat": "Historical evaluated list used an older catalog and included Drama. Old grades apply only to those individual movies, not to the new whole list.",
+  "new_user_evaluation": null,
+  "status": "trial_only_preferences_and_persistent_functions_unchanged"
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "rank_no": 1,
+    "movieid": 9453,
+    "score": 2.62,
+    "positive_support": 2.62,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 2,
+    "movieid": 3938,
+    "score": 2.59,
+    "positive_support": 2.59,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 3,
+    "movieid": 64,
+    "score": 2.41,
+    "positive_support": 2.41,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 4,
+    "movieid": 5119,
+    "score": 2.24,
+    "positive_support": 2.24,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 5,
+    "movieid": 9331,
+    "score": 1.93,
+    "positive_support": 1.93,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 6,
+    "movieid": 2938,
+    "score": 1.87,
+    "positive_support": 1.87,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 7,
+    "movieid": 7948,
+    "score": 1.83,
+    "positive_support": 1.83,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 8,
+    "movieid": 1032,
+    "score": 1.82,
+    "positive_support": 1.82,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 9,
+    "movieid": 8382,
+    "score": 1.81,
+    "positive_support": 1.81,
+    "negative_penalty": 0.0
+  },
+  {
+    "rank_no": 10,
+    "movieid": 9328,
+    "score": 1.81,
+    "positive_support": 1.81,
+    "negative_penalty": 0.0
+  }
+]

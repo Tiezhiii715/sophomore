@@ -1,0 +1,14 @@
+电影简介 Jina 向量转换记录（2026-12-05）
+
+模型：jinaai/jina-embeddings-v5-text-nano-text-matching
+固定版本：a75863a1a1ada69eda80f20ae26b5f40b4a823bc
+范围：当前 project2 数据库全部9951部电影。
+输入：现有简介原文，统一 Document: 前缀；last-token pooling；L2归一化。
+输出：768维float32向量；无简介截断；批量与单条编码一致性检查通过。
+本批简介最长输入：261 token。
+本地运行耗时（含加载、校验与导出）：848.03秒。
+
+数据库位置：p2_similarity_trial20261204.features.embedding_jina，vector(768)。
+原向量位置：同表 embedding，vector(384)，全部保留。
+核验：新旧各9951条；旧向量及原特征指纹一致；21张public表数据指纹一致；新向量逐条与导入文件一致。
+原相似度查询函数、比例和主报告均未修改；新旧模型效果尚待对照检验。

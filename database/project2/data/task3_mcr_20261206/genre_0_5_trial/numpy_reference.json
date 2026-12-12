@@ -1,0 +1,95 @@
+{
+  "candidate_count": 1710,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 2917,
+      "title": "The Empire Strikes Back",
+      "year_released": 1980,
+      "score": 2.08,
+      "positive_support": 2.08,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 1099,
+      "title": "Return of the Jedi",
+      "year_released": 1983,
+      "score": 2.07,
+      "positive_support": 2.07,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 2280,
+      "title": "Star Wars: The Force Awakens",
+      "year_released": 2015,
+      "score": 2.06,
+      "positive_support": 2.06,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 1036,
+      "title": "Star Wars: Episode III – Revenge of the Sith",
+      "year_released": 2005,
+      "score": 1.9,
+      "positive_support": 1.9,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 9453,
+      "title": "Encanto",
+      "year_released": 2021,
+      "score": 1.88,
+      "positive_support": 1.88,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 3938,
+      "title": "Hoshi o Ou Kodomo",
+      "year_released": 2011,
+      "score": 1.695,
+      "positive_support": 1.695,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 7972,
+      "title": "Home",
+      "year_released": 2015,
+      "score": 1.68,
+      "positive_support": 1.68,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 9889,
+      "title": "Lightyear",
+      "year_released": 2022,
+      "score": 1.64,
+      "positive_support": 1.64,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 979,
+      "title": "Pacific Rim",
+      "year_released": 2013,
+      "score": 1.63,
+      "positive_support": 1.63,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9830,
+      "title": "Cosmic Sin",
+      "year_released": 2021,
+      "score": 1.6,
+      "positive_support": 1.6,
+      "negative_penalty": 0.0
+    }
+  ]
+}

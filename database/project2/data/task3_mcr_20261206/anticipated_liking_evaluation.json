@@ -1,0 +1,82 @@
+{
+  "memberid": 12,
+  "user_name": "mcr",
+  "recorded_date": "2026-12-06",
+  "basis": "Human estimate of likely enjoyment after reading the introduction; not a post-viewing rating.",
+  "scale_assumption": "10-point scale inferred from context; not explicitly stated by user.",
+  "raw_input": "1:9 2:9 3:5 4:7 5:7 6:5 7:9 8:9 9:9 10:7",
+  "ratings": [
+    {
+      "recommendation_no": 1,
+      "movieid": 9889,
+      "title": "光年正传",
+      "score": 9
+    },
+    {
+      "recommendation_no": 2,
+      "movieid": 7817,
+      "title": "哆啦A梦：新·大雄与铁人兵团",
+      "score": 9
+    },
+    {
+      "recommendation_no": 3,
+      "movieid": 5760,
+      "title": "永恒的少女／长恨歌",
+      "score": 5
+    },
+    {
+      "recommendation_no": 4,
+      "movieid": 74,
+      "title": "黑人奥菲尔",
+      "score": 7
+    },
+    {
+      "recommendation_no": 5,
+      "movieid": 5050,
+      "title": "莎剧演员",
+      "score": 7
+    },
+    {
+      "recommendation_no": 6,
+      "movieid": 143,
+      "title": "德夫达斯（Devdas）",
+      "score": 5
+    },
+    {
+      "recommendation_no": 7,
+      "movieid": 3938,
+      "title": "追逐繁星的孩子",
+      "score": 9
+    },
+    {
+      "recommendation_no": 8,
+      "movieid": 255,
+      "title": "呼啸山庄",
+      "score": 9
+    },
+    {
+      "recommendation_no": 9,
+      "movieid": 7972,
+      "title": "疯狂外星人（动画版）",
+      "score": 9
+    },
+    {
+      "recommendation_no": 10,
+      "movieid": 9535,
+      "title": "飞哥与小佛电影版：凯蒂丝对抗宇宙",
+      "score": 7
+    }
+  ],
+  "summary": {
+    "count": 10,
+    "sum": 76,
+    "mean": 7.6,
+    "score_counts": {
+      "9": 5,
+      "7": 3,
+      "5": 2
+    }
+  },
+  "database_feedback_updated": false,
+  "note": "Scores are not automatically converted into binary likes/dislikes. No classification accuracy or hit rate inferred."
+}

@@ -1,0 +1,20 @@
+{
+  "verified_at": "2026-12-05T09:07:22.267036+08:00",
+  "training_queries": 50,
+  "relevance_judgments": 300,
+  "grid_settings": 506,
+  "metrics_independently_match_sklearn": true,
+  "top10_comparisons_verified": 1000,
+  "selected_weights": {
+    "synopsis": 0.66,
+    "genres": 0.26,
+    "directors": 0.08
+  },
+  "weights_frozen_at": "2026-12-04T17:44:54.965323+08:00",
+  "training_result_sha256": "8c32ae3f049fe50df1cf0a72e42011163f8ee702783f38260c40fb7c00783f15",
+  "judgments_sha256": "c79f025c886f9e3038b49e35580772eeeb1c25112c28012ea71b3f432f48b2c2",
+  "config_sha256": "c96b6947a059fc8de55f0a707b5858a20db86dc6c70f3b4eed6d06cbfea2668f",
+  "external_validation_movies_supplied": 0,
+  "report_unchanged": true,
+  "database_default_weights_changed": false
+}

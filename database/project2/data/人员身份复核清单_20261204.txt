@@ -1,0 +1,385 @@
+人员身份复核清单（候选，不是自动合并授权）
+原同名筛查169组；以下188项按外部身份及别名、出生年份、作品证据产生，统计口径不同。
+本次未合并任何原有人员。
+
+TMDB=202，来源姓名=Charlie Kaufman，来源出生年=1958，当前peopleid=16492
+  候选peopleid=7363，姓名=Charlie Kaufman，出生年=1958，出生年一致=True，同片同角色证据=[[4291, 'D']]
+TMDB=454，来源姓名=Michael Peña，来源出生年=1976，当前peopleid=16497
+  候选peopleid=11405，姓名=Michael Pena，出生年=1976，出生年一致=True，同片同角色证据=[[4803, 'A']]
+TMDB=480，来源姓名=Gary Lewis，来源出生年=1958，当前peopleid=16498
+  候选peopleid=8568，姓名=Gary Lewis，出生年=1958，出生年一致=True，同片同角色证据=[]
+TMDB=1643，来源姓名=Adrian Rawlins，来源出生年=1958，当前peopleid=16506
+  候选peopleid=12126，姓名=Adrian Rawlins，出生年=1958，出生年一致=True，同片同角色证据=[]
+TMDB=2887，来源姓名=Tom Waits，来源出生年=1949，当前peopleid=16518
+  候选peopleid=15239，姓名=Tom Waits，出生年=1949，出生年一致=True，同片同角色证据=[[459, 'A']]
+TMDB=4654，来源姓名=Jeremy Davies，来源出生年=1969，当前peopleid=16529
+  候选peopleid=3375，姓名=Jeremy Davies，出生年=1969，出生年一致=True，同片同角色证据=[[6518, 'A']]
+TMDB=4796，来源姓名=Alexander Beyer，来源出生年=1973，当前peopleid=16532
+  候选peopleid=1280，姓名=Alexander Beyer，出生年=1973，出生年一致=True，同片同角色证据=[[37, 'A']]
+TMDB=5374，来源姓名=Jim Parsons，来源出生年=1973，当前peopleid=16542
+  候选peopleid=11278，姓名=Jim Parsons，出生年=1973，出生年一致=True，同片同角色证据=[[5737, 'A'], [7972, 'A']]
+TMDB=6519，来源姓名=Randeep Hooda，来源出生年=1976，当前peopleid=16551
+  候选peopleid=6346，姓名=Randeep Hooda，出生年=1976，出生年一致=True，同片同角色证据=[[4669, 'A'], [4806, 'A']]
+TMDB=8792，来源姓名=Lynn Cohen，来源出生年=1933，当前peopleid=16568
+  候选peopleid=2816，姓名=Lynn Cohen，出生年=1933，出生年一致=True，同片同角色证据=[[7030, 'A']]
+TMDB=9711，来源姓名=Maaya Sakamoto，来源出生年=1980，当前peopleid=16574
+  候选peopleid=12814，姓名=Maaya Sakamoto，出生年=1980，出生年一致=True，同片同角色证据=[[7828, 'A']]
+TMDB=10061，来源姓名=Othon Bastos，来源出生年=1933，当前peopleid=16578
+  候选peopleid=977，姓名=Othon Bastos，出生年=1933，出生年一致=True，同片同角色证据=[]
+TMDB=10917，来源姓名=Simon Abkarian，来源出生年=1962，当前peopleid=16582
+  候选peopleid=33，姓名=Simon Abkarian，出生年=1962，出生年一致=True，同片同角色证据=[[892, 'A'], [5898, 'A']]
+TMDB=10991，来源姓名=Bonnie Wright，来源出生年=1991，当前peopleid=16585
+  候选peopleid=15862，姓名=Bonnie Wright，出生年=1991，出生年一致=True，同片同角色证据=[[1847, 'A']]
+TMDB=11864，来源姓名=Ryan Phillippe，来源出生年=1974，当前peopleid=16594
+  候选peopleid=11516，姓名=Ryan Phillippe，出生年=1974，出生年一致=True，同片同角色证据=[[278, 'A'], [513, 'A'], [1195, 'A'], [1963, 'A'], [4803, 'A']]
+TMDB=13275，来源姓名=Tadanobu Asano，来源出生年=1973，当前peopleid=14271
+  候选peopleid=526，姓名=Tadanobu Asano，出生年=1973，出生年一致=True，同片同角色证据=[]
+TMDB=14407，来源姓名=Matt LeBlanc，来源出生年=1967，当前peopleid=16597
+  候选peopleid=8343，姓名=Matt LeBlanc，出生年=1967，出生年一致=True，同片同角色证据=[[8144, 'A']]
+TMDB=16328，来源姓名=Adam Brooks，来源出生年=1956，当前peopleid=16611
+  候选peopleid=1825，姓名=Adam Brooks，出生年=1956，出生年一致=True，同片同角色证据=[[2116, 'D']]
+TMDB=17817，来源姓名=Merab Ninidze，来源出生年=1965，当前peopleid=16633
+  候选peopleid=10739，姓名=Merab Ninidze，出生年=1965，出生年一致=True，同片同角色证据=[[3539, 'A']]
+TMDB=18271，来源姓名=Toby Huss，来源出生年=1966，当前peopleid=16641
+  候选peopleid=6577，姓名=Toby Huss，出生年=1966，出生年一致=True，同片同角色证据=[[6518, 'A']]
+TMDB=18844，来源姓名=John Madden，来源出生年=1949，当前peopleid=16645
+  候选peopleid=9296，姓名=John Madden，出生年=1949，出生年一致=True，同片同角色证据=[[303, 'D'], [4654, 'D']]
+TMDB=20442，来源姓名=Roschdy Zem，来源出生年=1965，当前peopleid=16669
+  候选peopleid=16242，姓名=Roschdy Zem，出生年=1965，出生年一致=True，同片同角色证据=[[6262, 'A']]
+TMDB=20588，来源姓名=Vincenzo Amato，来源出生年=1966，当前peopleid=16670
+  候选peopleid=283，姓名=Vincenzo Amato，出生年=1966，出生年一致=True，同片同角色证据=[]
+TMDB=24011，来源姓名=Jia Zhangke，来源出生年=1970，当前peopleid=16697
+  候选peopleid=6972，姓名=Zhangke Jia，出生年=1970，出生年一致=True，同片同角色证据=[[9112, 'D']]
+  候选peopleid=7398，姓名=Jiazhang Ke，出生年=1970，出生年一致=True，同片同角色证据=[[9090, 'A']]
+TMDB=27459，来源姓名=Ernesto Alterio，来源出生年=1970，当前peopleid=16713
+  候选peopleid=265，姓名=Ernesto Alterio，出生年=1970，出生年一致=True，同片同角色证据=[[5504, 'A']]
+TMDB=27545，来源姓名=Bruce Altman，来源出生年=1955，当前peopleid=16714
+  候选peopleid=268，姓名=Bruce Altman，出生年=1955，出生年一致=True，同片同角色证据=[]
+TMDB=28662，来源姓名=Yunjin Kim，来源出生年=1973，当前peopleid=16719
+  候选peopleid=7652，姓名=Yunjin Kim，出生年=1973，出生年一致=True，同片同角色证据=[[5052, 'A'], [9072, 'A']]
+TMDB=28675，来源姓名=Laurent Stocker，来源出生年=1973，当前peopleid=16720
+  候选peopleid=14018，姓名=Laurent Stocker，出生年=1973，出生年一致=True，同片同角色证据=[[2226, 'A']]
+TMDB=29234，来源姓名=Joe Anderson，来源出生年=1982，当前peopleid=16721
+  候选peopleid=329，姓名=Joe Anderson，出生年=1982，出生年一致=True，同片同角色证据=[[3076, 'A'], [8688, 'A']]
+TMDB=31508，来源姓名=Reed Diamond，来源出生年=1967，当前peopleid=16734
+  候选peopleid=3651，姓名=Reed Diamond，出生年=1967，出生年一致=True，同片同角色证据=[]
+TMDB=34398，来源姓名=Bill Fagerbakke，来源出生年=1957，当前peopleid=16751
+  候选peopleid=4311，姓名=Bill Fagerbakke，出生年=1957，出生年一致=True，同片同角色证据=[[8810, 'A']]
+TMDB=36801，来源姓名=Adam Scott，来源出生年=1973，当前peopleid=16762
+  候选peopleid=13126，姓名=Adam Scott，出生年=1973，出生年一致=True，同片同角色证据=[[1876, 'A']]
+TMDB=37154，来源姓名=John Magaro，来源出生年=1983，当前peopleid=16764
+  候选peopleid=9325，姓名=John Magaro，出生年=1983，出生年一致=True，同片同角色证据=[[2296, 'A']]
+TMDB=38666，来源姓名=Tania Raymonde，来源出生年=1988，当前peopleid=16772
+  候选peopleid=12141，姓名=Tania Raymonde，出生年=1988，出生年一致=True，同片同角色证据=[]
+TMDB=51894，来源姓名=J. A. Bayona，来源出生年=1975，当前peopleid=16825
+  候选peopleid=7146，姓名=Juan Antonio Bayona，出生年=1975，出生年一致=True，同片同角色证据=[[5126, 'D']]
+  候选peopleid=1020，姓名=J.A. Bayona，出生年=1975，出生年一致=True，同片同角色证据=[[5126, 'D']]
+TMDB=52479，来源姓名=Eli Craig，来源出生年=1972，当前peopleid=16830
+  候选peopleid=3062，姓名=Eli Craig，出生年=1972，出生年一致=True，同片同角色证据=[[2085, 'D']]
+TMDB=52605，来源姓名=Eva Longoria，来源出生年=1975，当前peopleid=16831
+  候选peopleid=8846，姓名=Eva Longoria，出生年=1975，出生年一致=True，同片同角色证据=[[1849, 'A']]
+TMDB=52745，来源姓名=Bruno Bichir，来源出生年=1967，当前peopleid=16833
+  候选peopleid=1334，姓名=Bruno Bichir，出生年=1967，出生年一致=True，同片同角色证据=[[8330, 'A'], [8892, 'A']]
+TMDB=52776，来源姓名=Dagmara Dominczyk，来源出生年=1976，当前peopleid=16836
+  候选peopleid=3747，姓名=Dagmara Dominczyk，出生年=1976，出生年一致=True，同片同角色证据=[[5200, 'A']]
+TMDB=54526，来源姓名=Paco Plaza，来源出生年=1973，当前peopleid=16855
+  候选peopleid=11625，姓名=Paco Plaza，出生年=1973，出生年一致=True，同片同角色证据=[[4228, 'D']]
+TMDB=54918，来源姓名=Vincent Elbaz，来源出生年=1971，当前peopleid=16862
+  候选peopleid=4132，姓名=Vincent Elbaz，出生年=1971，出生年一致=True，同片同角色证据=[[4201, 'A']]
+TMDB=55075，来源姓名=Jeff Wadlow，来源出生年=1976，当前peopleid=16864
+  候选peopleid=15218，姓名=Jeff Wadlow，出生年=1973，出生年一致=False，同片同角色证据=[[2078, 'D']]
+TMDB=55086，来源姓名=Cam Gigandet，来源出生年=1982，当前peopleid=16867
+  候选peopleid=5134，姓名=Cam Gigandet，出生年=1982，出生年一致=True，同片同角色证据=[[8392, 'A']]
+TMDB=58593，来源姓名=Ko Shibasaki，来源出生年=1981，当前peopleid=16909
+  候选peopleid=13439，姓名=Ko Shibasaki，出生年=1981，出生年一致=True，同片同角色证据=[[8293, 'A']]
+TMDB=59129，来源姓名=Óscar Jaenada，来源出生年=1975，当前peopleid=16916
+  候选peopleid=6812，姓名=Óscar Jaenada，出生年=1975，出生年一致=True，同片同角色证据=[[7692, 'A']]
+TMDB=59269，来源姓名=Elio Germano，来源出生年=1980，当前peopleid=16920
+  候选peopleid=5079，姓名=Elio Germano，出生年=1980，出生年一致=True，同片同角色证据=[]
+TMDB=59817，来源姓名=Jaimie Alexander，来源出生年=1984，当前peopleid=16924
+  候选peopleid=202，姓名=Jaimie Alexander，出生年=1984，出生年一致=True，同片同角色证据=[[6262, 'A'], [8856, 'A']]
+TMDB=63312，来源姓名=Yvonne Strahovski，来源出生年=1982，当前peopleid=16964
+  候选peopleid=14061，姓名=Yvonne Strahovski，出生年=1982，出生年一致=True，同片同角色证据=[[8723, 'A']]
+TMDB=63362，来源姓名=Ned Dennehy，来源出生年=1965，当前peopleid=16965
+  候选peopleid=3552，姓名=Ned Dennehy，出生年=1965，出生年一致=True，同片同角色证据=[]
+TMDB=63436，来源姓名=Gianna Jun，来源出生年=1981，当前peopleid=7162
+  候选peopleid=7160，姓名=Gianna Jun，出生年=1976，出生年一致=False，同片同角色证据=[[106, 'A']]
+TMDB=64227，来源姓名=Brandon Trost，来源出生年=1981，当前peopleid=16973
+  候选peopleid=14753，姓名=Brandon Trost，出生年=1981，出生年一致=True，同片同角色证据=[]
+TMDB=64439，来源姓名=Fan Bingbing，来源出生年=1981，当前peopleid=4332
+  候选peopleid=1361，姓名=Fanbing Bing，出生年=1981，出生年一致=True，同片同角色证据=[[9004, 'A']]
+TMDB=66525，来源姓名=Jesse García，来源出生年=1982，当前peopleid=16985
+  候选peopleid=4955，姓名=Jesse Garcia，出生年=1982，出生年一致=True，同片同角色证据=[[4568, 'A']]
+TMDB=69488，来源姓名=Nanni Moretti，来源出生年=1953，当前peopleid=17000
+  候选peopleid=10237，姓名=Nanni Moretti，出生年=1953，出生年一致=True，同片同角色证据=[[1995, 'A']]
+TMDB=71051，来源姓名=Wang Baoqiang，来源出生年=1984，当前peopleid=17007
+  候选peopleid=15309，姓名=Baoqiang Wang，出生年=1984，出生年一致=True，同片同角色证据=[[7237, 'A']]
+  候选peopleid=11887，姓名=Wangbao Qiang，出生年=1984，出生年一致=True，同片同角色证据=[[976, 'A'], [9052, 'A']]
+TMDB=71507，来源姓名=Marc-André Grondin，来源出生年=1984，当前peopleid=17012
+  候选peopleid=5518，姓名=Marc-André Grondin，出生年=1984，出生年一致=True，同片同角色证据=[[6655, 'A']]
+TMDB=72842，来源姓名=Christian Schwochow，来源出生年=1978，当前peopleid=17021
+  候选peopleid=13109，姓名=Christian Schwochow，出生年=1978，出生年一致=True，同片同角色证据=[]
+TMDB=74158，来源姓名=Katherine Parkinson，来源出生年=1978，当前peopleid=17028
+  候选peopleid=11261，姓名=Katherine Parkinson，出生年=1977，出生年一致=False，同片同角色证据=[[8989, 'A']]
+TMDB=74618，来源姓名=Katrina Bowden，来源出生年=1988，当前peopleid=17030
+  候选peopleid=1637，姓名=Katrina Bowden，出生年=1988，出生年一致=True，同片同角色证据=[[1965, 'A'], [2085, 'A']]
+TMDB=74688，来源姓名=Keke Palmer，来源出生年=1993，当前peopleid=17033
+  候选peopleid=11154，姓名=Keke Palmer，出生年=1993，出生年一致=True，同片同角色证据=[]
+TMDB=74862，来源姓名=Masanobu Ando，来源出生年=1975，当前peopleid=17035
+  候选peopleid=355，姓名=Masanobu Ando，出生年=1975，出生年一致=True，同片同角色证据=[]
+TMDB=74929，来源姓名=Madison Pettis，来源出生年=1998，当前peopleid=17036
+  候选peopleid=11498，姓名=Madison Pettis，出生年=1998，出生年一致=True，同片同角色证据=[[8676, 'A']]
+TMDB=74930，来源姓名=Hayes MacArthur，来源出生年=1977，当前peopleid=17037
+  候选peopleid=9048，姓名=Hayes MacArthur，出生年=1977，出生年一致=True，同片同角色证据=[[1737, 'A']]
+TMDB=75043，来源姓名=Peter Flinth，来源出生年=1964，当前peopleid=17041
+  候选peopleid=4591，姓名=Peter Flinth，出生年=1964，出生年一致=True，同片同角色证据=[[1845, 'D']]
+TMDB=75604，来源姓名=Yul Vazquez，来源出生年=1965，当前peopleid=17044
+  候选peopleid=15032，姓名=Yul Vazquez，出生年=1965，出生年一致=True，同片同角色证据=[[1827, 'A']]
+TMDB=76110，来源姓名=Stephen Amell，来源出生年=1981，当前peopleid=17050
+  候选peopleid=290，姓名=Stephen Amell，出生年=1981，出生年一致=True，同片同角色证据=[[8594, 'A']]
+TMDB=77923，来源姓名=Kazuya Tsurumaki，来源出生年=1966，当前peopleid=17062
+  候选peopleid=14795，姓名=Kazuya Tsurumaki，出生年=1966，出生年一致=True，同片同角色证据=[[4001, 'D'], [7827, 'D'], [7828, 'D']]
+TMDB=77927，来源姓名=Megumi Ogata，来源出生年=1965，当前peopleid=17063
+  候选peopleid=10944，姓名=Megumi Ogata，出生年=1965，出生年一致=True，同片同角色证据=[[4001, 'A'], [7827, 'A'], [7828, 'A']]
+TMDB=77964，来源姓名=Mike Barker，来源出生年=1965，当前peopleid=17065
+  候选peopleid=883，姓名=Mike Barker，出生年=1965，出生年一致=True，同片同角色证据=[[1989, 'D']]
+TMDB=78329，来源姓名=Lorraine Ashbourne，来源出生年=1961，当前peopleid=17074
+  候选peopleid=537，姓名=Lorraine Ashbourne，出生年=1961，出生年一致=True，同片同角色证据=[[2625, 'A']]
+TMDB=80737，来源姓名=Carlos Espejel，来源出生年=1972，当前peopleid=17096
+  候选peopleid=4244，姓名=Carlos Espejel，出生年=1972，出生年一致=True，同片同角色证据=[[8330, 'A'], [8892, 'A']]
+TMDB=80738，来源姓名=Angélica Vale，来源出生年=1975，当前peopleid=17097
+  候选peopleid=14943，姓名=Angélica Vale，出生年=1975，出生年一致=True，同片同角色证据=[[8330, 'A']]
+TMDB=80978，来源姓名=Brian Goodman，来源出生年=1963，当前peopleid=17101
+  候选peopleid=5283，姓名=Brian Goodman，出生年=1963，出生年一致=True，同片同角色证据=[[5623, 'D']]
+TMDB=81133，来源姓名=Amy Acker，来源出生年=1976，当前peopleid=17105
+  候选peopleid=52，姓名=Amy Acker，出生年=1976，出生年一致=True，同片同角色证据=[]
+TMDB=82104，来源姓名=Danai Gurira，来源出生年=1978，当前peopleid=17117
+  候选peopleid=5588，姓名=Danai Gurira，出生年=1978，出生年一致=True，同片同角色证据=[[9202, 'A']]
+TMDB=82288，来源姓名=Jackie Berroyer，来源出生年=1946，当前peopleid=17120
+  候选peopleid=1246，姓名=Jackie Berroyer，出生年=1946，出生年一致=True，同片同角色证据=[[4201, 'A']]
+TMDB=82700，来源姓名=Mario Casas，来源出生年=1986，当前peopleid=17122
+  候选peopleid=2239，姓名=Mario Casas，出生年=1986，出生年一致=True，同片同角色证据=[[7884, 'A']]
+TMDB=83271，来源姓名=Glen Powell，来源出生年=1988，当前peopleid=17129
+  候选peopleid=11733，姓名=Glen Powell，出生年=1988，出生年一致=True，同片同角色证据=[[8989, 'A']]
+TMDB=83768，来源姓名=Yuko Miyamura，来源出生年=1972，当前peopleid=17132
+  候选peopleid=10077，姓名=Yūko Miyamura，出生年=1972，出生年一致=True，同片同角色证据=[[4001, 'A']]
+TMDB=84507，来源姓名=Kazuya Nakai，来源出生年=1967，当前peopleid=17145
+  候选peopleid=10495，姓名=Kazuya Nakai，出生年=1967，出生年一致=True，同片同角色证据=[[8322, 'A'], [9069, 'A'], [9070, 'A']]
+TMDB=84933，来源姓名=Mary J. Blige，来源出生年=1971，当前peopleid=17154
+  候选peopleid=1450，姓名=Mary J. Blige，出生年=1971，出生年一致=True，同片同角色证据=[]
+TMDB=85477，来源姓名=Trace Adkins，来源出生年=1962，当前peopleid=17159
+  候选peopleid=87，姓名=Trace Adkins，出生年=1962，出生年一致=True，同片同角色证据=[[4803, 'A']]
+TMDB=86498，来源姓名=Gabriel Iglesias，来源出生年=1976，当前peopleid=17165
+  候选peopleid=6639，姓名=Gabriel Iglesias，出生年=1976，出生年一致=True，同片同角色证据=[[1737, 'A']]
+TMDB=86653，来源姓名=Carter Jenkins，来源出生年=1991，当前peopleid=17167
+  候选peopleid=6927，姓名=Carter Jenkins，出生年=1991，出生年一致=True，同片同角色证据=[[1784, 'A']]
+TMDB=86654，来源姓名=Austin Butler，来源出生年=1991，当前peopleid=17168
+  候选peopleid=1982，姓名=Austin Butler，出生年=1991，出生年一致=True，同片同角色证据=[[1784, 'A']]
+TMDB=87341，来源姓名=Selton Mello，来源出生年=1972，当前peopleid=17174
+  候选peopleid=9811，姓名=Selton Mello，出生年=1972，出生年一致=True，同片同角色证据=[]
+TMDB=89843，来源姓名=Oscar Kightley，来源出生年=1969，当前peopleid=17196
+  候选peopleid=7589，姓名=Oscar Kightley，出生年=1969，出生年一致=True，同片同角色证据=[[7056, 'A']]
+TMDB=90133，来源姓名=Akemi Okamura，来源出生年=1969，当前peopleid=17197
+  候选peopleid=10974，姓名=Akemi Okamura，出生年=1969，出生年一致=True，同片同角色证据=[[8322, 'A'], [9069, 'A'], [9070, 'A']]
+TMDB=90496，来源姓名=Masako Nozawa，来源出生年=1936，当前peopleid=17199
+  候选peopleid=10819，姓名=Masako Nozawa，出生年=1936，出生年一致=True，同片同角色证据=[[2172, 'A'], [7792, 'A']]
+TMDB=90561，来源姓名=Shuichi Ikeda，来源出生年=1949，当前peopleid=17203
+  候选peopleid=6645，姓名=Shūichi Ikeda，出生年=1949，出生年一致=True，同片同角色证据=[[7768, 'A']]
+TMDB=93377，来源姓名=Janel Parrish，来源出生年=1988，当前peopleid=17224
+  候选peopleid=11271，姓名=Janel Parrish，出生年=1988，出生年一致=True，同片同角色证据=[[1870, 'A']]
+TMDB=93999，来源姓名=Park Hee-soon，来源出生年=1970，当前peopleid=17232
+  候选peopleid=11221，姓名=Hee-soon Park，出生年=1970，出生年一致=True，同片同角色证据=[[8902, 'A']]
+TMDB=96614，来源姓名=Song Jia，来源出生年=1980，当前peopleid=17253
+  候选peopleid=6969，姓名=Song Jia，出生年=1980，出生年一致=True，同片同角色证据=[[5675, 'A'], [9004, 'A']]
+  候选peopleid=13787，姓名=Jia Song，出生年=1980，出生年一致=True，同片同角色证据=[[8485, 'A']]
+TMDB=111640，来源姓名=Munetaka Aoki，来源出生年=1980，当前peopleid=17319
+  候选peopleid=418，姓名=Munetaka Aoki，出生年=1980，出生年一致=True，同片同角色证据=[]
+TMDB=111683，来源姓名=Jason Mantzoukas，来源出生年=1972，当前peopleid=17321
+  候选peopleid=9474，姓名=Jason Mantzoukas，出生年=1972，出生年一致=True，同片同角色证据=[[8625, 'A']]
+TMDB=113224，来源姓名=Michaela Watkins，来源出生年=1971，当前peopleid=17329
+  候选peopleid=15410，姓名=Michaela Watkins，出生年=1971，出生年一致=True，同片同角色证据=[[8625, 'A']]
+TMDB=114366，来源姓名=Checco Zalone，来源出生年=1977，当前peopleid=17340
+  候选peopleid=16218，姓名=Checco Zalone，出生年=1977，出生年一致=True，同片同角色证据=[[2017, 'A'], [6808, 'A'], [7690, 'A']]
+TMDB=114460，来源姓名=Alexandra Jiménez，来源出生年=1980，当前peopleid=17342
+  候选peopleid=6983，姓名=Alexandra Jiménez，出生年=1980，出生年一致=True，同片同角色证据=[[8517, 'A']]
+TMDB=115290，来源姓名=Lee Sun-kyun，来源出生年=1975，当前peopleid=17346
+  候选peopleid=8443，姓名=Sun-kyun Lee，出生年=1975，出生年一致=True，同片同角色证据=[[9175, 'A']]
+TMDB=118178，来源姓名=Virginie Efira，来源出生年=1977，当前peopleid=17358
+  候选peopleid=4082，姓名=Virginie Efira，出生年=1977，出生年一致=True，同片同角色证据=[[8108, 'A']]
+TMDB=118606，来源姓名=Janus Metz，来源出生年=1974，当前peopleid=17363
+  候选peopleid=11382，姓名=Janus Metz Pedersen，出生年=1974，出生年一致=True，同片同角色证据=[[7326, 'D']]
+TMDB=118711，来源姓名=Xu Zheng，来源出生年=1972，当前peopleid=17364
+  候选peopleid=16302，姓名=Xu Zheng，出生年=1972，出生年一致=True，同片同角色证据=[[9094, 'A']]
+TMDB=119199，来源姓名=Claude Perron，来源出生年=1966，当前peopleid=17370
+  候选peopleid=11451，姓名=Claude Perron，出生年=1966，出生年一致=True，同片同角色证据=[[2223, 'A']]
+TMDB=124402，来源姓名=Masaki Okada，来源出生年=1989，当前peopleid=17406
+  候选peopleid=10968，姓名=Masaki Okada，出生年=1989，出生年一致=True，同片同角色证据=[[7313, 'A'], [8000, 'A']]
+TMDB=124644，来源姓名=Lio Tipton，来源出生年=1988，当前peopleid=17407
+  候选peopleid=14592，姓名=Analeigh Tipton，出生年=1988，出生年一致=True，同片同角色证据=[[8927, 'A']]
+TMDB=124748，来源姓名=Chris Renaud，来源出生年=1966，当前peopleid=17410
+  候选peopleid=12257，姓名=Chris Renaud，出生年=1966，出生年一致=True，同片同角色证据=[[2170, 'D']]
+TMDB=126486，来源姓名=Riccardo Milani，来源出生年=1958，当前peopleid=17420
+  候选peopleid=9928，姓名=Riccardo Milani，出生年=1958，出生年一致=True，同片同角色证据=[[5671, 'D']]
+TMDB=126778，来源姓名=Eddie Peng Yu-Yan，来源出生年=1982，当前peopleid=17423
+  候选peopleid=11409，姓名=Eddie Peng，出生年=1982，出生年一致=True，同片同角色证据=[[987, 'A'], [9013, 'A'], [9028, 'A'], [9052, 'A']]
+TMDB=128026，来源姓名=Huang Bo，来源出生年=1974，当前peopleid=17433
+  候选peopleid=1478，姓名=Huang Bo，出生年=1974，出生年一致=True，同片同角色证据=[[9094, 'A']]
+TMDB=128629，来源姓名=Crystal Reed，来源出生年=1985，当前peopleid=17438
+  候选peopleid=12189，姓名=Crystal Reed，出生年=1985，出生年一致=True，同片同角色证据=[[8191, 'A']]
+TMDB=130984，来源姓名=Jerry Lee，来源出生年=1978，当前peopleid=17450
+  候选peopleid=8593，姓名=Chen Li，出生年=1978，出生年一致=True，同片同角色证据=[[9089, 'A']]
+TMDB=137467，来源姓名=Ben Wheatley，来源出生年=1972，当前peopleid=17484
+  候选peopleid=15570，姓名=Ben Wheatley，出生年=1972，出生年一致=True，同片同角色证据=[[5972, 'D']]
+TMDB=138781，来源姓名=Robert Eggers，来源出生年=1983，当前peopleid=17488
+  候选peopleid=4091，姓名=Robert Eggers，出生年=1983，出生年一致=True，同片同角色证据=[[6356, 'D']]
+TMDB=142776，来源姓名=Sylvain Marcel，来源出生年=1964，当前peopleid=17514
+  候选peopleid=9489，姓名=Sylvain Marcel，出生年=1964，出生年一致=True，同片同角色证据=[[12, 'A']]
+TMDB=144216，来源姓名=Ciara Bravo，来源出生年=1997，当前peopleid=17523
+  候选peopleid=1723，姓名=Ciara Bravo，出生年=1997，出生年一致=True，同片同角色证据=[[7626, 'A']]
+TMDB=144536，来源姓名=Shinsuke Sato，来源出生年=1970，当前peopleid=17526
+  候选peopleid=12960，姓名=Shinsuke Sato，出生年=1970，出生年一致=True，同片同角色证据=[[7893, 'D']]
+TMDB=148881，来源姓名=Aarif Rahman，来源出生年=1987，当前peopleid=17560
+  候选peopleid=11968，姓名=Aarif Rahman，出生年=1987，出生年一致=True，同片同角色证据=[[1977, 'A'], [6208, 'A'], [9031, 'A']]
+  候选peopleid=8376，姓名=Aarif Lee，出生年=1987，出生年一致=True，同片同角色证据=[[9031, 'A']]
+TMDB=150698，来源姓名=Song Joong-ki，来源出生年=1985，当前peopleid=17570
+  候选peopleid=13788，姓名=Joong-ki Song，出生年=1985，出生年一致=True，同片同角色证据=[[7546, 'A'], [8614, 'A']]
+TMDB=154000，来源姓名=Essence Atkins，来源出生年=1972，当前peopleid=17573
+  候选peopleid=585，姓名=Essence Atkins，出生年=1972，出生年一致=True，同片同角色证据=[[1737, 'A']]
+TMDB=161932，来源姓名=Jim Rash，来源出生年=1971，当前peopleid=17585
+  候选peopleid=12100，姓名=Jim Rash，出生年=1971，出生年一致=True，同片同角色证据=[[5981, 'D']]
+TMDB=164094，来源姓名=Marin Ireland，来源出生年=1979，当前peopleid=17587
+  候选peopleid=6708，姓名=Marin Ireland，出生年=1979，出生年一致=True，同片同角色证据=[[3244, 'A']]
+TMDB=165424，来源姓名=Danny Sapani，来源出生年=1970，当前peopleid=17590
+  候选peopleid=12920，姓名=Danny Sapani，出生年=1970，出生年一致=True，同片同角色证据=[[7321, 'A']]
+TMDB=167564，来源姓名=Paul Sparks，来源出生年=1971，当前peopleid=17593
+  候选peopleid=13836，姓名=Paul Sparks，出生年=1971，出生年一致=True，同片同角色证据=[[3244, 'A']]
+TMDB=183812，来源姓名=Jason O'Mara，来源出生年=1972，当前peopleid=17614
+  候选peopleid=10898，姓名=Jason O'Mara，出生年=1972，出生年一致=True，同片同角色证据=[[7321, 'A']]
+TMDB=188229，来源姓名=Mr. Lawrence，来源出生年=1969，当前peopleid=17621
+  候选peopleid=8307，姓名=Doug Lawrence，出生年=1969，出生年一致=True，同片同角色证据=[[8810, 'A']]
+TMDB=191228，来源姓名=Victoria Justice，来源出生年=1993，当前peopleid=17625
+  候选peopleid=7180，姓名=Victoria Justice，出生年=1993，出生年一致=True，同片同角色证据=[[9041, 'A']]
+TMDB=198847，来源姓名=Jessie T. Usher，来源出生年=1992，当前peopleid=14922
+  候选peopleid=14921，姓名=Jessie Usher，出生年=1992，出生年一致=True，同片同角色证据=[]
+TMDB=202032，来源姓名=Ralph Ineson，来源出生年=1969，当前peopleid=17632
+  候选peopleid=6678，姓名=Ralph Ineson，出生年=1969，出生年一致=True，同片同角色证据=[[6356, 'A']]
+TMDB=221115，来源姓名=Daren Kagasoff，来源出生年=1987，当前peopleid=17693
+  候选peopleid=7195，姓名=Daren Kagasoff，出生年=1987，出生年一致=True，同片同角色证据=[[8331, 'A']]
+TMDB=221980，来源姓名=Nathan Stewart-Jarrett，来源出生年=1985，当前peopleid=17701
+  候选peopleid=14007，姓名=Nathan Stewart-Jarrett，出生年=1985，出生年一致=True，同片同角色证据=[[2937, 'A']]
+TMDB=223532，来源姓名=Grégory Gadebois，来源出生年=1976，当前peopleid=17708
+  候选peopleid=4878，姓名=Grégory Gadebois，出生年=1976，出生年一致=True，同片同角色证据=[[2850, 'A']]
+TMDB=230659，来源姓名=Takeru Satoh，来源出生年=1989，当前peopleid=17745
+  候选peopleid=12962，姓名=Takeru Satoh，出生年=1989，出生年一致=True，同片同角色证据=[]
+TMDB=232006，来源姓名=Nat Wolff，来源出生年=1994，当前peopleid=17754
+  候选peopleid=15781，姓名=Nat Wolff，出生年=1994，出生年一致=True，同片同角色证据=[[1786, 'A']]
+TMDB=233590，来源姓名=Yoshitsugu Matsuoka，来源出生年=1986，当前peopleid=17764
+  候选peopleid=9693，姓名=Yoshitsugu Matsuoka，出生年=1986，出生年一致=True，同片同角色证据=[[8576, 'A']]
+TMDB=444211，来源姓名=Shelley Hennig，来源出生年=1987，当前peopleid=17805
+  候选peopleid=6089，姓名=Shelley Hennig，出生年=1987，出生年一致=True，同片同角色证据=[[8331, 'A']]
+TMDB=452205，来源姓名=Bobby Moynihan，来源出生年=1977，当前peopleid=17811
+  候选peopleid=10328，姓名=Bobby Moynihan，出生年=1977，出生年一致=True，同片同角色证据=[[8802, 'A']]
+TMDB=459980，来源姓名=André Holland，来源出生年=1979，当前peopleid=17815
+  候选peopleid=6292，姓名=André Holland，出生年=1979，出生年一致=True，同片同角色证据=[[5467, 'A']]
+TMDB=531736，来源姓名=Lee Je-hoon，来源出生年=1984，当前peopleid=17834
+  候选peopleid=8408，姓名=Je-hoon Lee，出生年=1984，出生年一致=True，同片同角色证据=[[7584, 'A']]
+TMDB=545087，来源姓名=Jaime Camil，来源出生年=1973，当前peopleid=17848
+  候选peopleid=2061，姓名=Jaime Camil，出生年=1973，出生年一致=True，同片同角色证据=[[2200, 'A']]
+TMDB=572043，来源姓名=Yang Mi，来源出生年=1986，当前peopleid=16010
+  候选peopleid=9895，姓名=Yang Mi，出生年=1986，出生年一致=True，同片同角色证据=[]
+TMDB=586757，来源姓名=Adèle Exarchopoulos，来源出生年=1993，当前peopleid=17907
+  候选peopleid=4294，姓名=Adèle Exarchopoulos，出生年=1993，出生年一致=True，同片同角色证据=[[1946, 'A']]
+TMDB=928906，来源姓名=Juliet Rylance，来源出生年=1979，当前peopleid=17942
+  候选peopleid=12757，姓名=Juliet Rylance，出生年=1979，出生年一致=True，同片同角色证据=[[7525, 'A']]
+TMDB=931254，来源姓名=Tse Kwan-Ho，来源出生年=1963，当前peopleid=17959
+  候选peopleid=14780，姓名=Tse Kwan Ho，出生年=1963，出生年一致=True，同片同角色证据=[[2568, 'A']]
+TMDB=932533，来源姓名=Stefano Sollima，来源出生年=1966，当前peopleid=17967
+  候选peopleid=13759，姓名=Stefano Sollima，出生年=1966，出生年一致=True，同片同角色证据=[[1754, 'D']]
+TMDB=932967，来源姓名=Mahershala Ali，来源出生年=1974，当前peopleid=17970
+  候选peopleid=215，姓名=Mahershala Ali，出生年=1974，出生年一致=True，同片同角色证据=[[5467, 'A']]
+TMDB=940339，来源姓名=Sean Lau Ching-Wan，来源出生年=1964，当前peopleid=18000
+  候选peopleid=8267，姓名=Sean Lau，出生年=1964，出生年一致=True，同片同角色证据=[[1982, 'A'], [9098, 'A']]
+TMDB=970753，来源姓名=Maite Perroni，来源出生年=1983，当前peopleid=18029
+  候选peopleid=11452，姓名=Maite Perroni，出生年=1983，出生年一致=True，同片同角色证据=[[8892, 'A']]
+TMDB=973667，来源姓名=Rosa Salazar，来源出生年=1985，当前peopleid=18033
+  候选peopleid=12829，姓名=Rosa Salazar，出生年=1985，出生年一致=True，同片同角色证据=[]
+TMDB=1005852，来源姓名=Janelle Monáe，来源出生年=1985，当前peopleid=18064
+  候选peopleid=10171，姓名=Janelle Monáe，出生年=1985，出生年一致=True，同片同角色证据=[[5467, 'A'], [5737, 'A']]
+TMDB=1008607，来源姓名=Sophie Nélisse，来源出生年=2000，当前peopleid=18068
+  候选peopleid=10846，姓名=Sophie Nélisse，出生年=2000，出生年一致=True，同片同角色证据=[[2829, 'A']]
+TMDB=1024395，来源姓名=Don Lee，来源出生年=1971，当前peopleid=18089
+  候选peopleid=9027，姓名=Dong-seok Ma，出生年=1971，出生年一致=True，同片同角色证据=[[8768, 'A']]
+TMDB=1030512，来源姓名=Dayo Okeniyi，来源出生年=1988，当前peopleid=18103
+  候选peopleid=10977，姓名=Dayo Okeniyi，出生年=1988，出生年一致=True，同片同角色证据=[[8596, 'A']]
+TMDB=1042728，来源姓名=Úrsula Corberó，来源出生年=1989，当前peopleid=18119
+  候选peopleid=2958，姓名=Úrsula Corberó，出生年=1989，出生年一致=True，同片同角色证据=[[8361, 'A']]
+TMDB=1062343，来源姓名=Kanna Hashimoto，来源出生年=1999，当前peopleid=18146
+  候选peopleid=5919，姓名=Kanna Hashimoto，出生年=1999，出生年一致=True，同片同角色证据=[[7313, 'A']]
+TMDB=1072776，来源姓名=Ayana Taketatsu，来源出生年=1989，当前peopleid=18161
+  候选peopleid=14308，姓名=Ayana Taketatsu，出生年=1989，出生年一致=True，同片同角色证据=[[8576, 'A']]
+TMDB=1083010，来源姓名=Letitia Wright，来源出生年=1993，当前peopleid=18184
+  候选peopleid=15870，姓名=Letitia Wright，出生年=1993，出生年一致=True，同片同角色证据=[[9202, 'A']]
+TMDB=1121169，来源姓名=Izïa Higelin，来源出生年=1990，当前peopleid=18242
+  候选peopleid=6772，姓名=Izïa，出生年=1990，出生年一致=True，同片同角色证据=[[6574, 'A']]
+TMDB=1149129，来源姓名=Alfonso Dosal，来源出生年=1985，当前peopleid=18290
+  候选peopleid=3810，姓名=Alfonso Dosal，出生年=1985，出生年一致=True，同片同角色证据=[[7945, 'A']]
+TMDB=1152019，来源姓名=Ashton Sanders，来源出生年=1995，当前peopleid=18299
+  候选peopleid=12875，姓名=Ashton Sanders，出生年=1995，出生年一致=True，同片同角色证据=[[5467, 'A']]
+TMDB=1173214，来源姓名=Tong Liya，来源出生年=1984，当前peopleid=18337
+  候选peopleid=15958，姓名=Tongli Ya，出生年=1984，出生年一致=True，同片同角色证据=[[9088, 'A']]
+TMDB=1181313，来源姓名=Maisie Williams，来源出生年=1997，当前peopleid=18356
+  候选peopleid=15666，姓名=Maisie Williams，出生年=1997，出生年一致=True，同片同角色证据=[]
+TMDB=1181329，来源姓名=Timothy Simons，来源出生年=1978，当前peopleid=18359
+  候选peopleid=13592，姓名=Timothy Simons，出生年=1970，出生年一致=False，同片同角色证据=[[6571, 'A']]
+TMDB=1183917，来源姓名=Lily Gladstone，来源出生年=1986，当前peopleid=18371
+  候选peopleid=5193，姓名=Lily Gladstone，出生年=1986，出生年一致=True，同片同角色证据=[[5468, 'A']]
+TMDB=1222596，来源姓名=Justin Hartley，来源出生年=1977，当前peopleid=18452
+  候选peopleid=5896，姓名=Justin Hartley，出生年=1977，出生年一致=True，同片同角色证据=[[7702, 'A']]
+TMDB=1248340，来源姓名=Haruka Tomatsu，来源出生年=1990，当前peopleid=18509
+  候选peopleid=14636，姓名=Haruka Tomatsu，出生年=1990，出生年一致=True，同片同角色证据=[[8576, 'A'], [8962, 'A']]
+TMDB=1277364，来源姓名=Jack Griffo，来源出生年=1996，当前peopleid=18586
+  候选peopleid=5503，姓名=Jack Griffo，出生年=1996，出生年一致=True，同片同角色证据=[[7626, 'A']]
+TMDB=1277583，来源姓名=Bianca A. Santos，来源出生年=1990，当前peopleid=18587
+  候选peopleid=12910，姓名=Bianca A. Santos，出生年=1990，出生年一致=True，同片同角色证据=[[8331, 'A']]
+TMDB=1279598，来源姓名=Ryan Zheng，来源出生年=1986，当前peopleid=7200
+  候选peopleid=16300，姓名=Kai Zheng，出生年=1986，出生年一致=True，同片同角色证据=[[987, 'A']]
+TMDB=1299243，来源姓名=Uhm Ji-won，来源出生年=1977，当前peopleid=18652
+  候选peopleid=14882，姓名=Ji-won Uhm，出生年=1977，出生年一致=True，同片同角色证据=[[6408, 'A']]
+TMDB=1299287，来源姓名=Jin Goo，来源出生年=1980，当前peopleid=18654
+  候选peopleid=6987，姓名=Goo Jin，出生年=1980，出生年一致=True，同片同角色证据=[[7510, 'A'], [8294, 'A']]
+TMDB=1344903，来源姓名=Yu Hewei，来源出生年=1971，当前peopleid=18741
+  候选peopleid=16159，姓名=Hewei Yu，出生年=1971，出生年一致=True，同片同角色证据=[[7352, 'A'], [9040, 'A']]
+TMDB=1350469，来源姓名=Andrew Bachelor，来源出生年=1988，当前peopleid=18757
+  候选peopleid=695，姓名=Andrew Bachelor，出生年=1988，出生年一致=True，同片同角色证据=[[7850, 'A']]
+TMDB=1363054，来源姓名=Cosmo Jarvis，来源出生年=1989，当前peopleid=18787
+  候选peopleid=6882，姓名=Cosmo Jarvis，出生年=1989，出生年一致=True，同片同角色证据=[[6970, 'A']]
+TMDB=1371049，来源姓名=Billy Howle，来源出生年=1989，当前peopleid=18811
+  候选peopleid=6436，姓名=Billy Howle，出生年=1989，出生年一致=True，同片同角色证据=[[7327, 'A']]
+TMDB=1373737，来源姓名=Florence Pugh，来源出生年=1996，当前peopleid=18822
+  候选peopleid=11838，姓名=Florence Pugh，出生年=1996，出生年一致=True，同片同角色证据=[[6970, 'A']]
+TMDB=1397778，来源姓名=Anya Taylor-Joy，来源出生年=1996，当前peopleid=18884
+  候选peopleid=14427，姓名=Anya Taylor-Joy，出生年=1996，出生年一致=True，同片同角色证据=[[6356, 'A']]
+TMDB=1399531，来源姓名=Billie Lourd，来源出生年=1992，当前peopleid=18888
+  候选peopleid=8878，姓名=Billie Lourd，出生年=1992，出生年一致=True，同片同角色证据=[]
+TMDB=1423519，来源姓名=Oona Laurence，来源出生年=2002，当前peopleid=18935
+  候选peopleid=8279，姓名=Oona Laurence，出生年=2002，出生年一致=True，同片同角色证据=[[8015, 'A']]
+TMDB=1440574，来源姓名=Charlie Plummer，来源出生年=1999，当前peopleid=18963
+  候选peopleid=11636，姓名=Charlie Plummer，出生年=1999，出生年一致=True，同片同角色证据=[[8991, 'A']]
+TMDB=1447932，来源姓名=Winston Duke，来源出生年=1986，当前peopleid=18979
+  候选peopleid=3933，姓名=Winston Duke，出生年=1986，出生年一致=True，同片同角色证据=[[9202, 'A']]
+TMDB=1483976，来源姓名=Maddie Ziegler，来源出生年=2002，当前peopleid=19065
+  候选peopleid=16324，姓名=Maddie Ziegler，出生年=2002，出生年一致=True，同片同角色证据=[[5945, 'A']]
+TMDB=1505938，来源姓名=Karla Sofía Gascón，来源出生年=1972，当前peopleid=19112
+  候选peopleid=5002，姓名=Carlos Gascón，出生年=1972，出生年一致=True，同片同角色证据=[[8295, 'A']]
+TMDB=1544991，来源姓名=Jang Jae-hyun，来源出生年=1981，当前peopleid=19197
+  候选peopleid=6855，姓名=Jae-hyun Jang，出生年=1981，出生年一致=True，同片同角色证据=[[8780, 'D']]
+TMDB=1573819，来源姓名=Liu Haoran，来源出生年=1997，当前peopleid=19243
+  候选peopleid=8736，姓名=Haoran Liu，出生年=1997，出生年一致=True，同片同角色证据=[[7237, 'A'], [9096, 'A']]
+TMDB=1631759，来源姓名=Alexander Petrov，来源出生年=1989，当前peopleid=19325
+  候选peopleid=11491，姓名=Alexander Petrov，出生年=1989，出生年一致=True，同片同角色证据=[]
+TMDB=1785744，来源姓名=Karry Wang，来源出生年=1999，当前peopleid=19581
+  候选peopleid=7199，姓名=Wangjun Kai，出生年=1999，出生年一致=True，同片同角色证据=[[7352, 'A']]
+TMDB=2223265，来源姓名=Jackson Yee，来源出生年=2000，当前peopleid=20057
+  候选peopleid=16067，姓名=Jackson Yi，出生年=2000，出生年一致=True，同片同角色证据=[[7352, 'A']]
+TMDB=2368848，来源姓名=Chen Hao，来源出生年=1979，当前peopleid=20177
+  候选peopleid=5787，姓名=Chen Hao，出生年=1979，出生年一致=True，同片同角色证据=[]

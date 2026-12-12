@@ -1,0 +1,15 @@
+{
+  "basis": "Saved preferences, full SQL contribution explanations, movie descriptions and user whole-list feedback. No new model or ranking changes.",
+  "strengths": [
+    "Before Midnight and Before Sunset are directly supported by Before Sunrise content, director and named actor Julie Delpy.",
+    "La Rupture has content support from The Bold the Corrupt and the Beautiful, There Is Still Tomorrow, and Her Story.",
+    "Each top10 score is primarily supported by content, with genre and person contributions as applicable."
+  ],
+  "limitations": [
+    "The ten selections contain no Chinese-language movie despite several such liked films and named performers in the input.",
+    "Four results are from1970 or earlier; this is a coverage observation, not evidence the user dislikes older films.",
+    "Some content links may be superficial: Thelma and Louise supplies0.89 to Before Midnight, and Legally Blonde supplies0.89 to Episode; semantic relevance requires human review.",
+    "Acceptable whole-list feedback supports limited usability, not proof each selection is liked or the coefficient is optimal."
+  ],
+  "conclusion": "Explainable and acceptable to the user, with narrow coverage and uncertain relevance for some individual matches."
+}

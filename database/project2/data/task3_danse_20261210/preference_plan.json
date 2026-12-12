@@ -1,0 +1,748 @@
+{
+  "user_name": "danse",
+  "movies": [
+    {
+      "sample_no": 1,
+      "chinese_title": "沙丘",
+      "year": 2021,
+      "tmdb_id": 438631,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {}
+    },
+    {
+      "sample_no": 2,
+      "chinese_title": "爱在黎明破晓前",
+      "year": 1995,
+      "tmdb_id": 76,
+      "liked": true,
+      "aspect_flags": "++++",
+      "named_people": {
+        "4": [
+          "Julie Delpy"
+        ]
+      }
+    },
+    {
+      "sample_no": 3,
+      "chinese_title": "让子弹飞",
+      "year": 2010,
+      "tmdb_id": 51533,
+      "liked": true,
+      "aspect_flags": "+++?",
+      "named_people": {}
+    },
+    {
+      "sample_no": 4,
+      "chinese_title": "浪浪山的小妖怪",
+      "year": 2025,
+      "tmdb_id": 1304434,
+      "liked": false,
+      "aspect_flags": "-+-+",
+      "named_people": {}
+    },
+    {
+      "sample_no": 5,
+      "chinese_title": "欢迎来龙餐馆",
+      "year": 2026,
+      "tmdb_id": 1391021,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {
+        "4": [
+          "沈腾",
+          "蒋奇明"
+        ]
+      }
+    },
+    {
+      "sample_no": 6,
+      "chinese_title": "过春天",
+      "year": 2018,
+      "tmdb_id": 543762,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {}
+    },
+    {
+      "sample_no": 7,
+      "chinese_title": "情书",
+      "year": 1995,
+      "tmdb_id": 47002,
+      "liked": false,
+      "aspect_flags": "-++?",
+      "named_people": {}
+    },
+    {
+      "sample_no": 8,
+      "chinese_title": "阿凡达3",
+      "year": 2025,
+      "tmdb_id": 83533,
+      "liked": false,
+      "aspect_flags": "-+--",
+      "named_people": {}
+    },
+    {
+      "sample_no": 9,
+      "chinese_title": "末路狂花",
+      "year": 1991,
+      "tmdb_id": 1541,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {}
+    },
+    {
+      "sample_no": 10,
+      "chinese_title": "好东西",
+      "year": 2024,
+      "tmdb_id": 1260951,
+      "liked": true,
+      "aspect_flags": "++++",
+      "named_people": {
+        "3": [
+          "邵艺辉"
+        ],
+        "4": [
+          "宋佳",
+          "钟楚曦"
+        ]
+      }
+    },
+    {
+      "sample_no": 11,
+      "chinese_title": "花束般的恋爱",
+      "year": 2021,
+      "tmdb_id": 695932,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {
+        "4": [
+          "有村架纯",
+          "菅田将晖"
+        ]
+      }
+    },
+    {
+      "sample_no": 12,
+      "chinese_title": "还有明天",
+      "year": 2023,
+      "tmdb_id": 1026227,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {}
+    },
+    {
+      "sample_no": 13,
+      "chinese_title": "哪吒之魔童闹海",
+      "year": 2025,
+      "tmdb_id": 980477,
+      "liked": false,
+      "aspect_flags": "----",
+      "named_people": {
+        "3": [
+          "饺子"
+        ]
+      }
+    },
+    {
+      "sample_no": 14,
+      "chinese_title": "哪吒闹海",
+      "year": 1979,
+      "tmdb_id": 74037,
+      "liked": true,
+      "aspect_flags": "++++",
+      "named_people": {}
+    },
+    {
+      "sample_no": 15,
+      "chinese_title": "我，许可",
+      "year": 2026,
+      "tmdb_id": 1546855,
+      "liked": false,
+      "aspect_flags": "-+?+",
+      "named_people": {
+        "4": [
+          "文淇"
+        ]
+      }
+    },
+    {
+      "sample_no": 16,
+      "chinese_title": "蓝色大门",
+      "year": 2002,
+      "tmdb_id": 44708,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {}
+    },
+    {
+      "sample_no": 17,
+      "chinese_title": "律政俏佳人",
+      "year": 2001,
+      "tmdb_id": 8835,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {}
+    },
+    {
+      "sample_no": 18,
+      "chinese_title": "血观音",
+      "year": 2017,
+      "tmdb_id": 478804,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {}
+    }
+  ],
+  "choices": [
+    {
+      "sample_no": 1,
+      "tmdb_id": 438631,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 1,
+      "tmdb_id": 438631,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 1,
+      "tmdb_id": 438631,
+      "aspectid": 4,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 2,
+      "tmdb_id": 76,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 2,
+      "tmdb_id": 76,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 2,
+      "tmdb_id": 76,
+      "aspectid": 3,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 2,
+      "tmdb_id": 76,
+      "aspectid": 4,
+      "person_name": "Julie Delpy",
+      "liked": true,
+      "peopleid": 3522,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 3,
+      "tmdb_id": 51533,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 3,
+      "tmdb_id": 51533,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 3,
+      "tmdb_id": 51533,
+      "aspectid": 3,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 4,
+      "tmdb_id": 1304434,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 4,
+      "tmdb_id": 1304434,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 4,
+      "tmdb_id": 1304434,
+      "aspectid": 3,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 4,
+      "tmdb_id": 1304434,
+      "aspectid": 4,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 5,
+      "tmdb_id": 1391021,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 5,
+      "tmdb_id": 1391021,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 5,
+      "tmdb_id": 1391021,
+      "aspectid": 4,
+      "person_name": "沈腾",
+      "liked": true,
+      "peopleid": 13396,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 5,
+      "tmdb_id": 1391021,
+      "aspectid": 4,
+      "person_name": "蒋奇明",
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": 3863054
+    },
+    {
+      "sample_no": 6,
+      "tmdb_id": 543762,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 6,
+      "tmdb_id": 543762,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 7,
+      "tmdb_id": 47002,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 7,
+      "tmdb_id": 47002,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 7,
+      "tmdb_id": 47002,
+      "aspectid": 3,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 8,
+      "tmdb_id": 83533,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 8,
+      "tmdb_id": 83533,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 8,
+      "tmdb_id": 83533,
+      "aspectid": 3,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 8,
+      "tmdb_id": 83533,
+      "aspectid": 4,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 9,
+      "tmdb_id": 1541,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 9,
+      "tmdb_id": 1541,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 10,
+      "tmdb_id": 1260951,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 10,
+      "tmdb_id": 1260951,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 10,
+      "tmdb_id": 1260951,
+      "aspectid": 3,
+      "person_name": "邵艺辉",
+      "liked": true,
+      "peopleid": 20725,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 10,
+      "tmdb_id": 1260951,
+      "aspectid": 4,
+      "person_name": "宋佳",
+      "liked": true,
+      "peopleid": 6969,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 10,
+      "tmdb_id": 1260951,
+      "aspectid": 4,
+      "person_name": "钟楚曦",
+      "liked": true,
+      "peopleid": 19623,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 11,
+      "tmdb_id": 695932,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 11,
+      "tmdb_id": 695932,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 11,
+      "tmdb_id": 695932,
+      "aspectid": 4,
+      "person_name": "有村架纯",
+      "liked": true,
+      "peopleid": 470,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 11,
+      "tmdb_id": 695932,
+      "aspectid": 4,
+      "person_name": "菅田将晖",
+      "liked": true,
+      "peopleid": 14124,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 12,
+      "tmdb_id": 1026227,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 12,
+      "tmdb_id": 1026227,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 13,
+      "tmdb_id": 980477,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 13,
+      "tmdb_id": 980477,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 13,
+      "tmdb_id": 980477,
+      "aspectid": 3,
+      "person_name": "饺子",
+      "liked": false,
+      "peopleid": 20171,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 13,
+      "tmdb_id": 980477,
+      "aspectid": 4,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 14,
+      "tmdb_id": 74037,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 14,
+      "tmdb_id": 74037,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 14,
+      "tmdb_id": 74037,
+      "aspectid": 3,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 14,
+      "tmdb_id": 74037,
+      "aspectid": 4,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 15,
+      "tmdb_id": 1546855,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": false,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 15,
+      "tmdb_id": 1546855,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 15,
+      "tmdb_id": 1546855,
+      "aspectid": 4,
+      "person_name": "文淇",
+      "liked": true,
+      "peopleid": 2532,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 16,
+      "tmdb_id": 44708,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 16,
+      "tmdb_id": 44708,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 17,
+      "tmdb_id": 8835,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 17,
+      "tmdb_id": 8835,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 17,
+      "tmdb_id": 8835,
+      "aspectid": 4,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 18,
+      "tmdb_id": 478804,
+      "aspectid": 1,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 18,
+      "tmdb_id": 478804,
+      "aspectid": 2,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    },
+    {
+      "sample_no": 18,
+      "tmdb_id": 478804,
+      "aspectid": 4,
+      "person_name": null,
+      "liked": true,
+      "peopleid": null,
+      "person_tmdb_id": null
+    }
+  ],
+  "expected_ratings": 18,
+  "expected_choices": 59,
+  "positive_movies": 13,
+  "negative_movies": 5,
+  "positive_choices": 48,
+  "negative_choices": 11,
+  "policy": {
+    "circle": "unexpressed; no scoring row",
+    "repeated_dislike": "single negative vote",
+    "overall": "store parent attitude; score only specific aspects when present",
+    "versions": {
+      "沙丘": "2021",
+      "情书": "1995 Japan",
+      "哪吒闹海": "1979 animation",
+      "末路狂花": "1991 Thelma & Louise"
+    },
+    "过春天_year": "TMDB source year 2018 (festival premiere); China theatrical release 2019; same movie."
+  }
+}

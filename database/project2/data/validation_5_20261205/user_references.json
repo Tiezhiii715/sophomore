@@ -1,0 +1,11 @@
+{
+ "source":"用户转述另一AI给出的参考片单，保留原文，仅作事后对照；不是完整或已核实的标准答案。",
+ "used_for_ranking_or_retuning":false,
+ "groups":[
+  {"movieid":9271,"title":"Dolittle","references":["纳尼亚传奇","奇幻森林","1998怪医杜立德","尼斯湖水怪","彼得的龙","海洋奇缘","夏洛特的网","神奇动物在哪里"]},
+  {"movieid":9399,"title":"Ava","references":["特工绍特","安娜","极寒之城","红雀","致命黑兰","汉娜","薄荷"]},
+  {"movieid":9611,"title":"A Boy Called Christmas","references":["Klaus","亚瑟的圣诞","极地特快","守护者联盟","抓住圣诞老人","圣诞发明家"]},
+  {"movieid":10667,"title":"狗阵","references":["老狗","忠犬八公","雪云","人生大事","大象席地而坐","路过未来"]},
+  {"movieid":252,"title":"We Feed the World","references":["食品公司","我们每日的面包","肥胖","玉米大亨","奶牛阴谋"]}
+ ]
+}

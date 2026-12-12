@@ -1,0 +1,6037 @@
+{
+  "authorization": "2026-12-03: User explicitly requested excluding and deleting these 753 original movies from Project 2 for overall data quality.",
+  "scope": "project2.public only; preserve filmdb / Assignment 4 and original SQL; retain recoverable pre-deletion snapshot.",
+  "classification_note": "These are matching/reuse outcomes, not 753 proven erroneous movies. The 18 conflicting mappings include both original duplicate records and Assignment 4 matching errors.",
+  "counts": {
+    "候选证据不足，未通过匹配规则": 525,
+    "未找到符合规则且有简介的候选": 201,
+    "多个候选均获支持，无法唯一确定": 9,
+    "外部编号配对冲突，暂未采用": 18
+  },
+  "movies": [
+    {
+      "movieid": 3,
+      "title": "Ali Zaoua, prince de la rue",
+      "year_released": 2000,
+      "country": "ma",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 17,
+      "title": "Da Nao Tian Gong",
+      "year_released": 1965,
+      "country": "cn",
+      "runtime": 106,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 22,
+      "title": "Devdas",
+      "year_released": 2002,
+      "country": "in",
+      "runtime": 128,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 31,
+      "title": "Elippathayam",
+      "year_released": 1981,
+      "country": "in",
+      "runtime": 121,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 35,
+      "title": "Gondhalat Gondhal",
+      "year_released": 1981,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 77,
+      "title": "Pásla kone na betóne",
+      "year_released": 1982,
+      "country": "cz",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 82,
+      "title": "Potomok Chingis-Khana",
+      "year_released": 1928,
+      "country": "ru",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 91,
+      "title": "Shankarabharanam",
+      "year_released": 1979,
+      "country": "in",
+      "runtime": 137,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 92,
+      "title": "Sitanda",
+      "year_released": 2006,
+      "country": "ng",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 94,
+      "title": "Sivaji",
+      "year_released": 2007,
+      "country": "in",
+      "runtime": 186,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 104,
+      "title": "Vojna i mir",
+      "year_released": 1966,
+      "country": "ru",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 107,
+      "title": "Zawgat Ragol Mohim",
+      "year_released": 1987,
+      "country": "eg",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 123,
+      "title": "Treasure Island",
+      "year_released": 1972,
+      "country": "us",
+      "runtime": 94,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 170,
+      "title": "Devdas",
+      "year_released": 1937,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 171,
+      "title": "La Ta Da Wang Yu Ji",
+      "year_released": 1986,
+      "country": "cn",
+      "runtime": 85,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 250,
+      "title": "Plan 9 From Outer Space",
+      "year_released": 1959,
+      "country": "us",
+      "runtime": 80,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 343,
+      "title": "Anna Christie",
+      "year_released": 1930,
+      "country": "us",
+      "runtime": 89,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 429,
+      "title": "David Holzman's Diary",
+      "year_released": 1967,
+      "country": "us",
+      "runtime": 74,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 453,
+      "title": "Ashani Sanket",
+      "year_released": 1973,
+      "country": "in",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 455,
+      "title": "The Incredibly Strange Creatures Who Stopped Living and Beca",
+      "year_released": 1964,
+      "country": "us",
+      "runtime": 82,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 468,
+      "title": "Le Roi et l'Oiseau",
+      "year_released": 1952,
+      "country": "fr",
+      "runtime": 63,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 486,
+      "title": "Force of Evil",
+      "year_released": 1948,
+      "country": "us",
+      "runtime": 78,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 525,
+      "title": "Harlan County, USA",
+      "year_released": 1976,
+      "country": "us",
+      "runtime": 103,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 570,
+      "title": "Mortu Nega",
+      "year_released": 1987,
+      "country": "gw",
+      "runtime": 85,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 589,
+      "title": "Malen'kaja Vera",
+      "year_released": 1988,
+      "country": "ru",
+      "runtime": 135,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 683,
+      "title": "Payday",
+      "year_released": 1972,
+      "country": "us",
+      "runtime": 123,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 865,
+      "title": "You Can Count on Me",
+      "year_released": 2000,
+      "country": "us",
+      "runtime": 111,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 926,
+      "title": "Incident",
+      "year_released": 1949,
+      "country": "us",
+      "runtime": 66,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 944,
+      "title": "Vechera na hutore bliz Dikan'ki",
+      "year_released": 1961,
+      "country": "ru",
+      "runtime": 69,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1079,
+      "title": "Deus e o Diabo na Terra do Sol",
+      "year_released": 1954,
+      "country": "br",
+      "runtime": 104,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1090,
+      "title": "Friday the 13th Part 3",
+      "year_released": 1982,
+      "country": "us",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1100,
+      "title": "The House on Sorority Row",
+      "year_released": 1983,
+      "country": "us",
+      "runtime": 91,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1303,
+      "title": "He's Just Not That Into You",
+      "year_released": 2009,
+      "country": "us",
+      "runtime": 129,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 1321,
+      "title": "The Avengers",
+      "year_released": 2012,
+      "country": "us",
+      "runtime": 143,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 1361,
+      "title": "The Butcher Boy",
+      "year_released": 1997,
+      "country": "us",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1365,
+      "title": "Crumb",
+      "year_released": 1995,
+      "country": "us",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1368,
+      "title": "Deep End",
+      "year_released": 1970,
+      "country": "gb",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1389,
+      "title": "Huey Long",
+      "year_released": 1986,
+      "country": "us",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1403,
+      "title": "Lovely and Amazing",
+      "year_released": 2001,
+      "country": "us",
+      "runtime": 91,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1412,
+      "title": "National Lampoon's Class Reunion",
+      "year_released": 1982,
+      "country": "us",
+      "runtime": 84,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1424,
+      "title": "Scener ur ett äktenskap",
+      "year_released": 1973,
+      "country": "se",
+      "runtime": 281,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1435,
+      "title": "They Live by Night",
+      "year_released": 1948,
+      "country": "us",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1438,
+      "title": "Viridiana",
+      "year_released": 1961,
+      "country": "sp",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1499,
+      "title": "Ivan Groznyj",
+      "year_released": 1944,
+      "country": "ru",
+      "runtime": 187,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1503,
+      "title": "The Sun Also Rises",
+      "year_released": 1984,
+      "country": "us",
+      "runtime": 200,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1525,
+      "title": "Bidaai बिदाई",
+      "year_released": 1974,
+      "country": "in",
+      "runtime": 145,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1527,
+      "title": "Hook, Line & Sinker",
+      "year_released": 1969,
+      "country": "us",
+      "runtime": 92,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1530,
+      "title": "L'Argent (1928)",
+      "year_released": 1929,
+      "country": "fr",
+      "runtime": 200,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1548,
+      "title": "Rosie",
+      "year_released": 1998,
+      "country": "be",
+      "runtime": 97,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1558,
+      "title": "Olympia",
+      "year_released": 1938,
+      "country": "de",
+      "runtime": 126,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1605,
+      "title": "Moi un noir",
+      "year_released": 1958,
+      "country": "fr",
+      "runtime": 73,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1635,
+      "title": "Okraina",
+      "year_released": 1933,
+      "country": "ru",
+      "runtime": 98,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1638,
+      "title": "Winnie the Pooh and Christmas Too",
+      "year_released": 1991,
+      "country": "us",
+      "runtime": 26,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1646,
+      "title": "Die Abenteuer des Prinzen Achmed",
+      "year_released": 1926,
+      "country": "us",
+      "runtime": 65,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1672,
+      "title": "Il Vangelo secondo Matteo",
+      "year_released": 1964,
+      "country": "it",
+      "runtime": 137,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1674,
+      "title": "Andrej Rublev",
+      "year_released": 1966,
+      "country": "ru",
+      "runtime": 205,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1677,
+      "title": "Man with a Movie Camera",
+      "year_released": 1929,
+      "country": "ru",
+      "runtime": 68,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1698,
+      "title": "13 Beloved",
+      "year_released": 2006,
+      "country": "th",
+      "runtime": 116,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1718,
+      "title": "3AM",
+      "year_released": 2012,
+      "country": "th",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1719,
+      "title": "Dark Flight",
+      "year_released": 2012,
+      "country": "th",
+      "runtime": 105,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1724,
+      "title": "7 Zwerge – Der Wald ist nicht genug",
+      "year_released": 2006,
+      "country": "de",
+      "runtime": 87,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1757,
+      "title": "Cain and Abel",
+      "year_released": 2006,
+      "country": "us",
+      "runtime": 91,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1791,
+      "title": "En familie",
+      "year_released": 2010,
+      "country": "dk",
+      "runtime": 102,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1797,
+      "title": "Alone in the Dark II",
+      "year_released": 2008,
+      "country": "de",
+      "runtime": 87,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1803,
+      "title": "Amar a morir",
+      "year_released": 2009,
+      "country": "co",
+      "runtime": 119,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1829,
+      "title": "Angel",
+      "year_released": 2009,
+      "country": "no",
+      "runtime": 84,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1830,
+      "title": "Faraar",
+      "year_released": 2015,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1840,
+      "title": "Aparecidos",
+      "year_released": 2007,
+      "country": "sp",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1853,
+      "title": "Aasal",
+      "year_released": 2010,
+      "country": "in",
+      "runtime": 135,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1855,
+      "title": "Assassination Tango",
+      "year_released": 2002,
+      "country": "us",
+      "runtime": 114,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1867,
+      "title": "Away from Her",
+      "year_released": 2006,
+      "country": "ca",
+      "runtime": 144,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1871,
+      "title": "BA:BO",
+      "year_released": 2008,
+      "country": "kr",
+      "runtime": 98,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1923,
+      "title": "Sathyam",
+      "year_released": 2008,
+      "country": "in",
+      "runtime": 184,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 1929,
+      "title": "Billy Elliot the Musical Live",
+      "year_released": 2014,
+      "country": "gb",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1956,
+      "title": "Bordertown",
+      "year_released": 2006,
+      "country": "us",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1958,
+      "title": "Boi s ten'iu",
+      "year_released": 2005,
+      "country": "ru",
+      "runtime": 132,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1978,
+      "title": "Bruna Surfistinha",
+      "year_released": 2011,
+      "country": "br",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1990,
+      "title": "Cash",
+      "year_released": 2008,
+      "country": "fr",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 1992,
+      "title": "California Dreamin' (nesfârșit)",
+      "year_released": 2007,
+      "country": "ro",
+      "runtime": 155,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2027,
+      "title": "Chimpanzee",
+      "year_released": 2012,
+      "country": "us",
+      "runtime": 77,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2049,
+      "title": "Monster",
+      "year_released": 2008,
+      "country": "us",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2099,
+      "title": "The New Wilderness",
+      "year_released": 2013,
+      "country": "nl",
+      "runtime": 96,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2136,
+      "title": "The Story of the Weeping Camel",
+      "year_released": 2003,
+      "country": "de",
+      "runtime": 87,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2152,
+      "title": "Dobrynya Nikitich i Zmey Gorynych",
+      "year_released": 2006,
+      "country": "ru",
+      "runtime": 65,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2161,
+      "title": "Donkey Xote",
+      "year_released": 2007,
+      "country": "sp",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2166,
+      "title": "Doraemon: Nobita no Parareru saiyûki",
+      "year_released": 2013,
+      "country": "jp",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2186,
+      "title": "Duress",
+      "year_released": 2009,
+      "country": "us",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2204,
+      "title": "El hombre de al lado",
+      "year_released": 2010,
+      "country": "ar",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2206,
+      "title": "Puerta de Hierro el exilio de Perón",
+      "year_released": 2012,
+      "country": "ar",
+      "runtime": 108,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2242,
+      "title": "Jungle Book",
+      "year_released": 1942,
+      "country": "gb",
+      "runtime": 108,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2255,
+      "title": "Cuci",
+      "year_released": 2008,
+      "country": "my",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2282,
+      "title": "Hate Story 2",
+      "year_released": 2014,
+      "country": "in",
+      "runtime": 139,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2285,
+      "title": "Srimantudu",
+      "year_released": 1971,
+      "country": "in",
+      "runtime": 158,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2305,
+      "title": "A leopárd",
+      "year_released": 1918,
+      "country": "hu",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2314,
+      "title": "French Cancan",
+      "year_released": 1954,
+      "country": "fr",
+      "runtime": 104,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2315,
+      "title": "Berlin Alexanderplatz",
+      "year_released": 1983,
+      "country": "de",
+      "runtime": 894,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2321,
+      "title": "Tange Sazen Yowa: Hyakuman Ryō no Tsubo",
+      "year_released": 1935,
+      "country": "jp",
+      "runtime": 92,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2322,
+      "title": "Welt am Draht",
+      "year_released": 1973,
+      "country": "de",
+      "runtime": 205,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2323,
+      "title": "Hitler: A Film from Germany",
+      "year_released": 1977,
+      "country": "de",
+      "runtime": 442,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2324,
+      "title": "The Thief of Bagdad",
+      "year_released": 1961,
+      "country": "us",
+      "runtime": 100,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2339,
+      "title": "Henry & Verlin",
+      "year_released": 1997,
+      "country": "ca",
+      "runtime": 87,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2340,
+      "title": "The Fatal Glass of Beer",
+      "year_released": 1916,
+      "country": "us",
+      "runtime": 2,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2358,
+      "title": "Tiěxī Qū",
+      "year_released": 2003,
+      "country": "cn",
+      "runtime": 551,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2359,
+      "title": "The Color Wheel",
+      "year_released": 2011,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2362,
+      "title": "Shadow of Chinatown",
+      "year_released": 1936,
+      "country": "us",
+      "runtime": 71,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 2363,
+      "title": "Ddongpari",
+      "year_released": 2008,
+      "country": "kr",
+      "runtime": 130,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2370,
+      "title": "Gishiki",
+      "year_released": 1971,
+      "country": "jp",
+      "runtime": 123,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 2404,
+      "title": "Astenicheskiy sindrom",
+      "year_released": 1990,
+      "country": "ru",
+      "runtime": 153,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2432,
+      "title": "Under the Gaslight",
+      "year_released": 1914,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2450,
+      "title": "Norte the End of History",
+      "year_released": 2013,
+      "country": "ph",
+      "runtime": 250,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2466,
+      "title": "Captain Scarface",
+      "year_released": 1953,
+      "country": "us",
+      "runtime": 72,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2468,
+      "title": "House of Blackmail",
+      "year_released": 1956,
+      "country": "gb",
+      "runtime": 72,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2486,
+      "title": "Easy Street",
+      "year_released": 1917,
+      "country": "us",
+      "runtime": 19,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2487,
+      "title": "Il caso Moro",
+      "year_released": 1987,
+      "country": "it",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2492,
+      "title": "Ma Hogan's New Boarder",
+      "year_released": 1915,
+      "country": "au",
+      "runtime": 2,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2497,
+      "title": "Deathdream Dead of Night",
+      "year_released": 1974,
+      "country": "ca",
+      "runtime": 88,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2499,
+      "title": "A La Cabaret",
+      "year_released": 1916,
+      "country": "us",
+      "runtime": 2,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2500,
+      "title": "Io, Chiara e lo scuro",
+      "year_released": 1982,
+      "country": "it",
+      "runtime": 103,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2512,
+      "title": "Stalingradskaya bitva",
+      "year_released": 1949,
+      "country": "ru",
+      "runtime": 192,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2514,
+      "title": "Novyy Vavilon",
+      "year_released": 1929,
+      "country": "ru",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2517,
+      "title": "The Bitter Tea of General Yen",
+      "year_released": 1933,
+      "country": "us",
+      "runtime": 88,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2538,
+      "title": "Out 1",
+      "year_released": 1971,
+      "country": "fr",
+      "runtime": 773,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2542,
+      "title": "Berlin: Die Sinfonie der Großstadt",
+      "year_released": 1927,
+      "country": "de",
+      "runtime": 65,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2545,
+      "title": "El huérfano",
+      "year_released": 1926,
+      "country": "cl",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2550,
+      "title": "Never Weaken",
+      "year_released": 1921,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2553,
+      "title": "Das Testament des Dr. Mabuse",
+      "year_released": 1933,
+      "country": "de",
+      "runtime": 124,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 2554,
+      "title": "Polițist, Adjectiv",
+      "year_released": 2009,
+      "country": "ro",
+      "runtime": 115,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2595,
+      "title": "Zvenigora",
+      "year_released": 1928,
+      "country": "ru",
+      "runtime": 91,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2611,
+      "title": "Enter the Void",
+      "year_released": 2009,
+      "country": "fr",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2613,
+      "title": "I Accuse",
+      "year_released": 2003,
+      "country": "us",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2621,
+      "title": "Wallace and Gromit in The Wrong Trousers",
+      "year_released": 1993,
+      "country": "gb",
+      "runtime": 30,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2634,
+      "title": "Verdun, visions d'histoire",
+      "year_released": 1928,
+      "country": "fr",
+      "runtime": 151,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2636,
+      "title": "La Terra Trema",
+      "year_released": 1948,
+      "country": "it",
+      "runtime": 165,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2637,
+      "title": "Queen Christina",
+      "year_released": 1933,
+      "country": "us",
+      "runtime": 97,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2638,
+      "title": "Rękopis znaleziony w Saragossie",
+      "year_released": 1965,
+      "country": "pl",
+      "runtime": 182,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2654,
+      "title": "La Fausse Suivante",
+      "year_released": 2000,
+      "country": "fr",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2684,
+      "title": "The Story of G.I. Joe",
+      "year_released": 1945,
+      "country": "us",
+      "runtime": 108,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2700,
+      "title": "Strategia del ragno",
+      "year_released": 1973,
+      "country": "it",
+      "runtime": 100,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2714,
+      "title": "Abschied von gestern",
+      "year_released": 1966,
+      "country": "de",
+      "runtime": 88,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2718,
+      "title": "Istorija Asi Kljachinoj, kotoraja ljubila, da ne vyshla zamuzh",
+      "year_released": 1966,
+      "country": "ru",
+      "runtime": 99,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2747,
+      "title": "Xiá Nǚ",
+      "year_released": 1971,
+      "country": "tw",
+      "runtime": 200,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2764,
+      "title": "Toni",
+      "year_released": 1928,
+      "country": "gb",
+      "runtime": 72,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2770,
+      "title": "Uran Khatola",
+      "year_released": 1955,
+      "country": "in",
+      "runtime": 104,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2771,
+      "title": "Queen Kelly",
+      "year_released": 1929,
+      "country": "us",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2775,
+      "title": "Pădurea spânzuraților",
+      "year_released": 1964,
+      "country": "ro",
+      "runtime": 158,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2781,
+      "title": "Neobychajnye prikljuchenija mistera Vesta v strane bol'shevikov",
+      "year_released": 1924,
+      "country": "ru",
+      "runtime": 94,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2783,
+      "title": "Fukushū suruwa wareniari",
+      "year_released": 1979,
+      "country": "jp",
+      "runtime": 140,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2790,
+      "title": "Celebration Day",
+      "year_released": 2012,
+      "country": "gb",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2810,
+      "title": "Die Drei von der Tankstelle",
+      "year_released": 1930,
+      "country": "de",
+      "runtime": 99,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 2834,
+      "title": "Tini zabutykh predkiv",
+      "year_released": 1965,
+      "country": "ua",
+      "runtime": 97,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2854,
+      "title": "Becket",
+      "year_released": 1923,
+      "country": "gb",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2862,
+      "title": "Ju-ichinin no Samurai",
+      "year_released": 1966,
+      "country": "jp",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2870,
+      "title": "Le Tombeau d'Alexandre",
+      "year_released": 1992,
+      "country": "fr",
+      "runtime": 120,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2884,
+      "title": "Masquerade",
+      "year_released": 1934,
+      "country": "at",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2926,
+      "title": "L'Enfer d'Henri-Georges Clouzot",
+      "year_released": 1964,
+      "country": "fr",
+      "runtime": 102,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2946,
+      "title": "Atanarjuat: The Fast Runner",
+      "year_released": 2001,
+      "country": "ca",
+      "runtime": 172,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2954,
+      "title": "Mesrine",
+      "year_released": 2008,
+      "country": "fr",
+      "runtime": 246,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 2961,
+      "title": "I Don't Want to Sleep Alone",
+      "year_released": 2006,
+      "country": "my",
+      "runtime": 115,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 2963,
+      "title": "The Freeway",
+      "year_released": 2010,
+      "country": "ir",
+      "runtime": 90,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3062,
+      "title": "Call Her Savage",
+      "year_released": 1932,
+      "country": "us",
+      "runtime": 82,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3080,
+      "title": "L'arrivée d'un train en gare de La Ciotat",
+      "year_released": 1896,
+      "country": "fr",
+      "runtime": 50,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3084,
+      "title": "La Souriante Madame Beudet",
+      "year_released": 1922,
+      "country": "fr",
+      "runtime": 38,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3088,
+      "title": "Chushingura Gaiden: Yotsuya Kaidan",
+      "year_released": 1940,
+      "country": "se",
+      "runtime": 88,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3089,
+      "title": "La Vie Sur Terre",
+      "year_released": 1999,
+      "country": "ml",
+      "runtime": 61,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3103,
+      "title": "Don Quixote",
+      "year_released": 1933,
+      "country": "gb",
+      "runtime": 73,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3107,
+      "title": "Krasnoe yabloko",
+      "year_released": 1975,
+      "country": "ru",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3127,
+      "title": "Jim Shvante",
+      "year_released": 1930,
+      "country": "ge",
+      "runtime": 55,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3143,
+      "title": "Deserter USA",
+      "year_released": 1969,
+      "country": "se",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3148,
+      "title": "L'oro di Napoli",
+      "year_released": 1957,
+      "country": "it",
+      "runtime": 131,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3157,
+      "title": "Sasame-yuki",
+      "year_released": 1985,
+      "country": "jp",
+      "runtime": 140,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3158,
+      "title": "Roads of Destiny",
+      "year_released": 1921,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3160,
+      "title": "Akunin",
+      "year_released": 2010,
+      "country": "jp",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3162,
+      "title": "Goto, l'île d'amour",
+      "year_released": 1968,
+      "country": "fr",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3186,
+      "title": "Staroye i novoye",
+      "year_released": 1929,
+      "country": "ru",
+      "runtime": 121,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3191,
+      "title": "Trans-Europ-Express",
+      "year_released": 1966,
+      "country": "be",
+      "runtime": 105,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3197,
+      "title": "Tavaszi zápor",
+      "year_released": 1932,
+      "country": "hu",
+      "runtime": 78,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3248,
+      "title": "BloodRayne 2: Deliverance",
+      "year_released": 2007,
+      "country": "ca",
+      "runtime": 99,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3256,
+      "title": "The Care Bears' Big Wish Movie",
+      "year_released": 2005,
+      "country": "ca",
+      "runtime": 75,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3266,
+      "title": "Malpertuis",
+      "year_released": 1971,
+      "country": "be",
+      "runtime": 119,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3267,
+      "title": "Akasathinte Niram",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 117,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3277,
+      "title": "Konets Sankt-Peterburga",
+      "year_released": 1927,
+      "country": "ru",
+      "runtime": 87,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3298,
+      "title": "Song of Love",
+      "year_released": 1929,
+      "country": "us",
+      "runtime": 76,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3304,
+      "title": "Withnail and I",
+      "year_released": 1987,
+      "country": "gb",
+      "runtime": 107,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3306,
+      "title": "Hell's Angels '69",
+      "year_released": 1970,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3315,
+      "title": "35 rhums",
+      "year_released": 2008,
+      "country": "fr",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3316,
+      "title": "Memphis Belle: A Story of a Flying Fortress",
+      "year_released": 1944,
+      "country": "us",
+      "runtime": 45,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3317,
+      "title": "L'Hypothèse du tableau volé",
+      "year_released": 1979,
+      "country": "fr",
+      "runtime": 66,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3328,
+      "title": "Scorpio Rising",
+      "year_released": 1963,
+      "country": "us",
+      "runtime": 30,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3333,
+      "title": "Dào Mǎ Zéi",
+      "year_released": 1986,
+      "country": "cn",
+      "runtime": 88,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3350,
+      "title": "The Amazing Transplant",
+      "year_released": 1970,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3353,
+      "title": "Shakhmatnaya goryachka",
+      "year_released": 1925,
+      "country": "ru",
+      "runtime": 18,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3358,
+      "title": "Kagami no onnatachi",
+      "year_released": 2002,
+      "country": "jp",
+      "runtime": 129,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3359,
+      "title": "Kini and Adams",
+      "year_released": 1997,
+      "country": "bf",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3366,
+      "title": "Dear Diary",
+      "year_released": 1996,
+      "country": "us",
+      "runtime": 38,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3443,
+      "title": "Diálogos de exiliados",
+      "year_released": 1975,
+      "country": "cl",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3444,
+      "title": "The Gentle Intruder",
+      "year_released": 1917,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3463,
+      "title": "La commune (Paris 1871)",
+      "year_released": 2000,
+      "country": "fr",
+      "runtime": 345,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3490,
+      "title": "Lightning Love",
+      "year_released": 1923,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3491,
+      "title": "Öszi almanach",
+      "year_released": 1985,
+      "country": "hu",
+      "runtime": 119,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3499,
+      "title": "Picnic",
+      "year_released": 1996,
+      "country": "jp",
+      "runtime": 68,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3510,
+      "title": "Tiānbiān Yī Duǒ Yún",
+      "year_released": 2005,
+      "country": "tw",
+      "runtime": 112,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3534,
+      "title": "On Guard",
+      "year_released": 1927,
+      "country": "us",
+      "runtime": 10,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3548,
+      "title": "Kanashimi no Beradonna",
+      "year_released": 1973,
+      "country": "jp",
+      "runtime": 89,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 3562,
+      "title": "Die Abenteuer des Werner Holt",
+      "year_released": 1965,
+      "country": "de",
+      "runtime": 164,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3568,
+      "title": "When Strangers Marry aka Betrayed",
+      "year_released": 1944,
+      "country": "us",
+      "runtime": 67,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3571,
+      "title": "Hoří, má panenko!",
+      "year_released": 1967,
+      "country": "cz",
+      "runtime": 71,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3572,
+      "title": "O slavnosti a hostech",
+      "year_released": 1966,
+      "country": "cz",
+      "runtime": 71,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3579,
+      "title": "Seul contre tous",
+      "year_released": 1998,
+      "country": "fr",
+      "runtime": 92,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3583,
+      "title": "My Michael",
+      "year_released": 1976,
+      "country": "il",
+      "runtime": 95,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3590,
+      "title": "The Pawnshop",
+      "year_released": 1916,
+      "country": "us",
+      "runtime": 20,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3593,
+      "title": "Eve's Love Letters",
+      "year_released": 1927,
+      "country": "us",
+      "runtime": 22,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3613,
+      "title": "Beyond Reasonable Doubt",
+      "year_released": 1982,
+      "country": "nz",
+      "runtime": 129,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3627,
+      "title": "Všichni dobří rodáci",
+      "year_released": 1968,
+      "country": "cz",
+      "runtime": 114,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3630,
+      "title": "Begotten",
+      "year_released": 1990,
+      "country": "us",
+      "runtime": 72,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3656,
+      "title": "Amphitryon",
+      "year_released": 1935,
+      "country": "de",
+      "runtime": 105,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3668,
+      "title": "Sibirska Ledi Magbet",
+      "year_released": 1962,
+      "country": "pl",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3672,
+      "title": "The Man Who Could Work Miracles",
+      "year_released": 1937,
+      "country": "gb",
+      "runtime": 82,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3675,
+      "title": "Císařův slavík",
+      "year_released": 1949,
+      "country": "cz",
+      "runtime": 72,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3678,
+      "title": "La Rue Cases-Nègres",
+      "year_released": 1983,
+      "country": "fr",
+      "runtime": 103,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3696,
+      "title": "On The Doll",
+      "year_released": 2010,
+      "country": "us",
+      "runtime": 102,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3698,
+      "title": "Tihij Don",
+      "year_released": 1957,
+      "country": "ru",
+      "runtime": 330,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3730,
+      "title": "Where's That Fire?",
+      "year_released": 1940,
+      "country": "gb",
+      "runtime": 82,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3800,
+      "title": "Molodaja gvardija",
+      "year_released": 1948,
+      "country": "ru",
+      "runtime": 170,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3802,
+      "title": "Sudba Mariny",
+      "year_released": 1953,
+      "country": "ru",
+      "runtime": 99,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3805,
+      "title": "Chelovek-amfibiya",
+      "year_released": 1962,
+      "country": "ru",
+      "runtime": 82,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3808,
+      "title": "Zhivye i mertvye",
+      "year_released": 1964,
+      "country": "ru",
+      "runtime": 201,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3809,
+      "title": "Schit i mech",
+      "year_released": 1968,
+      "country": "ru",
+      "runtime": 325,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3812,
+      "title": "Kalina krasnaja",
+      "year_released": 1974,
+      "country": "ru",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3826,
+      "title": "Tretya meshchanskaya",
+      "year_released": 1927,
+      "country": "ru",
+      "runtime": 75,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3827,
+      "title": "Putyovka v zhizn",
+      "year_released": 1931,
+      "country": "ru",
+      "runtime": 119,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3828,
+      "title": "Schastye",
+      "year_released": 1934,
+      "country": "ru",
+      "runtime": 99,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3833,
+      "title": "Aybolit-66",
+      "year_released": 1967,
+      "country": "ru",
+      "runtime": 92,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3835,
+      "title": "Monolog",
+      "year_released": 1972,
+      "country": "ru",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3846,
+      "title": "Odoru Daisōsasen",
+      "year_released": 1998,
+      "country": "jp",
+      "runtime": 119,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3864,
+      "title": "Alice",
+      "year_released": 1988,
+      "country": "cz",
+      "runtime": 84,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3874,
+      "title": "The Attack of the Killer Tomatoes",
+      "year_released": 1978,
+      "country": "us",
+      "runtime": 87,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 3880,
+      "title": "Bang Boom Bang",
+      "year_released": 1999,
+      "country": "de",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3884,
+      "title": "Beautiful Thing",
+      "year_released": 1996,
+      "country": "gb",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3907,
+      "title": "Born in Flames",
+      "year_released": 1983,
+      "country": "us",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3911,
+      "title": "The Boys Next Door",
+      "year_released": 1985,
+      "country": "us",
+      "runtime": 91,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3953,
+      "title": "Cocksucker Blues",
+      "year_released": 1972,
+      "country": "us",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 3999,
+      "title": "Empire",
+      "year_released": 1964,
+      "country": "us",
+      "runtime": 485,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4011,
+      "title": "Felicity",
+      "year_released": 1979,
+      "country": "au",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4030,
+      "title": "Gangs of Wasseypur",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 160,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 4033,
+      "title": "The Gate",
+      "year_released": 1987,
+      "country": "us",
+      "runtime": 85,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4050,
+      "title": "Grindhouse",
+      "year_released": 2007,
+      "country": "us",
+      "runtime": 191,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 4085,
+      "title": "Intensive Care",
+      "year_released": 1991,
+      "country": "nl",
+      "runtime": 91,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4094,
+      "title": "Ivan Vasil'evich menjaet professiju",
+      "year_released": 1973,
+      "country": "ru",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4118,
+      "title": "Koyaanisqatsi",
+      "year_released": 1982,
+      "country": "us",
+      "runtime": 85,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4143,
+      "title": "Lola Montes",
+      "year_released": 1944,
+      "country": "sp",
+      "runtime": 90,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4160,
+      "title": "El Mariachi",
+      "year_released": 1992,
+      "country": "us",
+      "runtime": 81,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4168,
+      "title": "Miracle Mile",
+      "year_released": 1988,
+      "country": "us",
+      "runtime": 87,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4223,
+      "title": "The Marriage of Figaro",
+      "year_released": 1949,
+      "country": "de",
+      "runtime": 107,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4224,
+      "title": "The Raid: Redemption",
+      "year_released": 2011,
+      "country": "id",
+      "runtime": 101,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4231,
+      "title": "Return of the Secaucus 7",
+      "year_released": 1980,
+      "country": "us",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4234,
+      "title": "Riki-Oh",
+      "year_released": 1991,
+      "country": "hk",
+      "runtime": 91,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4254,
+      "title": "Sedmikrásky",
+      "year_released": 1966,
+      "country": "cz",
+      "runtime": 76,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4259,
+      "title": "Sharknado",
+      "year_released": 2013,
+      "country": "us",
+      "runtime": 270,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4287,
+      "title": "Sundown: The Vampire in Retreat",
+      "year_released": 1989,
+      "country": "us",
+      "runtime": 104,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4296,
+      "title": "That Hamilton Woman (Lady Hamilton)",
+      "year_released": 1941,
+      "country": "us",
+      "runtime": 128,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4301,
+      "title": "Thundercrack!",
+      "year_released": 1975,
+      "country": "us",
+      "runtime": 159,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4311,
+      "title": "Tabu",
+      "year_released": 1931,
+      "country": "us",
+      "runtime": 84,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4359,
+      "title": "The Clash of the Wolves",
+      "year_released": 1925,
+      "country": "us",
+      "runtime": 74,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4360,
+      "title": "The Cool World",
+      "year_released": 1964,
+      "country": "us",
+      "runtime": 125,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4361,
+      "title": "Daughter of Dawn",
+      "year_released": 1920,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4364,
+      "title": "Decasia",
+      "year_released": 2002,
+      "country": "us",
+      "runtime": 67,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4390,
+      "title": "Der Letzte der Mohikaner",
+      "year_released": 1920,
+      "country": "de",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4418,
+      "title": "A Virtuous Vamp",
+      "year_released": 1919,
+      "country": "us",
+      "runtime": 5,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4457,
+      "title": "Igla",
+      "year_released": 1988,
+      "country": "ru",
+      "runtime": 81,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4459,
+      "title": "Tyagayya",
+      "year_released": 1946,
+      "country": "in",
+      "runtime": 186,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4472,
+      "title": "Pandava Vanavasam",
+      "year_released": 1965,
+      "country": "in",
+      "runtime": 188,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4478,
+      "title": "Bhakta Prahlada",
+      "year_released": 1932,
+      "country": "in",
+      "runtime": 108,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4479,
+      "title": "Saakshi",
+      "year_released": 1967,
+      "country": "in",
+      "runtime": 172,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4483,
+      "title": "Sampoorna Ramayanam",
+      "year_released": 1971,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4484,
+      "title": "Badi Panthulu",
+      "year_released": 1972,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4486,
+      "title": "Tata Manavadu",
+      "year_released": 1972,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4488,
+      "title": "Bala Bharatam",
+      "year_released": 1972,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4489,
+      "title": "Aayirathil Oruvan",
+      "year_released": 2010,
+      "country": "in",
+      "runtime": 154,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4501,
+      "title": "Adavi Ramudu",
+      "year_released": 1977,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4506,
+      "title": "Yodha",
+      "year_released": 1992,
+      "country": "in",
+      "runtime": 149,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 4508,
+      "title": "Vamsa Vruksham",
+      "year_released": 1980,
+      "country": "in",
+      "runtime": 166,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4512,
+      "title": "Aakali Rajyam",
+      "year_released": 1981,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4513,
+      "title": "Bobbili Puli",
+      "year_released": 1982,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4520,
+      "title": "Srivariki Premalekha",
+      "year_released": 1984,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4522,
+      "title": "Swati Mutyam",
+      "year_released": 1986,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4523,
+      "title": "Chantabbai",
+      "year_released": 1986,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4524,
+      "title": "Aha Naa Pellanta",
+      "year_released": 1987,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4529,
+      "title": "Jagadeka Veerudu Athiloka Sundari",
+      "year_released": 1990,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4531,
+      "title": "Sutradharulu",
+      "year_released": 1990,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4532,
+      "title": "Gang Leader",
+      "year_released": 1991,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4535,
+      "title": "Pelli pustakam",
+      "year_released": 1991,
+      "country": "in",
+      "runtime": 144,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4538,
+      "title": "Chitram Bhalare Vichitram",
+      "year_released": 1992,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4539,
+      "title": "Mister Pellam",
+      "year_released": 1993,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4540,
+      "title": "Major Chandrakanth",
+      "year_released": 1993,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4542,
+      "title": "Pedarayudu",
+      "year_released": 1995,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4544,
+      "title": "Ninne Pelladata",
+      "year_released": 1996,
+      "country": "in",
+      "runtime": 146,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4548,
+      "title": "Nuvve Kavali",
+      "year_released": 2000,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4549,
+      "title": "Nuvvu Naaku Nachchaav",
+      "year_released": 2001,
+      "country": "in",
+      "runtime": 187,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4558,
+      "title": "Eega",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 134,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4562,
+      "title": "Sandesham",
+      "year_released": 1991,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4571,
+      "title": "Contract",
+      "year_released": 2012,
+      "country": "gh",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4572,
+      "title": "Broken Record",
+      "year_released": 2014,
+      "country": "gb",
+      "runtime": 11,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4582,
+      "title": "30 Days in Atlanta",
+      "year_released": 2014,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4587,
+      "title": "Weekend Getaway",
+      "year_released": 2012,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4591,
+      "title": "Maami",
+      "year_released": 2011,
+      "country": "ng",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4592,
+      "title": "Through the Glass",
+      "year_released": 2008,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4593,
+      "title": "Mr. & Mrs.",
+      "year_released": 2012,
+      "country": "ng",
+      "runtime": 99,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4594,
+      "title": "Irapada",
+      "year_released": 2006,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4595,
+      "title": "Aki na Ukwa",
+      "year_released": 2002,
+      "country": "ng",
+      "runtime": 128,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4597,
+      "title": "White Waters",
+      "year_released": 2007,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4599,
+      "title": "Jenifa",
+      "year_released": 2008,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4601,
+      "title": "Tango with Me",
+      "year_released": 2010,
+      "country": "ng",
+      "runtime": 103,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4603,
+      "title": "Adesuwa",
+      "year_released": 2012,
+      "country": "ng",
+      "runtime": 124,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4604,
+      "title": "Alero's Symphony",
+      "year_released": 2011,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4606,
+      "title": "Blood and Henna",
+      "year_released": 2012,
+      "country": "ng",
+      "runtime": 105,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4607,
+      "title": "Heroes and Zeros",
+      "year_released": 2012,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4608,
+      "title": "Accident",
+      "year_released": 2013,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4609,
+      "title": "Apaye",
+      "year_released": 2014,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4610,
+      "title": "Murder at Prime Suites",
+      "year_released": 2013,
+      "country": "ng",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4611,
+      "title": "Omo Elemosho",
+      "year_released": 2012,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4614,
+      "title": "Indru Netru Naalai",
+      "year_released": 2015,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4619,
+      "title": "Prizrak",
+      "year_released": 2015,
+      "country": "ru",
+      "runtime": 109,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4622,
+      "title": "Mongol",
+      "year_released": 2008,
+      "country": "ru",
+      "runtime": 125,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4637,
+      "title": "Ki Kore Toke Bolbo",
+      "year_released": 2016,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4641,
+      "title": "Beyond Blood",
+      "year_released": 2016,
+      "country": "ng",
+      "runtime": 136,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4644,
+      "title": "Attack on Leningrad",
+      "year_released": 2009,
+      "country": "ru",
+      "runtime": 110,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4649,
+      "title": "The Hobbit",
+      "year_released": 2015,
+      "country": "nz",
+      "runtime": 474,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4670,
+      "title": "Visaaranai",
+      "year_released": 2015,
+      "country": "in",
+      "runtime": 118,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4672,
+      "title": "Leipaklei",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 75,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4683,
+      "title": "Tapasya",
+      "year_released": 1976,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4684,
+      "title": "La hija de Moctezuma",
+      "year_released": 2014,
+      "country": "mx",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4687,
+      "title": "Dus Numbri",
+      "year_released": 1976,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4690,
+      "title": "Jhoola",
+      "year_released": 1962,
+      "country": "in",
+      "runtime": 137,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4698,
+      "title": "Dada Thakur",
+      "year_released": 1962,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4699,
+      "title": "Shehar Aur Sapna",
+      "year_released": 1965,
+      "country": "in",
+      "runtime": 172,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4709,
+      "title": "Mrigayaa",
+      "year_released": 1976,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4711,
+      "title": "Shodh",
+      "year_released": 1979,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4712,
+      "title": "Akaler Sandhane",
+      "year_released": 1980,
+      "country": "in",
+      "runtime": 115,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4713,
+      "title": "Dakhal",
+      "year_released": 1981,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4720,
+      "title": "Bagh Bahadur",
+      "year_released": 1990,
+      "country": "in",
+      "runtime": 98,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4722,
+      "title": "Charachar",
+      "year_released": 1996,
+      "country": "in",
+      "runtime": 97,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4723,
+      "title": "Unishe April",
+      "year_released": 1996,
+      "country": "in",
+      "runtime": 138,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4730,
+      "title": "Pulijanmam",
+      "year_released": 2006,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4732,
+      "title": "Kutty Srank",
+      "year_released": 2009,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4737,
+      "title": "Baahubali: The Beginning",
+      "year_released": 2015,
+      "country": "in",
+      "runtime": 158,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4742,
+      "title": "Uttar Falguni",
+      "year_released": 1963,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4752,
+      "title": "Tahader Katha",
+      "year_released": 1992,
+      "country": "in",
+      "runtime": 180,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4753,
+      "title": "Antareen",
+      "year_released": 1993,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4754,
+      "title": "Dahi",
+      "year_released": 1997,
+      "country": "in",
+      "runtime": 145,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4758,
+      "title": "Ballygunge Court",
+      "year_released": 2007,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4762,
+      "title": "Ranjana Ami ar Ashbo Na",
+      "year_released": 2011,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4763,
+      "title": "Shabdo",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4764,
+      "title": "Bakita Byaktigato",
+      "year_released": 2013,
+      "country": "in",
+      "runtime": 2,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4765,
+      "title": "Nirbashito",
+      "year_released": 2014,
+      "country": "in",
+      "runtime": 108,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4766,
+      "title": "Jagriti",
+      "year_released": 1954,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4767,
+      "title": "Jhanak Jhanak Payal Baje",
+      "year_released": 1955,
+      "country": "in",
+      "runtime": 143,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 4768,
+      "title": "Shri 420",
+      "year_released": 1955,
+      "country": "in",
+      "runtime": 168,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4770,
+      "title": "Lajwanti",
+      "year_released": 1958,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4780,
+      "title": "Geet Gaya Patharon Ne",
+      "year_released": 1964,
+      "country": "in",
+      "runtime": 162,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4781,
+      "title": "Shaheed",
+      "year_released": 1965,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4782,
+      "title": "Oonche Log",
+      "year_released": 1965,
+      "country": "in",
+      "runtime": 144,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 4788,
+      "title": "Phir Bhi",
+      "year_released": 1971,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4795,
+      "title": "Paar",
+      "year_released": 1984,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4798,
+      "title": "Salim Langde Pe Mat Ro",
+      "year_released": 1990,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4808,
+      "title": "Chander Pahar",
+      "year_released": 2013,
+      "country": "in",
+      "runtime": 148,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4809,
+      "title": "Sairat",
+      "year_released": 2016,
+      "country": "in",
+      "runtime": 174,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4832,
+      "title": "Under the Skin",
+      "year_released": 2013,
+      "country": "gb",
+      "runtime": 108,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4840,
+      "title": "The New World",
+      "year_released": 2005,
+      "country": "gb",
+      "runtime": 135,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4849,
+      "title": "Court",
+      "year_released": 2014,
+      "country": "in",
+      "runtime": 116,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4853,
+      "title": "Patang",
+      "year_released": 1993,
+      "country": "in",
+      "runtime": 104,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4863,
+      "title": "Here I Am",
+      "year_released": 2011,
+      "country": "au",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4864,
+      "title": "Filmistaan",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 117,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4869,
+      "title": "Snehaseema",
+      "year_released": 1954,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4872,
+      "title": "Randidangazhi",
+      "year_released": 1958,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4873,
+      "title": "Chathurangam",
+      "year_released": 1959,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4877,
+      "title": "Sabarimala Ayyappan",
+      "year_released": 1961,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4879,
+      "title": "Kaalpaadukal",
+      "year_released": 1962,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4880,
+      "title": "Ninamaninja Kaalppaadukal",
+      "year_released": 1963,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4881,
+      "title": "Doctor",
+      "year_released": 1963,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4882,
+      "title": "Kalayum Kaaminiyum",
+      "year_released": 1963,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4883,
+      "title": "Aadyakiranangal",
+      "year_released": 1964,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4884,
+      "title": "Kudumbini",
+      "year_released": 1964,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4885,
+      "title": "Kavyamela",
+      "year_released": 1965,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4889,
+      "title": "Adhyaapika",
+      "year_released": 1968,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4890,
+      "title": "Adimakal",
+      "year_released": 1969,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4892,
+      "title": "Karakanakadal",
+      "year_released": 1971,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4893,
+      "title": "Gayathri",
+      "year_released": 1973,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4894,
+      "title": "The Tolling of Bells",
+      "year_released": 1976,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4897,
+      "title": "Yagam",
+      "year_released": 1982,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4898,
+      "title": "Chappa",
+      "year_released": 1982,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4901,
+      "title": "Thinkalaazhcha Nalla Divasam",
+      "year_released": 1985,
+      "country": "in",
+      "runtime": 126,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4902,
+      "title": "Walls",
+      "year_released": 1990,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4905,
+      "title": "Swaroopam",
+      "year_released": 1992,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4911,
+      "title": "Agni Sakshi",
+      "year_released": 1996,
+      "country": "in",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4913,
+      "title": "Dany",
+      "year_released": 2001,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4915,
+      "title": "Saphalam",
+      "year_released": 2003,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4918,
+      "title": "Drishtantham",
+      "year_released": 2006,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4920,
+      "title": "Screenplay",
+      "year_released": 2008,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4925,
+      "title": "Mahatma Phule",
+      "year_released": 1954,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4926,
+      "title": "Shevagyachya Shenga",
+      "year_released": 1955,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4929,
+      "title": "Pinjra",
+      "year_released": 1973,
+      "country": "in",
+      "runtime": 175,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4932,
+      "title": "Kalat Nakalat",
+      "year_released": 1989,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4934,
+      "title": "Lapandav",
+      "year_released": 1993,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4936,
+      "title": "Tu Tithe Mee",
+      "year_released": 1998,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4937,
+      "title": "Gharabaher",
+      "year_released": 1999,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4940,
+      "title": "Uttarayan",
+      "year_released": 2004,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4943,
+      "title": "Nirop",
+      "year_released": 2007,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4944,
+      "title": "Harishchandrachi Factory",
+      "year_released": 2008,
+      "country": "in",
+      "runtime": 97,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4945,
+      "title": "Natarang",
+      "year_released": 2009,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4946,
+      "title": "Mala Aai Vhhaychy",
+      "year_released": 2011,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4948,
+      "title": "Investment",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 122,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4950,
+      "title": "Titli",
+      "year_released": 2014,
+      "country": "in",
+      "runtime": 124,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4951,
+      "title": "Gone",
+      "year_released": 2015,
+      "country": "gb",
+      "runtime": 88,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4954,
+      "title": "Raja Rani",
+      "year_released": 1956,
+      "country": "in",
+      "runtime": 168,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4955,
+      "title": "Enga Mudhalali",
+      "year_released": 1993,
+      "country": "in",
+      "runtime": 160,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4974,
+      "title": "Aalayam",
+      "year_released": 1971,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4987,
+      "title": "Kadhal Kottai",
+      "year_released": 1996,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4989,
+      "title": "Housefull",
+      "year_released": 1999,
+      "country": "in",
+      "runtime": 138,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 4997,
+      "title": "Pasanga 2: Haiku",
+      "year_released": 2009,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 4998,
+      "title": "Thenmerku Paruvakaatru",
+      "year_released": 2010,
+      "country": "in",
+      "runtime": 140,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5000,
+      "title": "Case No. 18/9",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": 115,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5002,
+      "title": "Kuttram Kadithal",
+      "year_released": 2015,
+      "country": "in",
+      "runtime": 121,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5004,
+      "title": "Todu Dongalu",
+      "year_released": 1954,
+      "country": "in",
+      "runtime": 142,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5007,
+      "title": "Bahurani",
+      "year_released": 1955,
+      "country": "in",
+      "runtime": 132,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5008,
+      "title": "Edi Nijam",
+      "year_released": 1956,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5009,
+      "title": "Bhagya Rekha",
+      "year_released": 1957,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5011,
+      "title": "Mangalya Balam",
+      "year_released": 1958,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5012,
+      "title": "Nammina Bantu",
+      "year_released": 1960,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5013,
+      "title": "Maa Inti Mahalakshmi",
+      "year_released": 1959,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5014,
+      "title": "Jayabheri జయభేర கலைவாணன",
+      "year_released": 1959,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5015,
+      "title": "Bharya Bhartalu",
+      "year_released": 1961,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5018,
+      "title": "Siri Sampadhalu",
+      "year_released": 1962,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5019,
+      "title": "Amar silpi Jakkanna",
+      "year_released": 1963,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5020,
+      "title": "Bhakta Ramadasu",
+      "year_released": 1964,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5022,
+      "title": "Manushulu Mamathalu",
+      "year_released": 1965,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5023,
+      "title": "Rangula Ratnam",
+      "year_released": 1966,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5027,
+      "title": "Pandanti Kapuram",
+      "year_released": 1972,
+      "country": "in",
+      "runtime": 165,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5028,
+      "title": "Oorummadi Bratukulu",
+      "year_released": 1976,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5029,
+      "title": "Oka Oori Katha",
+      "year_released": 1977,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5030,
+      "title": "Nagna Sathyam",
+      "year_released": 1979,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5031,
+      "title": "Harischandrudu",
+      "year_released": 1980,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5032,
+      "title": "Seetakoka Chiluka",
+      "year_released": 1981,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5033,
+      "title": "Rangula Kala",
+      "year_released": 1983,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5037,
+      "title": "Matti Manushulu",
+      "year_released": 1990,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5040,
+      "title": "Sindhooram",
+      "year_released": 1997,
+      "country": "in",
+      "runtime": 144,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5041,
+      "title": "First Love",
+      "year_released": 1998,
+      "country": "in",
+      "runtime": 146,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5042,
+      "title": "Kalisundam Raa",
+      "year_released": 2000,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5043,
+      "title": "Naam",
+      "year_released": 2003,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5045,
+      "title": "Bommalata",
+      "year_released": 2004,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5046,
+      "title": "Kamli",
+      "year_released": 2006,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5047,
+      "title": "Naa Bangaaru Talliii",
+      "year_released": 2013,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5115,
+      "title": "Io sono l'amore",
+      "year_released": 2009,
+      "country": "it",
+      "runtime": 114,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5163,
+      "title": "L'uomo che sorride",
+      "year_released": 1936,
+      "country": "it",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5180,
+      "title": "Whale Rider",
+      "year_released": 2002,
+      "country": "nz",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5187,
+      "title": "Annanukku Jai",
+      "year_released": 2016,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5218,
+      "title": "Otelo Burning",
+      "year_released": 2011,
+      "country": "za",
+      "runtime": 102,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5220,
+      "title": "Bhoomi Geetha",
+      "year_released": 1997,
+      "country": "in",
+      "runtime": 144,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5222,
+      "title": "Bettada Hoovu",
+      "year_released": 1985,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5223,
+      "title": "Maanasa Sarovara",
+      "year_released": 1982,
+      "country": "in",
+      "runtime": 140,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5225,
+      "title": "Knockout",
+      "year_released": 1935,
+      "country": "de",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5227,
+      "title": "Run Baby Run",
+      "year_released": 2013,
+      "country": "in",
+      "runtime": 180,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5243,
+      "title": "Guns of Diablo",
+      "year_released": 1965,
+      "country": "us",
+      "runtime": 91,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5245,
+      "title": "Heidi",
+      "year_released": 1965,
+      "country": "at",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5283,
+      "title": "The Lawless Breed",
+      "year_released": 1953,
+      "country": "us",
+      "runtime": 83,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5381,
+      "title": "Many Happy Returns",
+      "year_released": 1934,
+      "country": "us",
+      "runtime": 64,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5413,
+      "title": "El Chacal de Nahueltoro",
+      "year_released": 1969,
+      "country": "cl",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5422,
+      "title": "Mariposa negra",
+      "year_released": 2006,
+      "country": "pe",
+      "runtime": 118,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5432,
+      "title": "A Guy Named Joe",
+      "year_released": 1943,
+      "country": "us",
+      "runtime": 122,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5472,
+      "title": "Monster Mash",
+      "year_released": 1995,
+      "country": "us",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5483,
+      "title": "Diego Corrientes",
+      "year_released": 1937,
+      "country": "sp",
+      "runtime": 82,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5484,
+      "title": "El Hombre que Vino del Odio",
+      "year_released": 1971,
+      "country": "sp",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5489,
+      "title": "Juan Pistolas",
+      "year_released": 1936,
+      "country": "mx",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5502,
+      "title": "Albéniz",
+      "year_released": 1947,
+      "country": "ar",
+      "runtime": 125,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5505,
+      "title": "Las aventuras del Capitán Piluso",
+      "year_released": 1963,
+      "country": "ar",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5542,
+      "title": "Solomon & Sheba",
+      "year_released": 1995,
+      "country": "us",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5570,
+      "title": "The Adventures of Quentin Durward",
+      "year_released": 1955,
+      "country": "gb",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5583,
+      "title": "Cháng Hèn Gē",
+      "year_released": 2005,
+      "country": "hk",
+      "runtime": 115,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5584,
+      "title": "Aìqíng Málà Tāng",
+      "year_released": 1997,
+      "country": "cn",
+      "runtime": 109,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5585,
+      "title": "Měilì Xīn Shìjiè",
+      "year_released": 1999,
+      "country": "cn",
+      "runtime": 97,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5635,
+      "title": "Xiǎo Chéng Zhī Chūn",
+      "year_released": 2002,
+      "country": "cn",
+      "runtime": 116,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5684,
+      "title": "The Message",
+      "year_released": 1976,
+      "country": "ly",
+      "runtime": 0,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 5693,
+      "title": "Amore e ginnastica",
+      "year_released": 1973,
+      "country": "it",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5753,
+      "title": "Lakshyam",
+      "year_released": 1972,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5754,
+      "title": "Brahmasthram",
+      "year_released": 2010,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5769,
+      "title": "Die Angst des Tormanns beim Elfmeter",
+      "year_released": 1972,
+      "country": "at",
+      "runtime": 101,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5842,
+      "title": "Cavalleria rusticana",
+      "year_released": 1953,
+      "country": "it",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 5894,
+      "title": "Monsoon Shootout",
+      "year_released": 2013,
+      "country": "in",
+      "runtime": 92,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5956,
+      "title": "Much Ado About Nothing",
+      "year_released": 2012,
+      "country": "us",
+      "runtime": 108,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 5957,
+      "title": "Anbu Enge அன்பு எங்கே?",
+      "year_released": 1958,
+      "country": "in",
+      "runtime": 142,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 5958,
+      "title": "Uthami Petra Rathinam உத்தமி பெற்ற ரத்தினம்",
+      "year_released": 1960,
+      "country": "in",
+      "runtime": 149,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6044,
+      "title": "Tiān Yún Shān Chuán Qí",
+      "year_released": 1980,
+      "country": "cn",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6046,
+      "title": "Xiǎo Wǔ",
+      "year_released": 1998,
+      "country": "cn",
+      "runtime": 111,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6047,
+      "title": "Shí Qī Suì De Dān Chē",
+      "year_released": 2001,
+      "country": "cn",
+      "runtime": 113,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6064,
+      "title": "The Big Easy",
+      "year_released": 1987,
+      "country": "us",
+      "runtime": 108,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6074,
+      "title": "The Lost City of Z",
+      "year_released": 2016,
+      "country": "us",
+      "runtime": 141,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6087,
+      "title": "Tko pjeva zlo ne misli",
+      "year_released": 1970,
+      "country": "hr",
+      "runtime": 1,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6090,
+      "title": "Kevade",
+      "year_released": 1970,
+      "country": "ru",
+      "runtime": 84,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6094,
+      "title": "Eliso",
+      "year_released": 1928,
+      "country": "ru",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6098,
+      "title": "Bashu, the Little Stranger",
+      "year_released": 1989,
+      "country": "ir",
+      "runtime": 120,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6104,
+      "title": "Crocodile Dundee",
+      "year_released": 1986,
+      "country": "us",
+      "runtime": 104,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6124,
+      "title": "The Bishop's Wife (Cary and the Bishop's Wife)",
+      "year_released": 1947,
+      "country": "us",
+      "runtime": 109,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6143,
+      "title": "The Chess Player Le Joueur d'échecs",
+      "year_released": 1927,
+      "country": "fr",
+      "runtime": 135,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6196,
+      "title": "Akō Rōshi: Ten no Maki, Chi no Maki",
+      "year_released": 1956,
+      "country": "jp",
+      "runtime": 151,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6200,
+      "title": "Obalt-an",
+      "year_released": 1960,
+      "country": "kr",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6207,
+      "title": "Hon⁴ Zin³ Ji⁶",
+      "year_released": 2016,
+      "country": "cn",
+      "runtime": 110,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6214,
+      "title": "Liebeswalzer",
+      "year_released": 1930,
+      "country": "de",
+      "runtime": 98,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 6230,
+      "title": "La Fayette",
+      "year_released": 1961,
+      "country": "fr",
+      "runtime": 112,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6267,
+      "title": "Un balcon sur la mer",
+      "year_released": 2010,
+      "country": "fr",
+      "runtime": 1,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6271,
+      "title": "Split",
+      "year_released": 2016,
+      "country": "us",
+      "runtime": 117,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6300,
+      "title": "Lady Godiva Rides Again Bikini Baby",
+      "year_released": 1951,
+      "country": "gb",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6315,
+      "title": "Il burattinaio",
+      "year_released": 1994,
+      "country": "it",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6332,
+      "title": "You Can Count On Me",
+      "year_released": 2000,
+      "country": "us",
+      "runtime": 111,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 6340,
+      "title": "Sāngè Módēng Nǚxìng",
+      "year_released": 1932,
+      "country": "cn",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6344,
+      "title": "Lìrén Xing",
+      "year_released": 1949,
+      "country": "cn",
+      "runtime": 102,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6367,
+      "title": "7 Zwerge",
+      "year_released": 2004,
+      "country": "de",
+      "runtime": 91,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6416,
+      "title": "Le Joueur de violon",
+      "year_released": 1994,
+      "country": "be",
+      "runtime": 94,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6500,
+      "title": "Le Diable et les Dix Commandements",
+      "year_released": 1963,
+      "country": "fr",
+      "runtime": 143,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6506,
+      "title": "Ong-Bak: Muay Thai Warrior",
+      "year_released": 2003,
+      "country": "th",
+      "runtime": 108,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6507,
+      "title": "Teng Nong kon maha hia (Teng and Nong: The Movie)",
+      "year_released": 2007,
+      "country": "th",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6508,
+      "title": "The Holy Man (Luang Phii Teng)",
+      "year_released": 2005,
+      "country": "th",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6509,
+      "title": "Ruang Talok 69 (6ixtynin9)",
+      "year_released": 1999,
+      "country": "th",
+      "runtime": 118,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6551,
+      "title": "Croupier",
+      "year_released": 1999,
+      "country": "gb",
+      "runtime": 94,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6554,
+      "title": "The Black Hand (The Birth of the Mafia)",
+      "year_released": 1973,
+      "country": "it",
+      "runtime": 90,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6619,
+      "title": "In Spring",
+      "year_released": 1929,
+      "country": "ru",
+      "runtime": 153,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6632,
+      "title": "Zapata, el sueño del héroe",
+      "year_released": 2004,
+      "country": "mx",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6634,
+      "title": "The Black Rose",
+      "year_released": 1950,
+      "country": "us",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6636,
+      "title": "The Black Tulip",
+      "year_released": 2010,
+      "country": "us",
+      "runtime": 116,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6648,
+      "title": "Volle maan",
+      "year_released": 2002,
+      "country": "nl",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6687,
+      "title": "Seance",
+      "year_released": 2001,
+      "country": "jp",
+      "runtime": 118,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6690,
+      "title": "Isoroku",
+      "year_released": 2011,
+      "country": "jp",
+      "runtime": 140,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6716,
+      "title": "Passion",
+      "year_released": 2012,
+      "country": "de",
+      "runtime": 94,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6748,
+      "title": "Ladrones y Mentirosos Thieves and Liars",
+      "year_released": 2006,
+      "country": "pr",
+      "runtime": 114,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6749,
+      "title": "Cayo",
+      "year_released": 2005,
+      "country": "pr",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6750,
+      "title": "Maldeamores",
+      "year_released": 2007,
+      "country": "pr",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6752,
+      "title": "Sangre de cóndor",
+      "year_released": 1969,
+      "country": "bo",
+      "runtime": 70,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6753,
+      "title": "Mi socio",
+      "year_released": 1983,
+      "country": "bo",
+      "runtime": 83,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6754,
+      "title": "Los hermanos Cartagena",
+      "year_released": 1984,
+      "country": "bo",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6755,
+      "title": "Olvidados",
+      "year_released": 2013,
+      "country": "bo",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6759,
+      "title": "Sin filtro",
+      "year_released": 2016,
+      "country": "cl",
+      "runtime": 1,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6766,
+      "title": "A Trip to Jamaica",
+      "year_released": 2016,
+      "country": "ng",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6767,
+      "title": "'76",
+      "year_released": 2016,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6779,
+      "title": "You and I",
+      "year_released": 2008,
+      "country": "us",
+      "runtime": 100,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6790,
+      "title": "Tromba",
+      "year_released": 1949,
+      "country": "it",
+      "runtime": 96,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6798,
+      "title": "Die Söhne der großen Bärin",
+      "year_released": 1966,
+      "country": "de",
+      "runtime": 92,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6807,
+      "title": "Sole a catinelle",
+      "year_released": 2013,
+      "country": "it",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6819,
+      "title": "21 Days",
+      "year_released": 1940,
+      "country": "gb",
+      "runtime": 72,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6835,
+      "title": "The Land",
+      "year_released": 1969,
+      "country": "eg",
+      "runtime": 130,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6848,
+      "title": "Il corsaro nero",
+      "year_released": 1937,
+      "country": "it",
+      "runtime": 96,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6870,
+      "title": "Paradjanov",
+      "year_released": 2013,
+      "country": "ua",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6929,
+      "title": "Bharathan",
+      "year_released": 1992,
+      "country": "in",
+      "runtime": 130,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6930,
+      "title": "Vishwa",
+      "year_released": 1999,
+      "country": "in",
+      "runtime": 145,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6938,
+      "title": "The Men of Sherwoof Forest",
+      "year_released": 1954,
+      "country": "gb",
+      "runtime": 77,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6951,
+      "title": "Dabbu Bhale Jabbu",
+      "year_released": 1992,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 6992,
+      "title": "Guns for San Sebastian",
+      "year_released": 1968,
+      "country": "mx",
+      "runtime": 111,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 6997,
+      "title": "El ojo de vidrio",
+      "year_released": 1969,
+      "country": "mx",
+      "runtime": 117,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7000,
+      "title": "Messalina",
+      "year_released": 1951,
+      "country": "sp",
+      "runtime": 102,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7005,
+      "title": "Turning Point",
+      "year_released": 2012,
+      "country": "us",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7012,
+      "title": "Dil Daulat Duniya",
+      "year_released": 1972,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7037,
+      "title": "Fei¹ Zau¹ Wo⁴ Soeng⁶",
+      "year_released": 1991,
+      "country": "hk",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7086,
+      "title": "The Call of the Wild",
+      "year_released": 1972,
+      "country": "gb",
+      "runtime": 103,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7088,
+      "title": "Les Trois Mousquetaires",
+      "year_released": 1961,
+      "country": "fr",
+      "runtime": 186,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 7094,
+      "title": "The French, They Are a Funny Race (Les Carnets du Major Thompson)",
+      "year_released": 1955,
+      "country": "fr",
+      "runtime": 105,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7107,
+      "title": "Jurm",
+      "year_released": 2005,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7150,
+      "title": "Dǒu Niú",
+      "year_released": 2009,
+      "country": "cn",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7155,
+      "title": "Rén Shān Rén Hǎi",
+      "year_released": 2011,
+      "country": "cn",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7156,
+      "title": "Fēi Chéng Wù Rǎo 2",
+      "year_released": 2010,
+      "country": "cn",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7157,
+      "title": "Hán Jià",
+      "year_released": 2010,
+      "country": "cn",
+      "runtime": 91,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7159,
+      "title": "Mín Jǐng Gù Shì",
+      "year_released": 1995,
+      "country": "cn",
+      "runtime": 105,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7160,
+      "title": "Nǚ Lán Wǔ Hào",
+      "year_released": 1957,
+      "country": "cn",
+      "runtime": 86,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7162,
+      "title": "Danger",
+      "year_released": 2005,
+      "country": "in",
+      "runtime": 126,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7164,
+      "title": "The Father",
+      "year_released": 1996,
+      "country": "ir",
+      "runtime": 96,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7166,
+      "title": "Dōng Chūn De Rìzǐ",
+      "year_released": 1993,
+      "country": "cn",
+      "runtime": 80,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7167,
+      "title": "Jiǎ Fāng Yǐ Fāng",
+      "year_released": 1997,
+      "country": "cn",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7171,
+      "title": "Běn Mìng Nián",
+      "year_released": 1990,
+      "country": "cn",
+      "runtime": 107,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7173,
+      "title": "Máng Jǐng",
+      "year_released": 2003,
+      "country": "cn",
+      "runtime": 92,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7174,
+      "title": "The Fall",
+      "year_released": 2008,
+      "country": "us",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7175,
+      "title": "Raam",
+      "year_released": 2006,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7180,
+      "title": "Lúshān Liàn",
+      "year_released": 1980,
+      "country": "cn",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7202,
+      "title": "Gnana Oli",
+      "year_released": 1972,
+      "country": "in",
+      "runtime": 151,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7203,
+      "title": "Biyer Phool",
+      "year_released": 1996,
+      "country": "in",
+      "runtime": 183,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7204,
+      "title": "Raja Ki Aayegi Baraat",
+      "year_released": 1997,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7211,
+      "title": "Maro Charitra",
+      "year_released": 2010,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7219,
+      "title": "Billionaire Boys Club",
+      "year_released": 2015,
+      "country": "us",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7249,
+      "title": "A Touch of Larceny",
+      "year_released": 1959,
+      "country": "gb",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7254,
+      "title": "Fúróng Zhèn",
+      "year_released": 1986,
+      "country": "cn",
+      "runtime": 164,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7256,
+      "title": "Ai Le Zhongnian",
+      "year_released": 1949,
+      "country": "cn",
+      "runtime": 100,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7257,
+      "title": "Jī Máo Xìn",
+      "year_released": 1954,
+      "country": "cn",
+      "runtime": 70,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7308,
+      "title": "Nevesta",
+      "year_released": 2017,
+      "country": "ru",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7362,
+      "title": "Sān Shēng Sān Shì Shí Lǐ Táo Huā",
+      "year_released": 2017,
+      "country": "cn",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7365,
+      "title": "Nànfū Nànqī",
+      "year_released": 1913,
+      "country": "cn",
+      "runtime": 30,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7372,
+      "title": "Bhālaivāsalêi Ghara Vām̐dhā Yāya় Nā",
+      "year_released": 2010,
+      "country": "bd",
+      "runtime": 160,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7373,
+      "title": "Khaidāra Parê Mā",
+      "year_released": 2012,
+      "country": "bd",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7374,
+      "title": "Ārai Bhālaivāsavai Taimāya়",
+      "year_released": 2015,
+      "country": "bd",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7375,
+      "title": "Tumi Svapna Tumi Sādhanā",
+      "year_released": 2008,
+      "country": "bd",
+      "runtime": 160,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7376,
+      "title": "Valavai Kathā Vāsara Gharê",
+      "year_released": 2009,
+      "country": "bd",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7377,
+      "title": "Nissash Amar Tumi",
+      "year_released": 2010,
+      "country": "bd",
+      "runtime": 155,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7381,
+      "title": "The Small Back Room (Hour of Glory)",
+      "year_released": 1949,
+      "country": "gb",
+      "runtime": 106,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7402,
+      "title": "Moment of Danger Malaga",
+      "year_released": 1960,
+      "country": "gb",
+      "runtime": 97,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7425,
+      "title": "Pritjazhenie",
+      "year_released": 2017,
+      "country": "ru",
+      "runtime": 132,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7451,
+      "title": "La jaula de oro",
+      "year_released": 2013,
+      "country": "mx",
+      "runtime": 102,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7479,
+      "title": "Qīng Sōng + Yú Kuài",
+      "year_released": 2016,
+      "country": "hk",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7484,
+      "title": "La Belle Américaine",
+      "year_released": 1962,
+      "country": "fr",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7489,
+      "title": "Rage in Heaven",
+      "year_released": 1941,
+      "country": "us",
+      "runtime": 85,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7585,
+      "title": "Anarkali",
+      "year_released": 1953,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7598,
+      "title": "Anubis en het pad der 7 zonden",
+      "year_released": 2008,
+      "country": "be",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7604,
+      "title": "Around the World Under the Sea",
+      "year_released": 1966,
+      "country": "us",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7620,
+      "title": "Baahubali 2: The Conclusion",
+      "year_released": 2017,
+      "country": "in",
+      "runtime": 171,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7629,
+      "title": "The New Mutants",
+      "year_released": 2019,
+      "country": "us",
+      "runtime": 116,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7632,
+      "title": "Bank Bang",
+      "year_released": 2008,
+      "country": "gr",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7638,
+      "title": "Basic Instinct 2",
+      "year_released": 1992,
+      "country": "de",
+      "runtime": 114,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7647,
+      "title": "Bees Saal Baad",
+      "year_released": 1962,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7675,
+      "title": "Vasa 2",
+      "year_released": 2017,
+      "country": "bd",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7679,
+      "title": "Smelye ljudi",
+      "year_released": 1950,
+      "country": "ru",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7686,
+      "title": "Bulong",
+      "year_released": 2011,
+      "country": "ph",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7704,
+      "title": "MOJO",
+      "year_released": 2017,
+      "country": "in",
+      "runtime": 110,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7712,
+      "title": "Chhello Divas",
+      "year_released": 2015,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7721,
+      "title": "Reykjavik Whale Watching Massacre",
+      "year_released": 2009,
+      "country": "is",
+      "runtime": 121,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7753,
+      "title": "Death Note 2: The Last Name",
+      "year_released": 2006,
+      "country": "jp",
+      "runtime": 139,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7783,
+      "title": "Special Delivery",
+      "year_released": 2008,
+      "country": "us",
+      "runtime": 111,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7784,
+      "title": "Dobol Trobol: Lets Get Redi 2 Rambol!",
+      "year_released": 2008,
+      "country": "ph",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7788,
+      "title": "Doraemon Nobita no Nankyoku kachikōchi dai bōken",
+      "year_released": 2017,
+      "country": "jp",
+      "runtime": 101,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7790,
+      "title": "Doraemon Shin • Nobita no Nippon Tanjō",
+      "year_released": 2016,
+      "country": "jp",
+      "runtime": 104,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7794,
+      "title": "Doraemon: Nobita no Supēsu Hīrōzu",
+      "year_released": 2015,
+      "country": "jp",
+      "runtime": 100,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7796,
+      "title": "Dossier K.",
+      "year_released": 2009,
+      "country": "be",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7810,
+      "title": "Ch. P. — Chrezvychajnoe proisshestvie",
+      "year_released": 1958,
+      "country": "ru",
+      "runtime": 170,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7825,
+      "title": "Es por tu bien",
+      "year_released": 2017,
+      "country": "sp",
+      "runtime": 1,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7830,
+      "title": "Every Breath U Take",
+      "year_released": 2012,
+      "country": "ph",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7842,
+      "title": "Chojaktoen Tosi",
+      "year_released": 2017,
+      "country": "kr",
+      "runtime": 126,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7860,
+      "title": "Flowers in the Shadows",
+      "year_released": 2008,
+      "country": "jp",
+      "runtime": 129,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7865,
+      "title": "For the First Time",
+      "year_released": 2008,
+      "country": "ph",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7894,
+      "title": "Garfield: The Movie",
+      "year_released": 2004,
+      "country": "us",
+      "runtime": 80,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7898,
+      "title": "Ghana Must Go",
+      "year_released": 2016,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7927,
+      "title": "Haathi Mere Saathi",
+      "year_released": 1993,
+      "country": "pk",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7932,
+      "title": "Hannah Montana and Miley Cyrus: Best of Both Worlds Concert",
+      "year_released": 2008,
+      "country": "us",
+      "runtime": 74,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 7946,
+      "title": "He's Just Not That into You",
+      "year_released": 2009,
+      "country": "us",
+      "runtime": 129,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 7989,
+      "title": "Haulling",
+      "year_released": 2012,
+      "country": "kr",
+      "runtime": 114,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 7997,
+      "title": "Tyler Perry's I Can Do Bad All By Myself",
+      "year_released": 2009,
+      "country": "us",
+      "runtime": 113,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8004,
+      "title": "I-4:Loufa kai Apallagi",
+      "year_released": 2008,
+      "country": "gr",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8013,
+      "title": "In Your Eyes",
+      "year_released": 2010,
+      "country": "ph",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8037,
+      "title": "Iyore",
+      "year_released": 2014,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8059,
+      "title": "Molis horisa",
+      "year_released": 2008,
+      "country": "gr",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8068,
+      "title": "Love",
+      "year_released": 1991,
+      "country": "in",
+      "runtime": 153,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8072,
+      "title": "Kamen Raidā × Kamen Raidā × Kamen Raidā Za Mūbī: Chō Den'ō Torirojī",
+      "year_released": 2010,
+      "country": "jp",
+      "runtime": 72,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8077,
+      "title": "Karsandas Pay & Use",
+      "year_released": 2017,
+      "country": "in",
+      "runtime": 2,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8078,
+      "title": "Kath and Kimderella",
+      "year_released": 2012,
+      "country": "au",
+      "runtime": 86,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8080,
+      "title": "Khazanchi",
+      "year_released": 1941,
+      "country": "us",
+      "runtime": 171,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8085,
+      "title": "Kilómetro 31",
+      "year_released": 2006,
+      "country": "mx",
+      "runtime": 103,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8103,
+      "title": "L'ora legale",
+      "year_released": 2017,
+      "country": "it",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8106,
+      "title": "Love Express",
+      "year_released": 2016,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8107,
+      "title": "La hora cero",
+      "year_released": 2010,
+      "country": "ve",
+      "runtime": 1,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8131,
+      "title": "Limit Of Love 海猿",
+      "year_released": 2006,
+      "country": "jp",
+      "runtime": 112,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8142,
+      "title": "Eva",
+      "year_released": 2010,
+      "country": "ro",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8147,
+      "title": "Love Me Again",
+      "year_released": 2008,
+      "country": "ph",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8149,
+      "title": "Ljubov' i golubi",
+      "year_released": 1985,
+      "country": "ru",
+      "runtime": 107,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8153,
+      "title": "Ljubov' Jarovaja",
+      "year_released": 1953,
+      "country": "ru",
+      "runtime": 155,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8157,
+      "title": "Tyler Perry's Madea's Family Reunion",
+      "year_released": 2006,
+      "country": "us",
+      "runtime": 109,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8168,
+      "title": "Marat-on",
+      "year_released": 2005,
+      "country": "kr",
+      "runtime": 117,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8171,
+      "title": "Married but Living Single",
+      "year_released": 2012,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8172,
+      "title": "Kamunyi Wigi",
+      "year_released": 2005,
+      "country": "kr",
+      "runtime": 115,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8199,
+      "title": "Meu Nome não É Johnny",
+      "year_released": 2008,
+      "country": "br",
+      "runtime": 118,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8253,
+      "title": "Nima, Keu Kangeul Keonneoji Mao",
+      "year_released": 2013,
+      "country": "kr",
+      "runtime": 85,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8255,
+      "title": "My Name Is Khan",
+      "year_released": 2013,
+      "country": "bd",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8263,
+      "title": "Peomjoewayi Cheonjaeng: Nabbeunnomdeul Cheonseongsidae",
+      "year_released": 2012,
+      "country": "kr",
+      "runtime": 133,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8282,
+      "title": "Forced Entry",
+      "year_released": 2002,
+      "country": "us",
+      "runtime": 130,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8287,
+      "title": "The Woman",
+      "year_released": 2011,
+      "country": "us",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8312,
+      "title": "Olanlar Oldu",
+      "year_released": 2017,
+      "country": "tr",
+      "runtime": 60,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8324,
+      "title": "Open Water",
+      "year_released": 2003,
+      "country": "us",
+      "runtime": 79,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8327,
+      "title": "Os Maias",
+      "year_released": 2014,
+      "country": "pt",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8335,
+      "title": "Out of Luck",
+      "year_released": 2015,
+      "country": "ng",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8349,
+      "title": "Paran Jai Jaliya Re",
+      "year_released": 2009,
+      "country": "in",
+      "runtime": 155,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8386,
+      "title": "Posto",
+      "year_released": 2017,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8414,
+      "title": "Mohabbat Ki Kasauti",
+      "year_released": 1934,
+      "country": "in",
+      "runtime": 121,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8436,
+      "title": "Lù Dǐng Jì Èr Shén Lóng Jiào",
+      "year_released": 1992,
+      "country": "hk",
+      "runtime": 93,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8442,
+      "title": "Rurouni Kenshin: The Legend Ends",
+      "year_released": 2014,
+      "country": "jp",
+      "runtime": 135,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8443,
+      "title": "Rurouni Kenshin: Kyoto Inferno",
+      "year_released": 2014,
+      "country": "jp",
+      "runtime": 139,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8447,
+      "title": "Safe Sex",
+      "year_released": 2000,
+      "country": "gr",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8448,
+      "title": "Samadhi",
+      "year_released": 1950,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8450,
+      "title": "Sangam",
+      "year_released": 1964,
+      "country": "pk",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8451,
+      "title": "Sasura Bada PaisawalaPaisawalasudra",
+      "year_released": 2004,
+      "country": "in",
+      "runtime": 164,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8461,
+      "title": "Eunmirhage Widaehage",
+      "year_released": 2013,
+      "country": "kr",
+      "runtime": 123,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8463,
+      "title": "Sedekku・bare",
+      "year_released": 2011,
+      "country": "tw",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8478,
+      "title": "Shaheed",
+      "year_released": 1948,
+      "country": "in",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8483,
+      "title": "She's The One",
+      "year_released": 2013,
+      "country": "ph",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8541,
+      "title": "Starting Over Again",
+      "year_released": 2016,
+      "country": "it",
+      "runtime": 64,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8561,
+      "title": "Nimeun Meon Kose",
+      "year_released": 2008,
+      "country": "kr",
+      "runtime": 126,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8575,
+      "title": "Tin¹ Gei¹ : Fu³ Ceon¹ Saan¹ Geoi¹ Tou⁴",
+      "year_released": 2013,
+      "country": "cn",
+      "runtime": 122,
+      "current_status": "多个候选均获支持，无法唯一确定"
+    },
+    {
+      "movieid": 8578,
+      "title": "T2 Tenement 2",
+      "year_released": 2010,
+      "country": "ph",
+      "runtime": 100,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8585,
+      "title": "Taxi Driver: Oko Ashewo",
+      "year_released": 2015,
+      "country": "ng",
+      "runtime": 110,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8595,
+      "title": "Tempting Fate",
+      "year_released": 2015,
+      "country": "us",
+      "runtime": 115,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8598,
+      "title": "Texas Chainsaw",
+      "year_released": 2013,
+      "country": "us",
+      "runtime": 92,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8613,
+      "title": "Che",
+      "year_released": 2008,
+      "country": "sp",
+      "runtime": 257,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8624,
+      "title": "Born Losers",
+      "year_released": 1968,
+      "country": "us",
+      "runtime": 113,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8695,
+      "title": "Vsadnik bez golovy",
+      "year_released": 1972,
+      "country": "ru",
+      "runtime": 104,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8725,
+      "title": "Teo K-ing",
+      "year_released": 2017,
+      "country": "kr",
+      "runtime": 157,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8774,
+      "title": "The Pirate Fairy",
+      "year_released": 2014,
+      "country": "us",
+      "runtime": 78,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8790,
+      "title": "Rebound",
+      "year_released": 2005,
+      "country": "us",
+      "runtime": 103,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8794,
+      "title": "The Four Feathers",
+      "year_released": 1977,
+      "country": "gb",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8813,
+      "title": "Kamennyj tsvetok",
+      "year_released": 1946,
+      "country": "ru",
+      "runtime": 83,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8823,
+      "title": "Der Turm",
+      "year_released": 2012,
+      "country": "de",
+      "runtime": 3,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8845,
+      "title": "The Woman in Black: Angel of Death",
+      "year_released": 2014,
+      "country": "ca",
+      "runtime": 98,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8846,
+      "title": "Dà Xǐ Lín Mén",
+      "year_released": 2015,
+      "country": "tw",
+      "runtime": 104,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8885,
+      "title": "The Tunnel",
+      "year_released": 2009,
+      "country": "za",
+      "runtime": 25,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8890,
+      "title": "Uma Aventura na Casa Assombrada",
+      "year_released": 2009,
+      "country": "pt",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8932,
+      "title": "Ti ekanes ston polemo Thanasi",
+      "year_released": 1971,
+      "country": "gr",
+      "runtime": 85,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8959,
+      "title": "Yaya and Angelina The Spoiled Brat Movie",
+      "year_released": 2009,
+      "country": "ph",
+      "runtime": 96,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8967,
+      "title": "Your Name Here",
+      "year_released": 2015,
+      "country": "ca",
+      "runtime": 87,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 8979,
+      "title": "Cha Yan Daai Liu Bok Meng Chai",
+      "year_released": 1979,
+      "country": "hk",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 8993,
+      "title": "The Girl in the Spider's Web",
+      "year_released": 2018,
+      "country": "se",
+      "runtime": 0,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9003,
+      "title": "Zhàntái",
+      "year_released": 2000,
+      "country": "cn",
+      "runtime": 154,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9009,
+      "title": "Hóng Gāoliáng",
+      "year_released": 1987,
+      "country": "cn",
+      "runtime": 95,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9019,
+      "title": "Yángguāng Cànlàn De Rìzi",
+      "year_released": 1994,
+      "country": "cn",
+      "runtime": 134,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9020,
+      "title": "Lán Fēngzheng",
+      "year_released": 1993,
+      "country": "cn",
+      "runtime": 140,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9024,
+      "title": "Túyǎ De Hūnshì",
+      "year_released": 2006,
+      "country": "cn",
+      "runtime": 86,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9029,
+      "title": "Wànjiā Dēnghuǒ",
+      "year_released": 1948,
+      "country": "cn",
+      "runtime": 121,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9033,
+      "title": "Fēi Chéng Wù Rǎo",
+      "year_released": 2008,
+      "country": "cn",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9034,
+      "title": "Nàshān Nàrén Nàgǒu",
+      "year_released": 1999,
+      "country": "cn",
+      "runtime": 93,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9038,
+      "title": "Hóngsè Niángzijūn",
+      "year_released": 1961,
+      "country": "cn",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9039,
+      "title": "Shānhé Gùrén",
+      "year_released": 2015,
+      "country": "cn",
+      "runtime": 131,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9044,
+      "title": "Zeoi³ Gaai¹ Paak³ Dong³ Hai⁶ Lit⁶",
+      "year_released": 1982,
+      "country": "hk",
+      "runtime": 565,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9056,
+      "title": "Yoddha",
+      "year_released": 1992,
+      "country": "in",
+      "runtime": 149,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 9057,
+      "title": "Uindaria",
+      "year_released": 1986,
+      "country": "us",
+      "runtime": 101,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9058,
+      "title": "Aha Naa-Pellanta!",
+      "year_released": 1987,
+      "country": "in",
+      "runtime": 147,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9060,
+      "title": "Shehar Aur Sapna (The City and the Dream)",
+      "year_released": 1963,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9062,
+      "title": "Mudhalali முதலாளி",
+      "year_released": 1957,
+      "country": "in",
+      "runtime": 160,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9068,
+      "title": "Tiger",
+      "year_released": 2015,
+      "country": "in",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9074,
+      "title": "Cheonuch-i",
+      "year_released": 2009,
+      "country": "kr",
+      "runtime": 119,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9076,
+      "title": "Funeral Home",
+      "year_released": 1980,
+      "country": "ca",
+      "runtime": 93,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9085,
+      "title": "Àiqíng Wànsuì",
+      "year_released": 1994,
+      "country": "tw",
+      "runtime": 118,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9097,
+      "title": "Xiáo Wǎnyì",
+      "year_released": 1933,
+      "country": "cn",
+      "runtime": 114,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9107,
+      "title": "Dà Lù",
+      "year_released": 1934,
+      "country": "cn",
+      "runtime": 104,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9109,
+      "title": "Guān Yīn Shān",
+      "year_released": 2010,
+      "country": "cn",
+      "runtime": 104,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9110,
+      "title": "Ki Kareta",
+      "year_released": 2009,
+      "country": "jp",
+      "runtime": 84,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9111,
+      "title": "Bā Shān Yè Yǔ",
+      "year_released": 1981,
+      "country": "cn",
+      "runtime": 86,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9119,
+      "title": "Xún Qiāng",
+      "year_released": 2002,
+      "country": "cn",
+      "runtime": 87,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9123,
+      "title": "Meiyou Hang Biao de Heliu",
+      "year_released": 1983,
+      "country": "cn",
+      "runtime": 100,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9124,
+      "title": "鬼ga来ta!",
+      "year_released": 2000,
+      "country": "cn",
+      "runtime": 139,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9141,
+      "title": "Zeoi¹ Lung⁴",
+      "year_released": 2017,
+      "country": "cn",
+      "runtime": 112,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9142,
+      "title": "Ramgarh Ke Sholay रामगढ़ के शोले",
+      "year_released": 1991,
+      "country": "in",
+      "runtime": 124,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9145,
+      "title": "Jhanak Jhanak Payal Baaje",
+      "year_released": 1955,
+      "country": "in",
+      "runtime": 143,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 9146,
+      "title": "Oonche Log ऊँचे लोग",
+      "year_released": 1965,
+      "country": "in",
+      "runtime": 144,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 9149,
+      "title": "Bus Stop",
+      "year_released": 2012,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9151,
+      "title": "Four Two Ka One",
+      "year_released": 2013,
+      "country": "in",
+      "runtime": null,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9160,
+      "title": "The Ceremony",
+      "year_released": 1971,
+      "country": "jp",
+      "runtime": 123,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 9161,
+      "title": "Kanashimi no Belladonna",
+      "year_released": 1973,
+      "country": "jp",
+      "runtime": 86,
+      "current_status": "外部编号配对冲突，暂未采用"
+    },
+    {
+      "movieid": 9170,
+      "title": "Minyeoneun Koeroweo",
+      "year_released": 2006,
+      "country": "kr",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9176,
+      "title": "Ong Bak 2: The Beginning",
+      "year_released": 2008,
+      "country": "th",
+      "runtime": 98,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9180,
+      "title": "Bāng Bāng Wǒ Ài Shén",
+      "year_released": 2007,
+      "country": "tw",
+      "runtime": 120,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9184,
+      "title": "Tuī Shǒu",
+      "year_released": 1992,
+      "country": "tw",
+      "runtime": 105,
+      "current_status": "候选证据不足，未通过匹配规则"
+    },
+    {
+      "movieid": 9191,
+      "title": "Neela Kuyil",
+      "year_released": 1995,
+      "country": "in",
+      "runtime": 130,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9192,
+      "title": "Sindooram",
+      "year_released": 1976,
+      "country": "in",
+      "runtime": null,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9193,
+      "title": "Osenniy marafon",
+      "year_released": 1979,
+      "country": "ru",
+      "runtime": 90,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9194,
+      "title": "Andha Naal",
+      "year_released": 1996,
+      "country": "in",
+      "runtime": 140,
+      "current_status": "未找到符合规则且有简介的候选"
+    },
+    {
+      "movieid": 9196,
+      "title": "La jaula de oro",
+      "year_released": 1987,
+      "country": "mx",
+      "runtime": 90,
+      "current_status": "候选证据不足，未通过匹配规则"
+    }
+  ]
+}

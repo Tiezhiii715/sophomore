@@ -1,0 +1,11 @@
+{
+  "memberid": 14,
+  "user_name": "danse",
+  "round": "recommendation_round1",
+  "recorded_date": "2026-12-10",
+  "raw_feedback": "据她所说推荐的还行",
+  "scope": "whole recommendation list",
+  "numeric_rating": null,
+  "per_movie_liking": null,
+  "interpretation": "User reports the list is acceptable; do not treat this as ten positive ratings or a measured accuracy score."
+}

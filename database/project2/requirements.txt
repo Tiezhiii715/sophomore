@@ -1,0 +1,9 @@
+# Recorded Python 3.13 experiment environment.
+# Task 4 alone only needs psycopg[binary].
+numpy==2.5.5
+torch==2.15.0
+transformers==5.25.0
+sentence-transformers==6.3.0
+huggingface-hub==2.5.0
+psycopg[binary]==3.3.9
+pgvector==0.5.1

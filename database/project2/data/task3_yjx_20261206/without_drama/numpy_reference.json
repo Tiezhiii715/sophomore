@@ -1,0 +1,95 @@
+{
+  "candidate_count": 3211,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 9025,
+      "title": "Jīng Kē Cì Qín Wáng",
+      "year_released": 1998,
+      "score": 3.03,
+      "positive_support": 3.03,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 5169,
+      "title": "Por Trás do Pano",
+      "year_released": 1999,
+      "score": 2.9,
+      "positive_support": 2.9,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 75,
+      "title": "Orkestar bez ime",
+      "year_released": 1982,
+      "score": 2.72,
+      "positive_support": 2.72,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 8968,
+      "title": "Zack and Miri Make a Porno",
+      "year_released": 2008,
+      "score": 2.72,
+      "positive_support": 2.72,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 10674,
+      "title": "The Roses",
+      "year_released": 2025,
+      "score": 2.72,
+      "positive_support": 2.72,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 8757,
+      "title": "The Mummy: Tomb of the Dragon Emperor",
+      "year_released": 2008,
+      "score": 2.68,
+      "positive_support": 2.68,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 7109,
+      "title": "Amar Akbar Anthony",
+      "year_released": 2015,
+      "score": 2.64,
+      "positive_support": 2.64,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 1514,
+      "title": "Novecento",
+      "year_released": 1976,
+      "score": 2.58,
+      "positive_support": 2.58,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 9516,
+      "title": "Dragonkeeper",
+      "year_released": 2024,
+      "score": 2.54,
+      "positive_support": 2.54,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9099,
+      "title": "Sai¹ Jau⁴ Gei³ Zi¹ Syun¹ Ng⁴ Hung¹ Saam¹ Daa² Baak⁶ Gwat¹ Zing¹",
+      "year_released": 2016,
+      "score": 2.49,
+      "positive_support": 2.49,
+      "negative_penalty": 0.0
+    }
+  ]
+}

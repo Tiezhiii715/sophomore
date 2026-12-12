@@ -1,0 +1,45 @@
+{
+  "survey_movies": 22,
+  "survey_positive_movies": 14,
+  "survey_negative_movies": 8,
+  "survey_choices": 27,
+  "aspect_counts": {
+    "1": 6,
+    "5": 12,
+    "2": 6,
+    "4": 3
+  },
+  "new_rated_movies": 15,
+  "updated_existing_movies": 7,
+  "retained_old_movies": 13,
+  "current_total_movies": 35,
+  "current_positive_movies": 20,
+  "current_negative_movies": 15,
+  "current_choices": 47,
+  "new_catalog_movies": 2,
+  "catalog_movies": 9966,
+  "exact_deletion_approved": {
+    "scope": {
+      "reasonid": 44,
+      "memberid": 11,
+      "movieid": 1430,
+      "old_aspectid": 2,
+      "reason": "Replace two old specific likes with the newly specified single Overall like; retain reason15 as Overall."
+    },
+    "user_reply": "允许，按这次调查更新",
+    "confirmed": true
+  },
+  "other_users_unchanged": true,
+  "unmentioned_preferences_unchanged": true,
+  "recommendation_verification": {
+    "top10_and_scores_match_numpy": true,
+    "all_contributions_match": true,
+    "all_contributions_match_with_float_tolerance": true,
+    "numeric_tie_adjustments": [],
+    "verified_contributions": 8624,
+    "read_only_run": true,
+    "rated_movies_excluded": true,
+    "catalog_movies": 9966
+  },
+  "recommendation_result": "recommendation_trial/recommendation_result.json"
+}

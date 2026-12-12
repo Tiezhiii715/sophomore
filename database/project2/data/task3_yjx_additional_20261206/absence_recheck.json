@@ -1,0 +1,124 @@
+{
+  "original_dump": "C:\\Users\\HUAWEI\\Desktop\\filmdb(1).sql",
+  "original_dump_sha256": "9275f067d6a407cbbfe6487c19975f46315ea21264a34b3af5dac3ae3fa582b9",
+  "original_movies": 9204,
+  "original_aliases_with_movieid": 3325,
+  "before_import_movies": 9956,
+  "results": [
+    {
+      "title": "我不是药神",
+      "year": 2018,
+      "checked_names": [
+        "Dying to Survive",
+        "我不是药神",
+        "我不是药神"
+      ],
+      "original_title_or_alias_matches": [],
+      "before_import_title_alias_year_matches": []
+    },
+    {
+      "title": "七月与安生",
+      "year": 2016,
+      "checked_names": [
+        "SoulMate",
+        "七月与安生",
+        "七月与安生"
+      ],
+      "original_title_or_alias_matches": [],
+      "before_import_title_alias_year_matches": []
+    },
+    {
+      "title": "少年的你",
+      "year": 2019,
+      "checked_names": [
+        "Better Days",
+        "少年的你",
+        "少年的你"
+      ],
+      "original_title_or_alias_matches": [],
+      "before_import_title_alias_year_matches": []
+    },
+    {
+      "title": "忠犬八公的故事",
+      "year": 2009,
+      "checked_names": [
+        "Hachi: A Dog's Tale",
+        "Hachi: A Dog's Tale",
+        "忠犬八公的故事"
+      ],
+      "original_title_or_alias_matches": [],
+      "before_import_title_alias_year_matches": []
+    },
+    {
+      "title": "怦然心动",
+      "year": 2010,
+      "checked_names": [
+        "Flipped",
+        "Flipped",
+        "怦然心动"
+      ],
+      "original_title_or_alias_matches": [],
+      "before_import_title_alias_year_matches": []
+    },
+    {
+      "title": "海上钢琴师",
+      "year": 1998,
+      "checked_names": [
+        "The Legend of 1900",
+        "La leggenda del pianista sull'oceano",
+        "海上钢琴师"
+      ],
+      "original_title_or_alias_matches": [],
+      "before_import_title_alias_year_matches": []
+    },
+    {
+      "title": "海蒂和爷爷",
+      "year": 2015,
+      "checked_names": [
+        "Heidi",
+        "Heidi",
+        "海蒂和爷爷"
+      ],
+      "original_title_or_alias_matches": [
+        {
+          "movieid": 5245,
+          "title": "Heidi",
+          "country": "at",
+          "year": 1965
+        }
+      ],
+      "before_import_title_alias_year_matches": []
+    },
+    {
+      "title": "疯狂动物城",
+      "year": 2016,
+      "checked_names": [
+        "Zootopia",
+        "Zootopia",
+        "疯狂动物城"
+      ],
+      "original_title_or_alias_matches": [],
+      "before_import_title_alias_year_matches": []
+    }
+  ],
+  "additional_search_terms": [
+    "wobushiyaoshen",
+    "qiyue",
+    "ansheng",
+    "shaoniandeni",
+    "hachi",
+    "flipp",
+    "1900",
+    "leggenda",
+    "pianist",
+    "zootop",
+    "zootrop",
+    "zooman",
+    "zhongquanbagong",
+    "pengranxindong",
+    "haishanggangqin",
+    "haidiyey",
+    "fengkuangdongwu"
+  ],
+  "additional_search_result": "No matching movie/version found; only unrelated names such as The Pianist, Chachi 420, and the 1965 Heidi exist."
+}

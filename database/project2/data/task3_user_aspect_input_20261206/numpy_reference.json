@@ -1,0 +1,105 @@
+{
+  "candidate_count": 1904,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 2227,
+      "title": "Epic",
+      "year_released": 2013,
+      "tmdb_id": "116711",
+      "score": 4.16,
+      "positive_support": 4.16,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 9264,
+      "title": "Wolfwalkers",
+      "year_released": 2020,
+      "tmdb_id": "441130",
+      "score": 3.87,
+      "positive_support": 3.87,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 3938,
+      "title": "Hoshi o Ou Kodomo",
+      "year_released": 2011,
+      "tmdb_id": "79707",
+      "score": 3.85,
+      "positive_support": 3.85,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 8738,
+      "title": "The Little Prince",
+      "year_released": 2015,
+      "tmdb_id": "309809",
+      "score": 3.12,
+      "positive_support": 3.12,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 9453,
+      "title": "Encanto",
+      "year_released": 2021,
+      "tmdb_id": "568124",
+      "score": 3.1,
+      "positive_support": 3.1,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 2067,
+      "title": "Coraline",
+      "year_released": 2009,
+      "tmdb_id": "14836",
+      "score": 2.99,
+      "positive_support": 2.99,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 347,
+      "title": "Peter Pan",
+      "year_released": 1953,
+      "tmdb_id": "10693",
+      "score": 2.65,
+      "positive_support": 2.65,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 1015,
+      "title": "Frozen",
+      "year_released": 2013,
+      "tmdb_id": "109445",
+      "score": 2.65,
+      "positive_support": 2.65,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 1588,
+      "title": "Alice in Wonderland",
+      "year_released": 1951,
+      "tmdb_id": "12092",
+      "score": 2.65,
+      "positive_support": 2.65,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 1850,
+      "title": "Arthur and the Revenge of Maltazard",
+      "year_released": 2009,
+      "tmdb_id": "26505",
+      "score": 2.65,
+      "positive_support": 2.65,
+      "negative_penalty": 0.0
+    }
+  ]
+}

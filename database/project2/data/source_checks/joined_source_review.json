@@ -1,0 +1,1419 @@
+{
+  "newer_movies": 25389,
+  "newer_unique_tmdb_ids": 25389,
+  "letterboxd_films": 159093,
+  "letterboxd_unique_tmdb_ids": 159079,
+  "review_join_rule": "One Letterboxd row per TMDB id, keeping most dataset ratings then film_slug; original file preserved. This does not establish deduplication against the course database.",
+  "joined_rows": 24680,
+  "joint_completeness": [
+    {
+      "total": 24680,
+      "genre_and_description": 24660,
+      "complete_released_2020_onwards": 6520
+    }
+  ],
+  "recent_china": [
+    {
+      "id": 1419406,
+      "title": "The Shadow's Edge",
+      "original_title": "捕风追影",
+      "release_date": "2025-08-16",
+      "countries": [
+        "China",
+        "Hong Kong"
+      ],
+      "genres": [
+        "Crime",
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "directors": [
+        {
+          "name": "Larry Yang",
+          "slug": "larry-yang"
+        }
+      ],
+      "actors_count": 49,
+      "has_description": true
+    },
+    {
+      "id": 1280738,
+      "title": "The Furious",
+      "original_title": "火遮眼",
+      "release_date": "2026-06-10",
+      "countries": [
+        "Hong Kong",
+        "China"
+      ],
+      "genres": [
+        "Crime",
+        "Action",
+        "Thriller"
+      ],
+      "directors": [
+        {
+          "name": "Kenji Tanigaki",
+          "slug": "kenji-tanigaki"
+        }
+      ],
+      "actors_count": 68,
+      "has_description": true
+    },
+    {
+      "id": 980477,
+      "title": "Ne Zha 2",
+      "original_title": "哪吒之魔童闹海",
+      "release_date": "2025-01-29",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Adventure",
+        "Animation"
+      ],
+      "directors": [
+        {
+          "name": "Jiao Zi",
+          "slug": "jiao-zi"
+        }
+      ],
+      "actors_count": 24,
+      "has_description": true
+    },
+    {
+      "id": 923667,
+      "title": "Twilight of the Warriors: Walled In",
+      "original_title": "九龍城寨之圍城",
+      "release_date": "2024-05-01",
+      "countries": [
+        "China",
+        "Hong Kong"
+      ],
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Action"
+      ],
+      "directors": [
+        {
+          "name": "Soi Cheang",
+          "slug": "soi-cheang-1"
+        }
+      ],
+      "actors_count": 103,
+      "has_description": true
+    },
+    {
+      "id": 1160956,
+      "title": "Panda Plan",
+      "original_title": "熊猫计划",
+      "release_date": "2024-10-01",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Comedy",
+        "Action"
+      ],
+      "directors": [
+        {
+          "name": "Zhang Luan",
+          "slug": "zhang-luan"
+        }
+      ],
+      "actors_count": 14,
+      "has_description": true
+    },
+    {
+      "id": 1305781,
+      "title": "Blades of the Guardians",
+      "original_title": "镖人：风起大漠",
+      "release_date": "2026-02-17",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Adventure",
+        "Action"
+      ],
+      "directors": [
+        {
+          "name": "Yuen Woo-ping",
+          "slug": "yuen-woo-ping-1"
+        }
+      ],
+      "actors_count": 37,
+      "has_description": true
+    },
+    {
+      "id": 1128650,
+      "title": "The Prosecutor",
+      "original_title": "誤判",
+      "release_date": "2024-12-08",
+      "countries": [
+        "China",
+        "Hong Kong"
+      ],
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime",
+        "Action"
+      ],
+      "directors": [
+        {
+          "name": "Donnie Yen",
+          "slug": "donnie-yen"
+        }
+      ],
+      "actors_count": 26,
+      "has_description": true
+    },
+    {
+      "id": 1249423,
+      "title": "Black Dog",
+      "original_title": "狗阵",
+      "release_date": "2024-06-15",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        {
+          "name": "Guan Hu",
+          "slug": "guan-hu"
+        }
+      ],
+      "actors_count": 130,
+      "has_description": true
+    },
+    {
+      "id": 1382406,
+      "title": "Striking Rescue",
+      "original_title": "惊天大营救",
+      "release_date": "2024-12-05",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Crime",
+        "Thriller",
+        "Action"
+      ],
+      "directors": [
+        {
+          "name": "Cheng Siyi",
+          "slug": "cheng-siyi"
+        }
+      ],
+      "actors_count": 12,
+      "has_description": true
+    },
+    {
+      "id": 1116465,
+      "title": "A Legend",
+      "original_title": "传说",
+      "release_date": "2024-07-05",
+      "countries": [
+        "China",
+        "Hong Kong"
+      ],
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "directors": [
+        {
+          "name": "Stanley Tong Gwai-Lai",
+          "slug": "stanley-tong-gwai-lai"
+        }
+      ],
+      "actors_count": 21,
+      "has_description": true
+    },
+    {
+      "id": 1252428,
+      "title": "Anaconda",
+      "original_title": "狂蟒之灾",
+      "release_date": "2024-03-01",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Horror",
+        "Adventure"
+      ],
+      "directors": [
+        {
+          "name": "Xiang Qiuliang",
+          "slug": "qiuliang-xiang"
+        },
+        {
+          "name": "Xiang Hesheng",
+          "slug": "hesheng-xiang"
+        }
+      ],
+      "actors_count": 9,
+      "has_description": true
+    },
+    {
+      "id": 1278101,
+      "title": "Big World",
+      "original_title": "小小的我",
+      "release_date": "2024-12-27",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "directors": [
+        {
+          "name": "Yang Lina",
+          "slug": "yang-lina"
+        }
+      ],
+      "actors_count": 13,
+      "has_description": true
+    },
+    {
+      "id": 1144107,
+      "title": "The Legend of Hei 2",
+      "original_title": "罗小黑战记 2",
+      "release_date": "2025-07-18",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Adventure",
+        "Action",
+        "Fantasy",
+        "Animation"
+      ],
+      "directors": [
+        {
+          "name": "Gu Jie",
+          "slug": "gu-jie-1"
+        },
+        {
+          "name": "MTJJ",
+          "slug": "mtjj"
+        }
+      ],
+      "actors_count": 10,
+      "has_description": true
+    },
+    {
+      "id": 1155281,
+      "title": "Creation of the Gods II: Demon Force",
+      "original_title": "封神第二部：战火西岐",
+      "release_date": "2025-01-29",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Fantasy",
+        "Action",
+        "War"
+      ],
+      "directors": [
+        {
+          "name": "Wuershan",
+          "slug": "wuershan"
+        }
+      ],
+      "actors_count": 18,
+      "has_description": true
+    },
+    {
+      "id": 878608,
+      "title": "Resurrection",
+      "original_title": "狂野时代",
+      "release_date": "2025-11-22",
+      "countries": [
+        "China",
+        "France"
+      ],
+      "genres": [
+        "Drama",
+        "Science Fiction"
+      ],
+      "directors": [
+        {
+          "name": "Bi Gan",
+          "slug": "bi-gan"
+        }
+      ],
+      "actors_count": 10,
+      "has_description": true
+    },
+    {
+      "id": 1229349,
+      "title": "Yolo",
+      "original_title": "热辣滚烫",
+      "release_date": "2024-02-10",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy",
+        "Action"
+      ],
+      "directors": [
+        {
+          "name": "Jia Ling",
+          "slug": "jia-ling-1"
+        }
+      ],
+      "actors_count": 20,
+      "has_description": true
+    },
+    {
+      "id": 1242372,
+      "title": "Escape from the 21st Century",
+      "original_title": "从21世纪安全撤离",
+      "release_date": "2024-07-18",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Comedy"
+      ],
+      "directors": [
+        {
+          "name": "Li Yang",
+          "slug": "li-yang-1"
+        }
+      ],
+      "actors_count": 23,
+      "has_description": true
+    },
+    {
+      "id": 1033462,
+      "title": "Bureau 749",
+      "original_title": "749局",
+      "release_date": "2024-10-01",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Adventure"
+      ],
+      "directors": [
+        {
+          "name": "Lu Chuan",
+          "slug": "lu-chuan-3"
+        }
+      ],
+      "actors_count": 23,
+      "has_description": true
+    },
+    {
+      "id": 1185528,
+      "title": "Legends of the Condor Heroes: The Gallants",
+      "original_title": "射雕英雄传：侠之大者",
+      "release_date": "2025-01-29",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Action",
+        "Drama",
+        "History"
+      ],
+      "directors": [
+        {
+          "name": "Tsui Hark",
+          "slug": "tsui-hark-1"
+        }
+      ],
+      "actors_count": 24,
+      "has_description": true
+    },
+    {
+      "id": 1357305,
+      "title": "Detective Chinatown 1900",
+      "original_title": "唐探1900",
+      "release_date": "2025-01-29",
+      "countries": [
+        "China",
+        "Hong Kong"
+      ],
+      "genres": [
+        "Mystery",
+        "Action",
+        "Comedy"
+      ],
+      "directors": [
+        {
+          "name": "Chen Sicheng",
+          "slug": "chen-sicheng-1"
+        },
+        {
+          "name": "Dai Mo",
+          "slug": "dai-mo"
+        }
+      ],
+      "actors_count": 33,
+      "has_description": true
+    },
+    {
+      "id": 1500536,
+      "title": "Dead to Rights",
+      "original_title": "南京照相馆",
+      "release_date": "2025-07-19",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "War",
+        "History"
+      ],
+      "directors": [
+        {
+          "name": "Shen Ao",
+          "slug": "shen-ao"
+        }
+      ],
+      "actors_count": 16,
+      "has_description": true
+    },
+    {
+      "id": 1228891,
+      "title": "Pegasus 2",
+      "original_title": "飞驰人生2",
+      "release_date": "2024-02-10",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "directors": [
+        {
+          "name": "Han Han",
+          "slug": "han-han-1"
+        }
+      ],
+      "actors_count": 20,
+      "has_description": true
+    },
+    {
+      "id": 1671548,
+      "title": "Dear You",
+      "original_title": "给阿嬷的情书",
+      "release_date": "2026-04-30",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Family",
+        "Comedy"
+      ],
+      "directors": [
+        {
+          "name": "Lan Hongchun",
+          "slug": "lan-hongchun"
+        }
+      ],
+      "actors_count": 14,
+      "has_description": true
+    },
+    {
+      "id": 1299537,
+      "title": "Successor",
+      "original_title": "抓娃娃",
+      "release_date": "2024-07-13",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Comedy"
+      ],
+      "directors": [
+        {
+          "name": "Peng Damo",
+          "slug": "peng-damo"
+        },
+        {
+          "name": "Yan Fei",
+          "slug": "yan-fei"
+        }
+      ],
+      "actors_count": 30,
+      "has_description": true
+    },
+    {
+      "id": 1304434,
+      "title": "Nobody",
+      "original_title": "浪浪山小妖怪",
+      "release_date": "2025-08-02",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Comedy",
+        "Adventure"
+      ],
+      "directors": [
+        {
+          "name": "Yu Shui",
+          "slug": "yu-shui"
+        }
+      ],
+      "actors_count": 28,
+      "has_description": true
+    },
+    {
+      "id": 1226141,
+      "title": "The Last Dance",
+      "original_title": "破·地獄",
+      "release_date": "2024-11-09",
+      "countries": [
+        "Hong Kong",
+        "China"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        {
+          "name": "Anselm Chan Mau-Yin",
+          "slug": "anselm-chan-mau-yin"
+        }
+      ],
+      "actors_count": 31,
+      "has_description": true
+    },
+    {
+      "id": 1155234,
+      "title": "Endless Journey of Love",
+      "original_title": "时间之子",
+      "release_date": "2025-05-30",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Adventure",
+        "Romance",
+        "Animation",
+        "Fantasy"
+      ],
+      "directors": [
+        {
+          "name": "Yu Ao",
+          "slug": "yu-ao"
+        },
+        {
+          "name": "Zhou Tienan",
+          "slug": "zhou-tienan"
+        }
+      ],
+      "actors_count": 17,
+      "has_description": true
+    },
+    {
+      "id": 1300945,
+      "title": "A Place Called Silence",
+      "original_title": "默杀",
+      "release_date": "2024-07-03",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Mystery",
+        "Thriller",
+        "Crime"
+      ],
+      "directors": [
+        {
+          "name": "Sam Quah",
+          "slug": "sam-quah"
+        }
+      ],
+      "actors_count": 20,
+      "has_description": true
+    },
+    {
+      "id": 1260951,
+      "title": "Her Story",
+      "original_title": "好东西",
+      "release_date": "2024-11-09",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "directors": [
+        {
+          "name": "Shao Yihui",
+          "slug": "shao-yihui"
+        }
+      ],
+      "actors_count": 25,
+      "has_description": true
+    },
+    {
+      "id": 1305653,
+      "title": "Rescue at Dongji",
+      "original_title": "东极岛",
+      "release_date": "2025-08-08",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "War",
+        "History"
+      ],
+      "directors": [
+        {
+          "name": "Guan Hu",
+          "slug": "guan-hu"
+        },
+        {
+          "name": "Fei Zhenxiang",
+          "slug": "fei-zhenxiang"
+        }
+      ],
+      "actors_count": 18,
+      "has_description": true
+    },
+    {
+      "id": 1235623,
+      "title": "Eye for an Eye 2",
+      "original_title": "目中无人2",
+      "release_date": "2024-07-21",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Action"
+      ],
+      "directors": [
+        {
+          "name": "Yang Bingjia",
+          "slug": "yang-bingjia"
+        }
+      ],
+      "actors_count": 16,
+      "has_description": true
+    },
+    {
+      "id": 1359005,
+      "title": "Per Aspera Ad Astra",
+      "original_title": "星河入梦",
+      "release_date": "2026-02-17",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Adventure",
+        "Science Fiction"
+      ],
+      "directors": [
+        {
+          "name": "Han Yan",
+          "slug": "han-yan-2"
+        }
+      ],
+      "actors_count": 5,
+      "has_description": true
+    },
+    {
+      "id": 1136837,
+      "title": "Caught by the Tides",
+      "original_title": "风流一代",
+      "release_date": "2024-11-22",
+      "countries": [
+        "China",
+        "France",
+        "Japan"
+      ],
+      "genres": [
+        "Drama"
+      ],
+      "directors": [
+        {
+          "name": "Jia Zhangke",
+          "slug": "jia-zhangke"
+        }
+      ],
+      "actors_count": 9,
+      "has_description": true
+    },
+    {
+      "id": 1497970,
+      "title": "Tom and Jerry: Forbidden Compass",
+      "original_title": "猫和老鼠：星盘奇缘",
+      "release_date": "2025-08-02",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Family",
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "directors": [
+        {
+          "name": "Zhang Gang",
+          "slug": "zhang-gang-2"
+        }
+      ],
+      "actors_count": 11,
+      "has_description": true
+    },
+    {
+      "id": 1147596,
+      "title": "Article 20",
+      "original_title": "第二十条",
+      "release_date": "2024-02-10",
+      "countries": [
+        "China"
+      ],
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "directors": [
+        {
+          "name": "Zhang Yimou",
+          "slug": "zhang-yimou"
+        }
+      ],
+      "actors_count": 44,
+      "has_description": true
+    }
+  ],
+  "recent_china_total": [
+    {
+      "total": 42,
+      "with_description_genres_directors_actors": 42
+    }
+  ],
+  "country_coverage": [
+    {
+      "country": "USA",
+      "films": 12800
+    },
+    {
+      "country": "France",
+      "films": 3364
+    },
+    {
+      "country": "UK",
+      "films": 2967
+    },
+    {
+      "country": "Canada",
+      "films": 1785
+    },
+    {
+      "country": "Germany",
+      "films": 1619
+    },
+    {
+      "country": "Japan",
+      "films": 1179
+    },
+    {
+      "country": "Italy",
+      "films": 1104
+    },
+    {
+      "country": "Spain",
+      "films": 929
+    },
+    {
+      "country": "India",
+      "films": 915
+    },
+    {
+      "country": "Belgium",
+      "films": 851
+    },
+    {
+      "country": "South Korea",
+      "films": 653
+    },
+    {
+      "country": "China",
+      "films": 608
+    },
+    {
+      "country": "Australia",
+      "films": 469
+    },
+    {
+      "country": "Mexico",
+      "films": 412
+    },
+    {
+      "country": "Hong Kong",
+      "films": 389
+    },
+    {
+      "country": "Brazil",
+      "films": 344
+    },
+    {
+      "country": "Sweden",
+      "films": 341
+    },
+    {
+      "country": "Russia",
+      "films": 330
+    },
+    {
+      "country": "Denmark",
+      "films": 303
+    },
+    {
+      "country": "Ireland",
+      "films": 288
+    },
+    {
+      "country": "Netherlands",
+      "films": 266
+    },
+    {
+      "country": "Turkey",
+      "films": 247
+    },
+    {
+      "country": "Poland",
+      "films": 237
+    },
+    {
+      "country": "Argentina",
+      "films": 224
+    },
+    {
+      "country": "Switzerland",
+      "films": 201
+    },
+    {
+      "country": "Norway",
+      "films": 190
+    },
+    {
+      "country": "Luxembourg",
+      "films": 141
+    },
+    {
+      "country": "Thailand",
+      "films": 132
+    },
+    {
+      "country": "South Africa",
+      "films": 125
+    },
+    {
+      "country": "Austria",
+      "films": 125
+    },
+    {
+      "country": "Finland",
+      "films": 123
+    },
+    {
+      "country": "Romania",
+      "films": 116
+    },
+    {
+      "country": "New Zealand",
+      "films": 107
+    },
+    {
+      "country": "Czechia",
+      "films": 100
+    },
+    {
+      "country": "Hungary",
+      "films": 98
+    },
+    {
+      "country": "Taiwan",
+      "films": 93
+    },
+    {
+      "country": "Bulgaria",
+      "films": 90
+    },
+    {
+      "country": "Chile",
+      "films": 79
+    },
+    {
+      "country": "Greece",
+      "films": 71
+    },
+    {
+      "country": "Israel",
+      "films": 68
+    },
+    {
+      "country": "Iceland",
+      "films": 68
+    },
+    {
+      "country": "Colombia",
+      "films": 57
+    },
+    {
+      "country": "Portugal",
+      "films": 56
+    },
+    {
+      "country": "Indonesia",
+      "films": 51
+    },
+    {
+      "country": "United Arab Emirates",
+      "films": 50
+    },
+    {
+      "country": "Ukraine",
+      "films": 44
+    },
+    {
+      "country": "Serbia",
+      "films": 44
+    },
+    {
+      "country": "Morocco",
+      "films": 43
+    },
+    {
+      "country": "Iran",
+      "films": 43
+    },
+    {
+      "country": "Singapore",
+      "films": 38
+    },
+    {
+      "country": "Egypt",
+      "films": 28
+    },
+    {
+      "country": "Uruguay",
+      "films": 25
+    },
+    {
+      "country": "Philippines",
+      "films": 23
+    },
+    {
+      "country": "Estonia",
+      "films": 23
+    },
+    {
+      "country": "Qatar",
+      "films": 21
+    },
+    {
+      "country": "Georgia",
+      "films": 20
+    },
+    {
+      "country": "Lithuania",
+      "films": 19
+    },
+    {
+      "country": "Croatia",
+      "films": 19
+    },
+    {
+      "country": "Latvia",
+      "films": 18
+    },
+    {
+      "country": "Slovakia",
+      "films": 17
+    },
+    {
+      "country": "Malaysia",
+      "films": 17
+    },
+    {
+      "country": "Puerto Rico",
+      "films": 17
+    },
+    {
+      "country": "Slovenia",
+      "films": 16
+    },
+    {
+      "country": "Venezuela",
+      "films": 16
+    },
+    {
+      "country": "Tunisia",
+      "films": 15
+    },
+    {
+      "country": "Peru",
+      "films": 15
+    },
+    {
+      "country": "Saudi Arabia",
+      "films": 14
+    },
+    {
+      "country": "Cyprus",
+      "films": 14
+    },
+    {
+      "country": "Lebanon",
+      "films": 14
+    },
+    {
+      "country": "State of Palestine",
+      "films": 14
+    },
+    {
+      "country": "Malta",
+      "films": 12
+    },
+    {
+      "country": "Kazakhstan",
+      "films": 11
+    },
+    {
+      "country": "North Macedonia",
+      "films": 10
+    },
+    {
+      "country": "Nigeria",
+      "films": 10
+    },
+    {
+      "country": "Vietnam",
+      "films": 10
+    },
+    {
+      "country": "Cambodia",
+      "films": 10
+    },
+    {
+      "country": "Jordan",
+      "films": 10
+    },
+    {
+      "country": "Dominican Republic",
+      "films": 10
+    },
+    {
+      "country": "Cuba",
+      "films": 10
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "films": 9
+    },
+    {
+      "country": "Algeria",
+      "films": 8
+    },
+    {
+      "country": "Afghanistan",
+      "films": 7
+    },
+    {
+      "country": "Paraguay",
+      "films": 6
+    },
+    {
+      "country": "Senegal",
+      "films": 6
+    },
+    {
+      "country": "Albania",
+      "films": 6
+    },
+    {
+      "country": "Ecuador",
+      "films": 6
+    },
+    {
+      "country": "Bahamas",
+      "films": 6
+    },
+    {
+      "country": "Belarus",
+      "films": 6
+    },
+    {
+      "country": "Syria",
+      "films": 5
+    },
+    {
+      "country": "Kenya",
+      "films": 4
+    },
+    {
+      "country": "Guatemala",
+      "films": 4
+    },
+    {
+      "country": "Bolivia",
+      "films": 4
+    },
+    {
+      "country": "Mongolia",
+      "films": 4
+    },
+    {
+      "country": "Iraq",
+      "films": 4
+    },
+    {
+      "country": "Panama",
+      "films": 4
+    },
+    {
+      "country": "Montenegro",
+      "films": 3
+    },
+    {
+      "country": "Mauritius",
+      "films": 3
+    },
+    {
+      "country": "Serbia and Montenegro",
+      "films": 3
+    },
+    {
+      "country": "Kuwait",
+      "films": 3
+    },
+    {
+      "country": "Democratic Republic of Congo",
+      "films": 3
+    },
+    {
+      "country": "Cameroon",
+      "films": 3
+    },
+    {
+      "country": "Côte d’Ivoire",
+      "films": 3
+    },
+    {
+      "country": "Mozambique",
+      "films": 2
+    },
+    {
+      "country": "Myanmar",
+      "films": 2
+    },
+    {
+      "country": "Kosovo",
+      "films": 2
+    },
+    {
+      "country": "Macao",
+      "films": 2
+    },
+    {
+      "country": "Zambia",
+      "films": 2
+    },
+    {
+      "country": "Bangladesh",
+      "films": 2
+    },
+    {
+      "country": "Angola",
+      "films": 2
+    },
+    {
+      "country": "Ghana",
+      "films": 2
+    },
+    {
+      "country": "Yugoslavia",
+      "films": 2
+    },
+    {
+      "country": "Liechtenstein",
+      "films": 2
+    },
+    {
+      "country": "Faroe Islands",
+      "films": 2
+    },
+    {
+      "country": "Namibia",
+      "films": 2
+    },
+    {
+      "country": "Uzbekistan",
+      "films": 2
+    },
+    {
+      "country": "Guadeloupe",
+      "films": 2
+    },
+    {
+      "country": "Ethiopia",
+      "films": 2
+    },
+    {
+      "country": "Netherlands Antilles",
+      "films": 2
+    },
+    {
+      "country": "Rwanda",
+      "films": 2
+    },
+    {
+      "country": "Monaco",
+      "films": 2
+    },
+    {
+      "country": "Bhutan",
+      "films": 2
+    },
+    {
+      "country": "Pakistan",
+      "films": 2
+    },
+    {
+      "country": "Aruba",
+      "films": 2
+    },
+    {
+      "country": "Vatican City",
+      "films": 1
+    },
+    {
+      "country": "Northern Mariana Islands",
+      "films": 1
+    },
+    {
+      "country": "Mauritania",
+      "films": 1
+    },
+    {
+      "country": "Burkina Faso",
+      "films": 1
+    },
+    {
+      "country": "Malawi",
+      "films": 1
+    },
+    {
+      "country": "Azerbaijan",
+      "films": 1
+    },
+    {
+      "country": "Armenia",
+      "films": 1
+    },
+    {
+      "country": "Papua New Guinea",
+      "films": 1
+    },
+    {
+      "country": "Vanuatu",
+      "films": 1
+    },
+    {
+      "country": "Nepal",
+      "films": 1
+    },
+    {
+      "country": "French Polynesia",
+      "films": 1
+    },
+    {
+      "country": "Madagascar",
+      "films": 1
+    },
+    {
+      "country": "Honduras",
+      "films": 1
+    },
+    {
+      "country": "Laos",
+      "films": 1
+    },
+    {
+      "country": "Sri Lanka",
+      "films": 1
+    },
+    {
+      "country": "Bahrain",
+      "films": 1
+    },
+    {
+      "country": "New Caledonia",
+      "films": 1
+    },
+    {
+      "country": "Saint Kitts and Nevis",
+      "films": 1
+    },
+    {
+      "country": "Tanzania",
+      "films": 1
+    },
+    {
+      "country": "Uganda",
+      "films": 1
+    },
+    {
+      "country": "Liberia",
+      "films": 1
+    },
+    {
+      "country": "American Samoa",
+      "films": 1
+    },
+    {
+      "country": "Cayman Islands",
+      "films": 1
+    },
+    {
+      "country": "Timor-Leste",
+      "films": 1
+    },
+    {
+      "country": "Jamaica",
+      "films": 1
+    },
+    {
+      "country": "Bermuda",
+      "films": 1
+    }
+  ],
+  "review_date": "2026-11-29"
+}

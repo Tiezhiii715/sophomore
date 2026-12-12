@@ -1,0 +1,27 @@
+{
+  "queries": 5,
+  "weights": {
+    "genres": 0.18,
+    "synopsis": 0.73,
+    "directors": 0.09
+  },
+  "database": "project2",
+  "queried_at": "2026-12-05T01:35:22.069907+00:00",
+  "ranked_rows": 50,
+  "tie_breaking": "total DESC, synopsis DESC, movieid ASC",
+  "catalog_movies": 9951,
+  "weights_frozen_at": "2026-12-05T09:17:23.218581+08:00",
+  "candidates_per_query": 9950,
+  "self_movies_excluded": true,
+  "public_data_unchanged": true,
+  "actual_postgresql_query": true,
+  "targets_not_used_in_training": true,
+  "frozen_training_result_sha256": "e8a864cd09950ba121507265f9d2f75d66341f2e6d08dc7c36bf04548e08f8d5",
+  "ten_distinct_results_per_query": true,
+  "reference_lists_used_for_ranking": false,
+  "sql_numpy_rankings_match": true,
+  "max_score_error": 7.488796960331001e-08,
+  "frozen_weights_unchanged": true,
+  "reference_title_items": 32,
+  "reference_lists_complete_ground_truth": false
+}

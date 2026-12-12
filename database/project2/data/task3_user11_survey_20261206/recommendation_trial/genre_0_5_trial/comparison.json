@@ -1,0 +1,145 @@
+{
+  "memberid": 11,
+  "rated_movies": 35,
+  "choices": 47,
+  "negative_choices": 17,
+  "genre_independent_multiplier": 0.5,
+  "both_genre_signs_scaled": true,
+  "overall_weights_unchanged": {
+    "synopsis": 0.91,
+    "genres": 0.04,
+    "directors": 0.05
+  },
+  "excluded_genre": "Drama",
+  "top10_overlap_with_0_1": 4,
+  "top10_overlap_with_1": 9,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 6259,
+      "chinese_title": "伴娘",
+      "year_released": 2011,
+      "score": 2.89,
+      "previous_rank_0_1": 5,
+      "score_by_aspect": {
+        "2": 1.0,
+        "5": 1.89
+      }
+    },
+    {
+      "rank_no": 2,
+      "movieid": 1552,
+      "chinese_title": "公主艳史",
+      "year_released": 1932,
+      "score": 2.8,
+      "previous_rank_0_1": 9,
+      "score_by_aspect": {
+        "2": 1.0,
+        "5": 1.8
+      }
+    },
+    {
+      "rank_no": 3,
+      "movieid": 10257,
+      "chinese_title": "双狼",
+      "year_released": 2024,
+      "score": 2.79,
+      "previous_rank_0_1": 1,
+      "score_by_aspect": {
+        "5": 1.22,
+        "1": 1.57
+      }
+    },
+    {
+      "rank_no": 4,
+      "movieid": 7948,
+      "chinese_title": "恋爱诊疗中",
+      "year_released": 2015,
+      "score": 2.78,
+      "previous_rank_0_1": 10,
+      "score_by_aspect": {
+        "1": 0.92,
+        "5": 0.86,
+        "2": 1.0
+      }
+    },
+    {
+      "rank_no": 5,
+      "movieid": 5119,
+      "chinese_title": "阿尔菲",
+      "year_released": 1966,
+      "score": 2.74,
+      "previous_rank_0_1": null,
+      "score_by_aspect": {
+        "1": 1.2,
+        "5": 0.54,
+        "2": 1.0
+      }
+    },
+    {
+      "rank_no": 6,
+      "movieid": 1994,
+      "chinese_title": "再一次初恋",
+      "year_released": 2012,
+      "score": 2.69,
+      "previous_rank_0_1": null,
+      "score_by_aspect": {
+        "1": 0.89,
+        "2": 1.0,
+        "5": 0.8
+      }
+    },
+    {
+      "rank_no": 7,
+      "movieid": 9579,
+      "chinese_title": "里夫金的电影节",
+      "year_released": 2020,
+      "score": 2.65,
+      "previous_rank_0_1": null,
+      "score_by_aspect": {
+        "2": 1.0,
+        "5": 0.9,
+        "1": 0.75
+      }
+    },
+    {
+      "rank_no": 8,
+      "movieid": 2224,
+      "chinese_title": "终成寡妇",
+      "year_released": 2007,
+      "score": 2.64,
+      "previous_rank_0_1": null,
+      "score_by_aspect": {
+        "2": 1.0,
+        "5": 1.64
+      }
+    },
+    {
+      "rank_no": 9,
+      "movieid": 918,
+      "chinese_title": "诀窍",
+      "year_released": 1965,
+      "score": 2.57,
+      "previous_rank_0_1": null,
+      "score_by_aspect": {
+        "2": 1.0,
+        "1": 0.62,
+        "5": 0.95
+      }
+    },
+    {
+      "rank_no": 10,
+      "movieid": 4333,
+      "chinese_title": "步行与交谈（暂译）",
+      "year_released": 1996,
+      "score": 2.48,
+      "previous_rank_0_1": null,
+      "score_by_aspect": {
+        "2": 1.0,
+        "5": 1.48
+      }
+    }
+  ],
+  "observation": "Relationship-focused titles again occupy many top positions. Bridesmaids gains 0.5 from each of two independent genre preferences, on top of 1.89 Overall support.",
+  "status": "local_trial_not_adopted"
+}

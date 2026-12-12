@@ -1,0 +1,1419 @@
+原100部电影：MiniLM与Jina并排对照（2026-12-05）
+
+两边固定：简介73%、题材18%、导演9%；相同9951部目录，每个查询排除自己后检索9950部。
+沿用原100个查询、原600条参考评分；没有重新调比例、改评分或重新生成向量。
+已实际执行PostgreSQL全库查询；100×2×10=2000条结果；1200组分项评分与NumPy独立复算一致。
+
+指标（只在每部电影原有6个参考候选中计算） | MiniLM | Jina
+NDCG@5：0.848685 | 0.868747
+参考候选前三名较相关占比：73.00% | 78.67%
+不同等级候选的顺序一致率：68.35% | 74.46%
+NDCG提高53部、不变17部、下降30部。
+全库前十名平均重合3.38部；第一名相同35部。
+
+解释：Jina在旧参考评分上的平均排序更好，但有30部下降，提升并不均匀。
+边界：这些电影曾用于调比例，且参考分由助手给出；这是旧样本复测，不是独立新测试。
+NDCG得分只评价原6个候选内部顺序，不等于全库前十的推荐准确率。
+两模型的原始相似度分值尺度不同，不能直接用总分高低判断哪个模型更好。
+下表并排展示实际全库前十；未评分的新候选仍需检查内容。
+
+【001】Interstellar (2014)，编号969
+原6候选NDCG@5：MiniLM 0.9307 | Jina 0.8955 | 变化 -0.0351
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Prometheus (2012; 1705) | Prometheus (2012; 1705)
+ 2 | Star Trek Beyond (2016; 8529) | Forbidden Planet (1956; 2837)
+ 3 | Strange World (2022; 10255) | Chaos Walking (2021; 9244)
+ 4 | Things to Come (1936; 2745) | Spaceman (2024; 9690)
+ 5 | Le Voyage dans la Lune (1902; 3057) | Lost in Space (1998; 8144)
+ 6 | Books of Blood (2020; 9878) | Star Trek IV: The Voyage Home (1986; 8532)
+ 7 | The Great Flood (2025; 10416) | Fantastic Four (2015; 7845)
+ 8 | The Midnight Sky (2020; 9599) | Star Trek Beyond (2016; 8529)
+ 9 | Congo (1995; 7731) | Voyage to the Bottom of the Sea (1961; 6444)
+10 | Forbidden Planet (1956; 2837) | The Martian (2015; 1341)
+
+【002】Inception (2010)，编号1037
+原6候选NDCG@5：MiniLM 0.5785 | Jina 0.7926 | 变化 +0.2141
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Tenet (2020; 9478) | Tenet (2020; 9478)
+ 2 | Assassin's Creed (2016; 7333) | Ant-Man (2015; 7597)
+ 3 | The Creator (2023; 9800) | Circuitry Man (1990; 3945)
+ 4 | Tron: Legacy (2010; 1304) | Iron Man (2008; 1295)
+ 5 | The Matrix Resurrections (2021; 9648) | Infinite (2021; 9493)
+ 6 | Kingsman: The Secret Service (2014; 2268) | Mission: Impossible (1996; 8221)
+ 7 | La Cité des enfants perdus (1995; 3948) | Total Recall (1990; 818)
+ 8 | Total Recall (1990; 818) | 749局 (2024; 10488)
+ 9 | Guardians of the Galaxy (2014; 985) | Assassin's Creed (2016; 7333)
+10 | Star Trek II: The Wrath of Khan (1982; 776) | Double Team (1997; 3994)
+
+【003】流浪地球2 (2023)，编号10191
+原6候选NDCG@5：MiniLM 0.6055 | Jina 0.6582 | 变化 +0.0527
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Tomorrow War (2021; 9515) | Fantastic Four (2015; 7845)
+ 2 | Fantastic Four (2015; 7845) | Independence Day: Resurgence (2016; 8020)
+ 3 | Independence Day: Resurgence (2016; 8020) | After Earth (2013; 1769)
+ 4 | Man of Steel (2013; 1327) | Lost in Space (1998; 8144)
+ 5 | The King's Man (2021; 9297) | Dune (2021; 9262)
+ 6 | Lost in Space (1998; 8144) | Pacific Rim (2013; 979)
+ 7 | Project Gemini (2022; 9469) | Transformers: The Last Knight (2017; 8881)
+ 8 | 65 (2023; 9855) | Mad Max: Fury Road (2015; 4844)
+ 9 | Pacific Rim (2013; 979) | 65 (2023; 9855)
+10 | Jurassic World Dominion (2022; 9324) | Transformers: Rise of the Beasts (2023; 9789)
+
+【004】哪吒之魔童闹海 (2025)，编号10414
+原6候选NDCG@5：MiniLM 0.8757 | Jina 0.9947 | 变化 +0.1190
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Nézhà Nào Hǎi (1979; 7168) | Nézhà Nào Hǎi (1979; 7168)
+ 2 | ONE PIECE FILM Z (2012; 9070) | Raya and the Last Dragon (2021; 9376)
+ 3 | Raya and the Last Dragon (2021; 9376) | Warcraft (2016; 8926)
+ 4 | 新神榜：哪吒重生 (2021; 9771) | Mortal Kombat Legends: Scorpion's Revenge (2020; 9782)
+ 5 | Warcraft (2016; 8926) | Justice League Dark: Apokolips War (2020; 9629)
+ 6 | Dragonkeeper (2024; 9516) | 罗小黑战记 2 (2025; 10596)
+ 7 | Trollhunters: Rise of the Titans (2021; 9918) | 新神榜：哪吒重生 (2021; 9771)
+ 8 | 罗小黑战记 2 (2025; 10596) | Thor: The Dark World (2013; 8856)
+ 9 | Mortal Kombat Legends: Battle of the Realms (2021; 10190) | The Last Airbender (2010; 8727)
+10 | Fēng Yún : Xióng Bà Tiān Xià (1998; 8814) | Lóng Zhī Gǔ Pò Xiǎo Qí Bīng (2014; 2173)
+
+【005】Coco (2017)，编号7514
+原6候选NDCG@5：MiniLM 0.4399 | Jina 0.7186 | 变化 +0.2787
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Mask of Zorro (1998; 2842) | Chupa (2023; 9931)
+ 2 | Una aventura llamada Menudo (1982; 6747) | Vivo (2021; 9272)
+ 3 | Ciao Alberto (2021; 10252) | Arthur and the Invisibles (2006; 1852)
+ 4 | El inmigrante latino (1980; 2494) | The Jungle Book (1967; 1066)
+ 5 | El hijo de la novia (2001; 6387) | Hoshi o Ou Kodomo (2011; 3938)
+ 6 | El Cid (1961; 2485) | Melody Time (1948; 382)
+ 7 | Cazuza - O Tempo Não Pára (2004; 5171) | Ice Age (2002; 1243)
+ 8 | The Way (2010; 5726) | Up (2009; 7807)
+ 9 | The Karate Kid (1984; 1118) | Tom Sawyer (1973; 6939)
+10 | Hermano (2010; 2253) | Ice Age: Continental Drift (2012; 1033)
+
+【006】热辣滚烫 (2024)，编号10642
+原6候选NDCG@5：MiniLM 1.0000 | Jina 1.0000 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Guru (2017; 9066) | Guru (2017; 9066)
+ 2 | Jī Zhàn (2013; 9052) | Jī Zhàn (2013; 9052)
+ 3 | The Challenger (2015; 7702) | Chop-ok Manura (2001; 9073)
+ 4 | Qiū Jú Dǎ Guān Sī (1992; 9008) | Karate Kid: Legends (2025; 10458)
+ 5 | Jian Hu Nu Xia Qiu Jin (2011; 3275) | Creed III (2023; 9820)
+ 6 | Tumbleweeds (1999; 6846) | Bruised (2021; 9888)
+ 7 | Mǎlù Tiānshǐ (1937; 2865) | The Challenger (2015; 7702)
+ 8 | Cheng Chong Chui Lui Chai 2004 (2004; 2074) | Wingwomen (2023; 10457)
+ 9 | Zhèn Tóu (2012; 7778) | Gentleman Jim (1942; 3563)
+10 | The Hating Game (2021; 9566) | The Night the Prowler (1978; 3023)
+
+【007】The Matrix (1999)，编号1216
+原6候选NDCG@5：MiniLM 0.8380 | Jina 0.8894 | 变化 +0.0514
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Matrix Resurrections (2021; 9648) | The Matrix Resurrections (2021; 9648)
+ 2 | Double Team (1997; 3994) | The Terminator (1984; 2643)
+ 3 | Atlas (2024; 9602) | Transformers: Age of Extinction (2014; 960)
+ 4 | Mars Express (2023; 9509) | Terminator Genisys (2015; 8596)
+ 5 | Commando (1985; 3958) | Mars Express (2023; 9509)
+ 6 | The Creator (2023; 9800) | Atlas (2024; 9602)
+ 7 | TRON: Ares (2025; 9389) | Circuitry Man (1990; 3945)
+ 8 | Assassin's Creed (2016; 7333) | TRON: Ares (2025; 9389)
+ 9 | Akira (1988; 2777) | Pacific Rim (2013; 979)
+10 | Monsters of Man (2020; 9922) | Terminator 2: Judgment Day (1991; 1074)
+
+【008】The Martian (2015)，编号1341
+原6候选NDCG@5：MiniLM 0.9108 | Jina 0.6432 | 变化 -0.2676
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Gravity (2013; 1325) | Spaceman (2024; 9690)
+ 2 | The Midnight Sky (2020; 9599) | Stowaway (2021; 9436)
+ 3 | Mickey 17 (2025; 9847) | Prometheus (2012; 1705)
+ 4 | Stowaway (2021; 9436) | Mission to Mars (2000; 8218)
+ 5 | The Quiet Earth (1986; 4221) | The Midnight Sky (2020; 9599)
+ 6 | Spaceman (2024; 9690) | Forbidden Planet (1956; 2837)
+ 7 | Island in the Sky (1953; 1553) | Lost in Space (1998; 8144)
+ 8 | Oblivion (2013; 8304) | Blade Runner (1982; 148)
+ 9 | Sputnik (2020; 9536) | Beneath the Planet of the Apes (1970; 6152)
+10 | Prometheus (2012; 1705) | John Carter (2012; 8047)
+
+【009】Gravity (2013)，编号1325
+原6候选NDCG@5：MiniLM 0.8683 | Jina 0.9798 | 变化 +0.1115
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Midnight Sky (2020; 9599) | Sunshine (2007; 6282)
+ 2 | The Martian (2015; 1341) | Stowaway (2021; 9436)
+ 3 | Deep Impact (1998; 1206) | Project Gemini (2022; 9469)
+ 4 | Sputnik (2020; 9536) | Satellite in the Sky (1956; 7279)
+ 5 | Satellite in the Sky (1956; 7279) | The Martian (2015; 1341)
+ 6 | The Killing of a Sacred Deer (2017; 7196) | The Midnight Sky (2020; 9599)
+ 7 | Moon (2009; 2908) | Children of Men (2006; 2026)
+ 8 | The Quiet Earth (1986; 4221) | I.S.S. (2024; 10066)
+ 9 | Swan Song (2021; 10017) | Spaceman (2024; 9690)
+10 | Clear and Present Danger (1994; 1173) | The Colony (2021; 9995)
+
+【010】Avatar (2009)，编号962
+原6候选NDCG@5：MiniLM 0.6778 | Jina 0.9949 | 变化 +0.3170
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Aliens (1986; 337) | Avatar: Fire and Ash (2025; 9207)
+ 2 | Avatar: Fire and Ash (2025; 9207) | Aliens (1986; 337)
+ 3 | Lara Croft Tomb Raider: The Cradle of Life (2003; 8115) | Alienoid: Return to the Future (2024; 9652)
+ 4 | Moonfall (2022; 9243) | Krull (1983; 4119)
+ 5 | Serenity (2005; 4255) | John Carter (2012; 8047)
+ 6 | Le Voyage dans la Lune (1902; 3057) | Pacific Rim (2013; 979)
+ 7 | Pacific Rim (2013; 979) | Cosmic Sin (2021; 9830)
+ 8 | Rebel Moon - Part One: A Child of Fire (2023; 10210) | Battleship (2012; 1896)
+ 9 | Alien Resurrection (1997; 7568) | The Terminator (1984; 2643)
+10 | Alienoid (2022; 9556) | Rebel Moon - Part One: A Child of Fire (2023; 10210)
+
+【011】Jurassic Park (1993)，编号1019
+原6候选NDCG@5：MiniLM 1.0000 | Jina 1.0000 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Lost World: Jurassic Park (1997; 1197) | The Lost World: Jurassic Park (1997; 1197)
+ 2 | Jurassic World (2015; 1344) | Futureworld (1976; 7887)
+ 3 | Jurassic World Rebirth (2025; 10648) | Ready Player One (2018; 8988)
+ 4 | Jurassic World Dominion (2022; 9324) | Jurassic World Rebirth (2025; 10648)
+ 5 | Jurassic Park III (2001; 1234) | Jurassic World (2015; 1344)
+ 6 | Ready Player One (2018; 8988) | War of the Worlds (2005; 1267)
+ 7 | The Good Dinosaur (2015; 8684) | A.I. Artificial Intelligence (2001; 2874)
+ 8 | The Lost World (1960; 3726) | Indiana Jones and the Last Crusade (1989; 1072)
+ 9 | The Beast from 20 000 Fathoms (1953; 3882) | Jurassic Park III (2001; 1234)
+10 | Dinosaur (2000; 7779) | Vynález zkázy (1958; 6447)
+
+【012】Terminator 2: Judgment Day (1991)，编号1074
+原6候选NDCG@5：MiniLM 0.9845 | Jina 0.9940 | 变化 +0.0095
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Terminator (1984; 2643) | The Terminator (1984; 2643)
+ 2 | Terminator Genisys (2015; 8596) | Aliens (1986; 337)
+ 3 | 57 Seconds (2023; 10340) | Terminator Genisys (2015; 8596)
+ 4 | M3GAN 2.0 (2025; 10522) | Avatar: The Way of Water (2022; 9206)
+ 5 | Looper (2012; 5098) | Looper (2012; 5098)
+ 6 | Star Trek II: The Wrath of Khan (1982; 776) | Tenet (2020; 9478)
+ 7 | Aliens (1986; 337) | The Matrix (1999; 1216)
+ 8 | Déjà Vu (2006; 2118) | Star Trek: First Contact (1996; 8536)
+ 9 | Firefox (1982; 6474) | Avatar (2009; 962)
+10 | Boss Level (2021; 9339) | Boss Level (2021; 9339)
+
+【013】Back to the Future (1985)，编号351
+原6候选NDCG@5：MiniLM 0.8904 | Jina 1.0000 | 变化 +0.1096
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Back to the Future Part III (1990; 1144) | Back to the Future Part III (1990; 1144)
+ 2 | Star Trek IV: The Voyage Home (1986; 8532) | The Adam Project (2022; 9848)
+ 3 | The Adam Project (2022; 9848) | Austin Powers: The Spy Who Shagged Me (1999; 1214)
+ 4 | Mr. Peabody & Sherman (2014; 8238) | Meet the Robinsons (2007; 8189)
+ 5 | Midnight in Paris (2011; 8203) | Aditya 369 (1991; 4534)
+ 6 | Austin Powers: The Spy Who Shagged Me (1999; 1214) | Mr. Peabody & Sherman (2014; 8238)
+ 7 | Meet the Robinsons (2007; 8189) | Totally Killer (2023; 10400)
+ 8 | Capture the Flag (2015; 7613) | Men In Black 3 (2012; 3305)
+ 9 | Mickey 17 (2025; 9847) | Bill & Ted Face the Music (2020; 9315)
+10 | Hudson Hawk (1991; 4078) | The Tomorrow War (2021; 9515)
+
+【014】Things to Come (1936)，编号2745
+原6候选NDCG@5：MiniLM 0.7414 | Jina 0.9271 | 变化 +0.1858
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Interstellar (2014; 969) | Cloud Atlas (2012; 2047)
+ 2 | Cloud Atlas (2012; 2047) | The Day the Earth Stood Still (1951; 432)
+ 3 | The Day the Earth Stood Still (1951; 432) | 1984 (1984; 2439)
+ 4 | Books of Blood (2020; 9878) | The Day the Earth Caught Fire (1961; 2932)
+ 5 | The Great Flood (2025; 10416) | Awake (2021; 9609)
+ 6 | The Midnight Sky (2020; 9599) | On the Beach (1959; 666)
+ 7 | The Day the Earth Caught Fire (1961; 2932) | High Treason (1929; 1454)
+ 8 | Elysium (2013; 2216) | The Miniver Story (1950; 7441)
+ 9 | Voyagers (2021; 9546) | THX 1138 (1971; 4303)
+10 | High Treason (1929; 1454) | Blade Runner 2049 (2017; 7346)
+
+【015】Sen to Chihiro no Kamikakushi (2001)，编号1430
+原6候选NDCG@5：MiniLM 0.8216 | Jina 0.8216 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Tonari no Totoro (1988; 1495) | Tonari no Totoro (1988; 1495)
+ 2 | The Boy and the Heron (2023; 9331) | Majo no takkyūbin (1989; 8382)
+ 3 | Hauru no Ugoku Shiro (2004; 3842) | The Boy and the Heron (2023; 9331)
+ 4 | Majo no takkyūbin (1989; 8382) | Coraline (2009; 2067)
+ 5 | Wolfwalkers (2020; 9264) | Tenkū no Shiro Rapyuta (1986; 3552)
+ 6 | Hoshi o Ou Kodomo (2011; 3938) | Hoshi o Ou Kodomo (2011; 3938)
+ 7 | Coraline (2009; 2067) | Epic (2013; 2227)
+ 8 | Godmothered (2020; 9769) | Mononoke-hime (1997; 64)
+ 9 | Roald Dahl's Matilda the Musical (2022; 9794) | Rise of the Guardians (2012; 8424)
+10 | Encanto (2021; 9453) | Wolfwalkers (2020; 9264)
+
+【016】Tonari no Totoro (1988)，编号1495
+原6候选NDCG@5：MiniLM 0.8343 | Jina 0.8343 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Sen to Chihiro no Kamikakushi (2001; 1430) | Sen to Chihiro no Kamikakushi (2001; 1430)
+ 2 | Encanto (2021; 9453) | The Boy and the Heron (2023; 9331)
+ 3 | Wolfwalkers (2020; 9264) | Majo no takkyūbin (1989; 8382)
+ 4 | The Boy and the Heron (2023; 9331) | Mononoke-hime (1997; 64)
+ 5 | Cinderella (2015; 1346) | Tenkū no Shiro Rapyuta (1986; 3552)
+ 6 | Gretel & Hansel (2020; 9405) | Onward (2020; 9328)
+ 7 | Hauru no Ugoku Shiro (2004; 3842) | Coraline (2009; 2067)
+ 8 | Majo no takkyūbin (1989; 8382) | Encanto (2021; 9453)
+ 9 | Tenkū no Shiro Rapyuta (1986; 3552) | The Spiderwick Chronicles (2008; 8808)
+10 | Disenchanted (2022; 9225) | Snow White and the Seven Dwarfs (1937; 1043)
+
+【017】How to Train Your Dragon (2010)，编号7984
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.8630 | 变化 -0.1370
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Eragon (2006; 7823) | The Black Cauldron (1985; 3891)
+ 2 | Brother Bear (2003; 1974) | Wolfwalkers (2020; 9264)
+ 3 | Pete's Dragon (2016; 8015) | Raya and the Last Dragon (2021; 9376)
+ 4 | The Croods (2013; 8642) | Eragon (2006; 7823)
+ 5 | Kung Fu Panda 4 (2024; 10459) | Gedo Senki (2006; 4293)
+ 6 | Shrek Forever After (2010; 8488) | Puss in Boots (2011; 1312)
+ 7 | Nézhà Nào Hǎi (1979; 7168) | Shrek Forever After (2010; 8488)
+ 8 | Pinocchio (1940; 691) | Dragonkeeper (2024; 9516)
+ 9 | Puss in Boots (2011; 1312) | Lilo & Stitch (2002; 8130)
+10 | Lóng Zhī Gǔ Pò Xiǎo Qí Bīng (2014; 2173) | Pete's Dragon (2016; 8015)
+
+【018】Kung Fu Panda 2 (2011)，编号982
+原6候选NDCG@5：MiniLM 0.9927 | Jina 0.9927 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Kung Fu Panda 4 (2024; 10459) | Kung Fu Panda 4 (2024; 10459)
+ 2 | Nézhà Nào Hǎi (1979; 7168) | Happy Feet Two (2011; 7936)
+ 3 | Puss in Boots: The Last Wish (2022; 9217) | Chicken Little (2005; 1740)
+ 4 | Pootie Tang (2001; 4210) | TMNT (2007; 8579)
+ 5 | 小小的我 (2024; 10677) | Puss in Boots (2011; 1312)
+ 6 | Chasseurs de dragons (2008; 2015) | Puss in Boots: The Last Wish (2022; 9217)
+ 7 | Dragonkeeper (2024; 9516) | The Hunchback of Notre Dame II (2002; 2501)
+ 8 | Puss in Boots (2011; 1312) | Looney Tunes: Back in Action (2003; 8141)
+ 9 | 浪浪山小妖怪 (2025; 10687) | The Good, the Bart, and the Loki (2021; 10205)
+10 | Dǔ Chéng Fēng Yún Ii (2015; 9131) | Xióng Chū Mò Zhī Xuě Lǐng Xióng Fēng (2015; 1955)
+
+【019】Inside Out (2015)，编号2243
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.9718 | 变化 -0.0282
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Inside Out 2 (2024; 10472) | Inside Out 2 (2024; 10472)
+ 2 | Are You There God? It's Me, Margaret. (2023; 9426) | Up (2009; 7807)
+ 3 | Fly Away Home (1996; 7861) | Soul (2020; 9329)
+ 4 | Ballerina (2016; 5945) | Monsters, Inc. (2001; 635)
+ 5 | Lady Bird (2017; 8976) | Are You There God? It's Me, Margaret. (2023; 9426)
+ 6 | Looking for Alibrandi (2000; 6693) | Bridge to Terabithia (2007; 1967)
+ 7 | Up (2009; 7807) | The Journey of Natty Gann (1985; 6843)
+ 8 | Pollyanna (1960; 5914) | Bolt (2008; 1953)
+ 9 | Un amour de jeunesse (2011; 5725) | Pollyanna (1960; 5914)
+10 | The Wolf and the Lion (2021; 10044) | Toy Story (1995; 1075)
+
+【020】Up (2009)，编号7807
+原6候选NDCG@5：MiniLM 0.4625 | Jina 0.5907 | 变化 +0.1282
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Harold and the Purple Crayon (2024; 10155) | Inside Out (2015; 2243)
+ 2 | Quo vado? (2016; 6808) | Puss in Boots: The Last Wish (2022; 9217)
+ 3 | Shrek Forever After (2010; 8488) | Ice Age: Continental Drift (2012; 1033)
+ 4 | The Polar Express (2004; 8777) | Curious George (2006; 2080)
+ 5 | Inside Out (2015; 2243) | Monsters, Inc. (2001; 635)
+ 6 | Mickey 17 (2025; 9847) | Soul (2020; 9329)
+ 7 | Puss in Boots: The Last Wish (2022; 9217) | Ice Age: Collision Course (2016; 8006)
+ 8 | Mr. Peabody & Sherman (2014; 8238) | The Polar Express (2004; 8777)
+ 9 | Meet the Robinsons (2007; 8189) | Brother Bear (2003; 1974)
+10 | Journey to the Center of the Earth (2008; 8055) | Orion and the Dark (2024; 10592)
+
+【021】Finding Nemo (2003)，编号1026
+原6候选NDCG@5：MiniLM 0.9880 | Jina 0.9500 | 变化 -0.0380
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Finding Dory (2016; 7853) | Finding Dory (2016; 7853)
+ 2 | Back to the Outback (2021; 10024) | WALL-E (2008; 1294)
+ 3 | Looney Tunes: Back in Action (2003; 8141) | The Good Dinosaur (2015; 8684)
+ 4 | Leo (2023; 10528) | Marcel the Shell with Shoes On (2022; 10244)
+ 5 | 新神榜：哪吒重生 (2021; 9771) | Dumbo (1941; 2598)
+ 6 | Pinocchio (1940; 691) | Shark Tale (2004; 1256)
+ 7 | Luca (2021; 9332) | Brother Bear (2003; 1974)
+ 8 | Flipper (1963; 7859) | Ice Age (2002; 1243)
+ 9 | 30 000 Leagues Under the Sea (2007; 3753) | Madagascar 3: Europe's Most Wanted (2012; 8155)
+10 | The Wild Robot (2024; 10621) | Looney Tunes: Back in Action (2003; 8141)
+
+【022】Toy Story (1995)，编号1075
+原6候选NDCG@5：MiniLM 0.9899 | Jina 1.0000 | 变化 +0.0101
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Toy Story 2 (1999; 1211) | Toy Story 2 (1999; 1211)
+ 2 | Toy Story 3 (2010; 1018) | Toy Story 3 (2010; 1018)
+ 3 | Lightyear (2022; 9889) | Cars (2006; 7695)
+ 4 | Cars (2006; 7695) | The Ice Age Adventures of Buck Wild (2022; 10033)
+ 5 | Home Alone 2: Lost in New York (1992; 7970) | Bolt (2008; 1953)
+ 6 | A Goofy Movie (1995; 7529) | A Bug's Life (1998; 1202)
+ 7 | The Ice Age Adventures of Buck Wild (2022; 10033) | The Boss Baby: Family Business (2021; 9286)
+ 8 | Capture the Flag (2015; 7613) | Wallace & Gromit: The Curse of the Were-Rabbit (2005; 3136)
+ 9 | Pee-wee's Big Adventure (1985; 1112) | Hey There, It's Yogi Bear! (1964; 7959)
+10 | TMNT (2007; 8579) | Space Jam: A New Legacy (2021; 9235)
+
+【023】Frozen (2013)，编号1015
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.8443 | 变化 -0.1557
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Once Upon a Snowman (2020; 9946) | Wish (2023; 10473)
+ 2 | Sleeping Beauty (1959; 8995) | The Little Mermaid (1989; 827)
+ 3 | The Little Mermaid (1989; 827) | A Boy Called Christmas (2021; 9611)
+ 4 | Snow White and the Seven Dwarfs (1937; 1043) | Hoshi o Ou Kodomo (2011; 3938)
+ 5 | Wish (2023; 10473) | The Chronicles of Narnia: The Lion, the Witch, and the Wardrobe (2005; 6783)
+ 6 | Godmothered (2020; 9769) | The Last Unicorn (1982; 4128)
+ 7 | Beauty and the Beast (1991; 358) | Once Upon a Snowman (2020; 9946)
+ 8 | Snow White (2025; 9268) | The Little Prince (2015; 8738)
+ 9 | The Christmas Chronicles: Part Two (2020; 9748) | Snow White and the Seven Dwarfs (1937; 1043)
+10 | A Boy Called Christmas (2021; 9611) | The Chronicles of Narnia: Prince Caspian (2008; 6782)
+
+【024】Big Hero 6 (2014)，编号7659
+原6候选NDCG@5：MiniLM 0.6398 | Jina 0.8554 | 变化 +0.2156
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Demon Slayer -Kimetsu no Yaiba- The Movie: Mugen Train (2020; 9686) | Bolt (2008; 1953)
+ 2 | 3 Ninjas (1992; 7511) | Sonic the Hedgehog 2 (2022; 9816)
+ 3 | The Lego Movie (2014; 1339) | Eiga Doraemon Shin Nobita to Tetsujin Heidan ~Habatake Tenshi Tachi~ (2011; 7817)
+ 4 | Max Steel (2016; 8179) | Secret Headquarters (2022; 10067)
+ 5 | Eiga Doraemon Shin Nobita to Tetsujin Heidan ~Habatake Tenshi Tachi~ (2011; 7817) | Yatta-man (2009; 8958)
+ 6 | Little Eggs: A Frozen Rescue (2022; 9462) | Toy Story (1995; 1075)
+ 7 | Luca (2021; 9332) | Eiga Yōkai Wotchi Tanjō no Himitsu da Nyan! (2014; 8962)
+ 8 | Agent Cody Banks 2: Destination London (2004; 1771) | Lightyear (2022; 9889)
+ 9 | Ultraman: Rising (2024; 10162) | Ron's Gone Wrong (2021; 9299)
+10 | The Super Mario Bros. Movie (2023; 9317) | Cloudy with a Chance of Meatballs 2 (2013; 1300)
+
+【025】The Godfather (1972)，编号98
+原6候选NDCG@5：MiniLM 0.9244 | Jina 0.9555 | 变化 +0.0311
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Godfather Part II (1974; 313) | The Godfather Part II (1974; 313)
+ 2 | The Godfather Part III (1990; 1650) | The Godfather Part III (1990; 1650)
+ 3 | Johnny Rocco (1958; 6291) | The Many Saints of Newark (2021; 9370)
+ 4 | Salvatore Giuliano (1962; 3210) | The Cotton Club (1984; 5303)
+ 5 | The Alto Knights (2025; 10460) | The Alto Knights (2025; 10460)
+ 6 | Goodfellas (1990; 155) | Johnny Rocco (1958; 6291)
+ 7 | Příběh Kmotra (2013; 1873) | Salvatore Giuliano (1962; 3210)
+ 8 | The Many Saints of Newark (2021; 9370) | Road to Perdition (2002; 8429)
+ 9 | A History of Violence (2005; 1738) | The Public Ennemy (1931; 182)
+10 | Agneepath (2012; 1012) | 仁義naki戦i 広島死闘篇 (1973; 9162)
+
+【026】Sherlock Holmes (2009)，编号5373
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.8127 | 变化 -0.1873
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Adventures of Sherlock Holmes (1939; 3631) | The Man from U.N.C.L.E (2015; 5372)
+ 2 | Murder by Decree (1979; 6900) | Enola Holmes 2 (2022; 10161)
+ 3 | The Hound of the Baskervilles (1939; 5342) | Fountain of Youth (2025; 10554)
+ 4 | The Woman in Green (1945; 5345) | Enola Holmes (2020; 9308)
+ 5 | Der Mann, der Sherlock Holmes war (1937; 7317) | Hap⁶ Dou⁶ Lyun⁴ Mang⁴ (2017; 7361)
+ 6 | The Adventure of Sherlock Holmes' Smarter Brother (1975; 8607) | RocknRolla (2008; 7320)
+ 7 | Enola Holmes 2 (2022; 10161) | The Private Life of Sherlock Holmes (1970; 3280)
+ 8 | The Scarlet Claw (1944; 3029) | Murder by Decree (1979; 6900)
+ 9 | Enola Holmes (2020; 9308) | Johnny English Reborn (2011; 8051)
+10 | The Alphabet Murders (1965; 6697) | Bulldog Drummond Strikes Back (1934; 3755)
+
+【027】The Truman Show (1998)，编号2344
+原6候选NDCG@5：MiniLM 0.6295 | Jina 0.4458 | 变化 -0.1837
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Kotch (1971; 8100) | 50/50 (2011; 1825)
+ 2 | EDtv (1999; 7811) | Rental Family (2025; 10627)
+ 3 | Pitfall (1948; 2938) | Kinds of Kindness (2024; 10484)
+ 4 | The Comedy Man (1964; 5521) | Being There (1979; 361)
+ 5 | 50/50 (2011; 1825) | 99 francs (2007; 1729)
+ 6 | Jolly LLB (2013; 4865) | Kipps (1941; 3737)
+ 7 | Duhless (2012; 2183) | Green Card (1990; 4628)
+ 8 | Nobody's Fool (1994; 659) | Jay Kelly (2025; 10519)
+ 9 | An Ideal Husband (1947; 4801) | Nobody's Fool (1994; 659)
+10 | Kipps (1941; 3737) | Duhless (2012; 2183)
+
+【028】Memento (2000)，编号2563
+原6候选NDCG@5：MiniLM 0.9659 | Jina 0.9479 | 变化 -0.0180
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Unforgettable (1996; 1537) | Regression (2015; 8417)
+ 2 | The Whistler (1944; 851) | Unforgettable (1996; 1537)
+ 3 | Sarinjayi Kieokpeop (2017; 8192) | Sleeping Dogs (2024; 10408)
+ 4 | Regression (2015; 8417) | The Whistler (1944; 851)
+ 5 | Luther: The Fallen Sun (2023; 9896) | El secreto de sus ojos (2009; 4823)
+ 6 | National Treasure: Book of Secrets (2007; 8267) | Secret Window (2004; 8460)
+ 7 | Secret Window (2004; 8460) | Double Jeopardy (1999; 7797)
+ 8 | El secreto de sus ojos (2009; 4823) | A-¹ Tóu Tiáo (2004; 1730)
+ 9 | Iutsaram (2012; 8762) | The Watcher (2000; 8835)
+10 | Dream House (2011; 2178) | Sorry, Wrong Number (1948; 7447)
+
+【029】Shutter Island (2010)，编号1309
+原6候选NDCG@5：MiniLM 0.9927 | Jina 0.7926 | 变化 -0.2001
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Source Code (2011; 6674) | Karisuma (1999; 6688)
+ 2 | Missing (1982; 957) | The Manchurian Candidate (2004; 1808)
+ 3 | The Deadly Affair (1966; 3614) | Affliction (1998; 332)
+ 4 | Secret Agent (1936; 6885) | Sleeping Dogs (2024; 10408)
+ 5 | In the Line of Fire (1993; 5296) | God's Crooked Lines (2022; 10272)
+ 6 | Gone Girl (2014; 1334) | Black Box (2021; 9770)
+ 7 | God's Crooked Lines (2022; 10272) | Missing (1982; 957)
+ 8 | El secreto de sus ojos (2009; 4823) | Cape Fear (1991; 1545)
+ 9 | Spellbound (1945; 770) | El secreto de sus ojos (2009; 4823)
+10 | Causeway (2022; 9539) | The Snake Pit (1948; 5579)
+
+【030】Catch Me If You Can (2002)，编号7696
+原6候选NDCG@5：MiniLM 0.9631 | Jina 0.7433 | 变化 -0.2198
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | American Made (2017; 7578) | The Sugarland Express (1974; 786)
+ 2 | The General (1998; 2319) | The Fabelmans (2022; 10107)
+ 3 | The Fabelmans (2022; 10107) | Pitfall (1948; 2938)
+ 4 | Gangster Story (1959; 5191) | Golden Gate (1994; 6909)
+ 5 | American Gangster (2007; 1281) | Wall Street (1987; 4334)
+ 6 | Chopper (2000; 3942) | Gangster Story (1959; 5191)
+ 7 | Bandit (2022; 10194) | American Gangster (2007; 1281)
+ 8 | The Secret Six (1931; 5305) | Bridge of Spies (2015; 2300)
+ 9 | The Iceman (2012; 6540) | Bandit (2022; 10194)
+10 | Bridge of Spies (2015; 2300) | American Hustle (2013; 6011)
+
+【031】Ocean's Eleven (2001)，编号8305
+原6候选NDCG@5：MiniLM 0.9591 | Jina 0.9697 | 变化 +0.0106
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Ocean's Thirteen (2007; 8306) | Ocean's Twelve (2004; 8307)
+ 2 | Ocean's Twelve (2004; 8307) | Ocean's Thirteen (2007; 8306)
+ 3 | 12 Rounds (2009; 1696) | No Sudden Move (2021; 9732)
+ 4 | Good Time (2017; 7199) | 12 Rounds (2009; 1696)
+ 5 | Le Cercle Rouge (1970; 2587) | Reservoir Dogs (1992; 723)
+ 6 | The Killing (1956; 4110) | Touchez pas au grisbi (1954; 2597)
+ 7 | The Killer Is Loose (1956; 6451) | Le Cercle Rouge (1970; 2587)
+ 8 | Raw Deal (1948; 2675) | The Killing (1956; 4110)
+ 9 | Diamonds Are Forever (1971; 6601) | Odds Against Tomorrow (1959; 5106)
+10 | Ankokugai no bijo (1958; 3038) | Poker Face (2022; 10193)
+
+【032】La La Land (2016)，编号5184
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.7745 | 变化 -0.2255
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Rifkin’s Festival (2020; 9579) | It Takes a Man and a Woman (2013; 9198)
+ 2 | Un peu, beaucoup, aveuglément (2015; 6579) | Love Jones (1997; 4147)
+ 3 | The Princess Diaries 2: Royal Engagement (2004; 8783) | Starting Over Again (2014; 9201)
+ 4 | Official Competition (2021; 9795) | Fallen Leaves (2023; 10422)
+ 5 | The High Note (2020; 9578) | Magic Mike's Last Dance (2023; 10288)
+ 6 | Sexo, pudor y lágrimas (1999; 89) | Forget Paris (1995; 2903)
+ 7 | Lo que le pasó a Santiago (1989; 6746) | Manhattan (1979; 617)
+ 8 | Dirty Dancing: Havana Nights (2004; 2145) | Life As We Know It (2010; 8127)
+ 9 | Fish Tank (2009; 2506) | Marius (1931; 5875)
+10 | Life As We Know It (2010; 8127) | The High Note (2020; 9578)
+
+【033】The Notebook (2004)，编号2119
+原6候选NDCG@5：MiniLM 0.9099 | Jina 0.9497 | 变化 +0.0398
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Brief Ecstasy (1937; 2779) | Iris (2001; 1641)
+ 2 | Three Comrades (1938; 6889) | Message in a Bottle (1999; 8197)
+ 3 | Kabhi Kabhie (1976; 8978) | Brief Ecstasy (1937; 2779)
+ 4 | A Beautiful Life (2008; 4568) | Supernova (2020; 9707)
+ 5 | Kanche (2015; 5049) | Nae Meori Sogyi Chiugae (2004; 7531)
+ 6 | Message in a Bottle (1999; 8197) | Letter from an Unknown Woman (1948; 1473)
+ 7 | Suraj Ka Satvan Ghoda (1993; 4852) | Suraj Ka Satvan Ghoda (1993; 4852)
+ 8 | Raincoat (2004; 4857) | Kabhi Kabhie (1976; 8978)
+ 9 | Ami Aadu (2010; 4761) | Kanche (2015; 5049)
+10 | The Passionate Friends (1949; 4676) | Three Comrades (1938; 6889)
+
+【034】Roman Holiday (1953)，编号729
+原6候选NDCG@5：MiniLM 0.6328 | Jina 0.8893 | 变化 +0.2566
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Out of Season (1975; 5159) | Funny Girl (1968; 497)
+ 2 | Enfin veuve (2007; 2224) | The Good Fairy (1935; 3577)
+ 3 | Les Deux Anglaises et le Continent (1971; 830) | Enfin veuve (2007; 2224)
+ 4 | Mieletön elokuu (2013; 1862) | The Heiress (1949; 533)
+ 5 | Sliding Doors (1998; 5329) | Sissi (1955; 4267)
+ 6 | Dangerous Innocence (1925; 3388) | Lady for a Day (1933; 3207)
+ 7 | Move Over, Darling (1963; 7421) | Airplane Mode (2020; 9739)
+ 8 | Enough Said (2013; 2225) | Wuthering Heights (1939; 253)
+ 9 | Sex, Lies, and Videotape (1989; 251) | Bridesmaids (2011; 6259)
+10 | These Three (1936; 804) | Jezebel (1938; 3112)
+
+【035】Pride & Prejudice (2005)，编号1492
+原6候选NDCG@5：MiniLM 0.9940 | Jina 0.9940 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Pride and Prejudice (1940; 700) | Pride and Prejudice (1940; 700)
+ 2 | Sense and Sensibility (1995; 218) | Sense and Sensibility (1995; 218)
+ 3 | The Barretts of Wimpole Street (1934; 6155) | The Europeans (1979; 7190)
+ 4 | My Cousin Rachel (2017; 7217) | That Forsyte Woman (1949; 2852)
+ 5 | Lawn Dogs (1997; 6482) | Far from the Madding Crowd (2015; 5795)
+ 6 | Underground (1928; 3218) | Persuasion (1995; 685)
+ 7 | Wild River (1960; 3195) | Anna Karenina (2012; 1834)
+ 8 | Brideshead Revisited (2008; 1966) | Love & Friendship (2016; 5955)
+ 9 | Kabhi Kabhie (1976; 8978) | Daughters Courageous (1939; 3744)
+10 | Wild Is the Wind (1957; 5679) | Howards End (1992; 543)
+
+【036】About Time (2013)，编号1826
+原6候选NDCG@5：MiniLM 0.6719 | Jina 0.7791 | 变化 +0.1072
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Collateral Beauty (2016; 7726) | The Curious Case of Benjamin Button (2008; 5743)
+ 2 | Together (2025; 10656) | The Tree of Life (2011; 921)
+ 3 | Chega de Saudade (2007; 2020) | Love Actually (2003; 5334)
+ 4 | Here (2024; 10348) | Across the Universe (2007; 3076)
+ 5 | A Single Man (2009; 1748) | Summer of 85 (2020; 9757)
+ 6 | Vaaranam Aayiram (2008; 4996) | Collateral Beauty (2016; 7726)
+ 7 | Tài Yáng Zhào Cháng Shēng Qǐ (2007; 7172) | A Single Man (2009; 1748)
+ 8 | Ceux qui m'aiment prendront le train (1998; 3208) | Vaaranam Aayiram (2008; 4996)
+ 9 | Raincoat (2004; 4857) | The Map of Tiny Perfect Things (2021; 9807)
+10 | Miracolo a Milano (1951; 911) | Raincoat (2004; 4857)
+
+【037】The Pursuit of Happyness (2006)，编号8789
+原6候选NDCG@5：MiniLM 0.7131 | Jina 0.8241 | 变化 +0.1109
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Promised Land (2012; 5779) | Life as a House (2001; 6023)
+ 2 | Life as a House (2001; 6023) | Jagten (2012; 5794)
+ 3 | Fences (2016; 5735) | Being Flynn (2012; 7312)
+ 4 | The Tender Bar (2021; 9911) | You and I (1938; 3319)
+ 5 | Time Out of Mind (1947; 6168) | Francisca (1981; 3509)
+ 6 | Come Dio comanda (2008; 2059) | Shénnǚ (1934; 5637)
+ 7 | A Dream of Kings (1969; 5704) | The Tender Bar (2021; 9911)
+ 8 | Tōkyō Sonata (2008; 3348) | Death of a Salesman (1951; 440)
+ 9 | Bigger Than Life (1956; 3391) | Seven Pounds (2008; 8471)
+10 | Antarjali Jatra (1987; 4750) | Promised Land (2012; 5779)
+
+【038】Forrest Gump (1994)，编号207
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.7699 | 变化 -0.2301
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Words on Bathroom Walls (2020; 9366) | Heart Attack (2015; 7948)
+ 2 | Heart Attack (2015; 7948) | Un peu, beaucoup, aveuglément (2015; 6579)
+ 3 | Four Weddings and a Funeral (1994; 1175) | I.Q. (1994; 6705)
+ 4 | Don Jon (2013; 3398) | Reuben, Reuben (1983; 724)
+ 5 | I.Q. (1994; 6705) | Four Weddings and a Funeral (1994; 1175)
+ 6 | L'Argent de poche (1976; 7299) | The Dragon Painter (1919; 4367)
+ 7 | Anand (2004; 4550) | Talk-om, Salbeorhan Yeonin (2006; 8256)
+ 8 | The Dragon Painter (1919; 4367) | Alfie (2004; 1781)
+ 9 | Alfie (2004; 1781) | Alfie (1966; 5119)
+10 | Splendor in the Grass (1961; 5645) | Chéri (2009; 2021)
+
+【039】Rain Man (1988)，编号301
+原6候选NDCG@5：MiniLM 0.7062 | Jina 0.7062 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Nil by Mouth (1997; 2918) | Manchester by the Sea (2016; 5738)
+ 2 | The Tender Bar (2021; 9911) | Ordinary People (1980; 297)
+ 3 | C'mon C'mon (2021; 9677) | Nil by Mouth (1997; 2918)
+ 4 | The Straight Story (1999; 781) | The Stone Boy (1984; 3836)
+ 5 | Hermano (2010; 2253) | The Straight Story (1999; 781)
+ 6 | Paris, Texas (1984; 914) | Wild Bill (2011; 6780)
+ 7 | Les Cousins (1959; 418) | An Unfinished Life (2005; 1814)
+ 8 | Chrystal (2004; 6484) | Being Flynn (2012; 7312)
+ 9 | Manchester by the Sea (2016; 5738) | Extraordinary Measures (2010; 2475)
+10 | Tirez sur le pianiste (1960; 1428) | Såsom i en spegel (1961; 2757)
+
+【040】Good Will Hunting (1997)，编号6003
+原6候选NDCG@5：MiniLM 0.9880 | Jina 0.9880 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | My Six Convicts (1952; 6308) | My Own Private Idaho (1991; 649)
+ 2 | Taste of Cherry (1997; 2609) | A Civil Action (1999; 7523)
+ 3 | Challenge (1984; 5034) | Dooratwa (1978; 4746)
+ 4 | À l'origine (2009; 6273) | The Hoodlum Priest (1961; 7975)
+ 5 | High Noon (1952; 119) | Moonrise (1948; 3419)
+ 6 | Moonrise (1948; 3419) | The Young Philadelphians (1959; 5340)
+ 7 | Crooked Earth (2001; 2410) | Wild in the Country (1961; 8943)
+ 8 | Home from the Hill (1960; 7971) | Death of a Salesman (1951; 440)
+ 9 | Dooratwa (1978; 4746) | Drugstore Cowboy (1989; 462)
+10 | The Lost Bus (2025; 10650) | An Unfinished Life (2005; 1814)
+
+【041】The King's Speech (2010)，编号316
+原6候选NDCG@5：MiniLM 0.6647 | Jina 0.6647 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Kwansang (2013; 9079) | Les Misérables (2012; 5507)
+ 2 | Richard III (1955; 1420) | The Life Story of David Lloyd George (1918; 3031)
+ 3 | The Madness of King George (1994; 606) | Kwansang (2013; 9079)
+ 4 | The Private Lives of Elizabeth and Essex (1939; 6162) | The Damned United (2009; 6980)
+ 5 | The Life Story of David Lloyd George (1918; 3031) | The Madness of King George (1994; 606)
+ 6 | Kwanghae, Wangi Toen Namja (2012; 5905) | Richard III (1955; 1420)
+ 7 | The Last Duel (2021; 9627) | Ludwig (1973; 3236)
+ 8 | Mary Queen of Scots (2018; 8992) | Kaigenrei (1973; 2830)
+ 9 | Lady Jane (1986; 6660) | The Queen (2006; 3368)
+10 | Tower of London (1939; 6163) | Lincoln (2012; 5706)
+
+【042】A Beautiful Mind (2001)，编号264
+原6候选NDCG@5：MiniLM 0.4306 | Jina 0.5857 | 变化 +0.1551
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | A Single Man (2009; 1748) | Beyond the Lights (2014; 6278)
+ 2 | You and I (1938; 3319) | The Great Gatsby (1974; 8686)
+ 3 | Cinderella Man (2005; 2041) | A Single Man (2009; 1748)
+ 4 | They Won't Believe Me (1947; 3238) | Keep the Lights On (2012; 6645)
+ 5 | The Devil and Miss Jones (1941; 3720) | Cinderella Man (2005; 2041)
+ 6 | The Social Network (2010; 3334) | Bella (2006; 1913)
+ 7 | Angel-A (2005; 1828) | Frost/Nixon (2008; 5168)
+ 8 | The Fountainhead (1949; 3459) | Suraj Ka Satvan Ghoda (1993; 4852)
+ 9 | Proximity (2020; 9841) | Tender Is the Night (1962; 7446)
+10 | The Theory of Everything (2014; 4648) | The Idiot (1951; 1450)
+
+【043】Saving Private Ryan (1998)，编号741
+原6候选NDCG@5：MiniLM 0.8628 | Jina 1.0000 | 变化 +0.1372
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Beau Geste (1939; 3885) | Unter dem Sand (2015; 6187)
+ 2 | Dunkirk (1958; 7234) | The Thin Red Line (1998; 808)
+ 3 | Stalingrad (1993; 7868) | Dunkirk (1958; 7234)
+ 4 | La 317e Section (1965; 5628) | Overlord (1975; 3768)
+ 5 | In Love and War (1958; 6211) | Empire of the Sun (1987; 467)
+ 6 | Vier von der Infanterie (1930; 2889) | La 317e Section (1965; 5628)
+ 7 | A Walk in the Sun (1945; 839) | The Six Triple Eight (2024; 10510)
+ 8 | Unter dem Sand (2015; 6187) | Lincoln (2012; 5706)
+ 9 | Taegeukki Hwinallimyeo (2004; 9077) | Fury (2014; 5506)
+10 | Week-end à Zuydcoote (1964; 7309) | Tobruk (1967; 7298)
+
+【044】Dunkirk (2017)，编号7267
+原6候选NDCG@5：MiniLM 0.8849 | Jina 0.9278 | 变化 +0.0430
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Week-end à Zuydcoote (1964; 7309) | Week-end à Zuydcoote (1964; 7309)
+ 2 | Dunkirk (1958; 7234) | The Longest Day (1962; 131)
+ 3 | The Longest Day (1962; 131) | Fury (2014; 5506)
+ 4 | Lifeboat (1944; 3782) | Dunkirk (1958; 7234)
+ 5 | The Great Escape (1963; 3362) | Greyhound (2020; 9343)
+ 6 | Fury (2014; 5506) | The Way Ahead (1944; 3270)
+ 7 | Hóng Yīng Táo (1995; 5071) | Svoi (2004; 6872)
+ 8 | The Young Lions (1958; 5363) | The Forgotten Battle (2021; 9681)
+ 9 | Svoi (2004; 6872) | The Young Lions (1958; 5363)
+10 | La grande vadrouille (1966; 51) | The Bridge at Remagen (1969; 5839)
+
+【045】Schindler's List (1993)，编号88
+原6候选NDCG@5：MiniLM 1.0000 | Jina 1.0000 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Resistance (2020; 9303) | Lā Bèi Rì Jì (2009; 6205)
+ 2 | Lā Bèi Rì Jì (2009; 6205) | Resistance (2020; 9303)
+ 3 | Sudba Cheloveka (1959; 3249) | Empire of the Sun (1987; 467)
+ 4 | Hitlerjunge Salomon (1990; 6487) | The Zookeeper's Wife (2017; 6191)
+ 5 | Des Teufels General (1955; 5587) | The Pianist (2002; 687)
+ 6 | The Zookeeper's Wife (2017; 6191) | Number 24 (2024; 10635)
+ 7 | The Pianist (2002; 687) | Lincoln (2012; 5706)
+ 8 | Les Violons du bal (1974; 7138) | Defiance (2008; 2115)
+ 9 | W ciemności (2011; 6488) | W ciemności (2011; 6488)
+10 | Hóng Yīng Táo (1995; 5071) | Unter dem Sand (2015; 6187)
+
+【046】Rocky (1976)，编号870
+原6候选NDCG@5：MiniLM 1.0000 | Jina 1.0000 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Rocky IV (1985; 1109) | Rocky Balboa (2006; 8432)
+ 2 | Rocky Balboa (2006; 8432) | Rocky IV (1985; 1109)
+ 3 | Creed (2015; 7738) | Rocky III (1982; 1092)
+ 4 | Rocky III (1982; 1092) | Rocky II (1979; 8433)
+ 5 | Beyond Glory (1948; 6433) | Creed (2015; 7738)
+ 6 | Rocky II (1979; 8433) | Champion (1949; 6800)
+ 7 | Champion (1949; 6800) | The Power of One (1992; 2958)
+ 8 | Raging Bull (1980; 710) | Bruised (2021; 9888)
+ 9 | Rocky (2013; 8468) | Redbelt (2008; 6346)
+10 | Creed III (2023; 9820) | The Fighter (2010; 6002)
+
+【047】Million Dollar Baby (2004)，编号292
+原6候选NDCG@5：MiniLM 0.7774 | Jina 1.0000 | 变化 +0.2226
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Man with the Golden Arm (1955; 615) | Bruised (2021; 9888)
+ 2 | The Fighter (2010; 6002) | The Champ (1979; 798)
+ 3 | The Champ (1979; 798) | Champion (1949; 6800)
+ 4 | The Stars Look Down (1940; 3047) | Gran Torino (2008; 1289)
+ 5 | The Challenger (2015; 7702) | Rocky Balboa (2006; 8432)
+ 6 | Tunes of Glory (1960; 3585) | Aeja (2009; 9167)
+ 7 | Mad Love (1995; 2411) | Ditte Menneskebarn (1946; 2528)
+ 8 | If Winter Comes (1947; 6887) | Redbelt (2008; 6346)
+ 9 | Peyton Place (1957; 6329) | Die My Love (2025; 10487)
+10 | The End of the Road (1954; 1078) | This Boy's Life (1993; 8851)
+
+【048】The Hustler (1961)，编号546
+原6候选NDCG@5：MiniLM 0.9245 | Jina 0.9245 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Color of Money (1986; 410) | The Color of Money (1986; 410)
+ 2 | Vision Quest (1985; 4330) | All the King's Men (1949; 267)
+ 3 | The Wrestler (2008; 894) | Vision Quest (1985; 4330)
+ 4 | Challengers (2024; 10342) | Golden Boy (1939; 7048)
+ 5 | The Bad and the Beautiful (1952; 2899) | Spetters (1980; 4277)
+ 6 | Every Which Way but Loose (1978; 5323) | The Wrestler (2008; 894)
+ 7 | Jerry Maguire (1996; 558) | The Harder They Fall (1956; 5975)
+ 8 | Fast Times at Ridgemont High (1982; 4370) | The Cooler (2003; 6015)
+ 9 | The Harder They Fall (1956; 5975) | The Greatest Show on Earth (1952; 315)
+10 | Thousands Cheer (1943; 5659) | Bella (2006; 1913)
+
+【049】The Sound of Music (1965)，编号167
+原6候选NDCG@5：MiniLM 0.7068 | Jina 0.5973 | 变化 -0.1095
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Remains of the Day (1993; 720) | The Remains of the Day (1993; 720)
+ 2 | From This Day Forward (1946; 3164) | Dirty Dancing (1987; 3988)
+ 3 | Downstairs (1932; 3707) | San Francisco (1936; 1056)
+ 4 | Belle de jour (1967; 881) | Memoirs of a Geisha (2005; 8193)
+ 5 | The Blue Lagoon (1949; 6787) | The Singing Nun (1966; 8804)
+ 6 | Walk on the Wild Side (1962; 6437) | Women in Love (1969; 3192)
+ 7 | Passione d'amore (1981; 5859) | Jane Eyre (1943; 1617)
+ 8 | Bran Nue Dae (2009; 1961) | Jane Eyre (1934; 7388)
+ 9 | The Sea Hawk (1924; 1052) | Mademoiselle Fifi (1944; 3799)
+10 | Yours, Mine & Ours (2005; 5403) | South Pacific (1958; 769)
+
+【050】Singin' in the Rain (1952)，编号113
+原6候选NDCG@5：MiniLM 0.9440 | Jina 0.8975 | 变化 -0.0464
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Artist (2011; 872) | The Artist (2011; 872)
+ 2 | Babylon (2022; 9615) | Café Society (2016; 4664)
+ 3 | Silent Movie (1976; 5999) | Bombshell (1933; 3225)
+ 4 | The Gang's All Here (1943; 4375) | Play It Again, Sam (1972; 6671)
+ 5 | Bombshell (1933; 3225) | Zack and Miri Make a Porno (2008; 8968)
+ 6 | Slightly French (1949; 6294) | The Good Fairy (1935; 3577)
+ 7 | The Band Wagon (1953; 354) | Shall We Dance (1937; 176)
+ 8 | ¡Átame! (1990; 5937) | Movie Crazy (1932; 2942)
+ 9 | The King and the Chorus Girl (1937; 5136) | Twentieth Century (1934; 829)
+10 | Café Society (2016; 4664) | Silent Movie (1976; 5999)
+
+【051】Banshun (1949)，编号9
+原6候选NDCG@5：MiniLM 0.7939 | Jina 0.7327 | 变化 -0.0611
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Tokyo Story (1953; 816) | Kaze no naka no mendori (1948; 3086)
+ 2 | Kaze no naka no mendori (1948; 3086) | Tokyo Story (1953; 816)
+ 3 | Todake no kyodai (1941; 3257) | Ochazuke no aji (1952; 3751)
+ 4 | Tōkyō no yado (1935; 2666) | Higanbana (1958; 3481)
+ 5 | Meshi (1951; 2673) | Todake no kyodai (1941; 3257)
+ 6 | Adoption (1975; 956) | Tōkyō no yado (1935; 2666)
+ 7 | Gion Bayashi (1953; 2924) | Unloved (2001; 3414)
+ 8 | A Taste of Honey (1961; 1433) | Gion Bayashi (1953; 2924)
+ 9 | Higanbana (1958; 3481) | Akibiyori (1960; 2687)
+10 | Harakiri (1919; 2535) | Gion no shimai (1936; 2549)
+
+【052】Mononoke-hime (1997)，编号64
+原6候选NDCG@5：MiniLM 0.9891 | Jina 1.0000 | 变化 +0.0109
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Hauru no Ugoku Shiro (2004; 3842) | Hauru no Ugoku Shiro (2004; 3842)
+ 2 | Sen to Chihiro no Kamikakushi (2001; 1430) | The Boy and the Heron (2023; 9331)
+ 3 | Ace Ventura: When Nature Calls (1995; 7552) | Sen to Chihiro no Kamikakushi (2001; 1430)
+ 4 | 劇場版pokettomonsuta- Daiyamondo&pa-ru Diarugavsparukiavsda-kurai (2007; 8377) | Tonari no Totoro (1988; 1495)
+ 5 | Avatar: Fire and Ash (2025; 9207) | Wish (2023; 10473)
+ 6 | Thiruvilaiyadal (1965; 9063) | That Time I Got Reincarnated as a Slime the Movie: Scarlet Bond (2022; 10253)
+ 7 | The Boy and the Heron (2023; 9331) | Gedo Senki (2006; 4293)
+ 8 | Hoshi o Ou Kodomo (2011; 3938) | Hoshi o Ou Kodomo (2011; 3938)
+ 9 | The Last Airbender (2010; 8727) | Legend (1985; 1119)
+10 | Gekijō-ban Hantā Hantā Fantomu Rūju (2013; 7992) | Wolfwalkers (2020; 9264)
+
+【053】Rashômon (1950)，编号85
+原6候选NDCG@5：MiniLM 0.7926 | Jina 0.9927 | 变化 +0.2001
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Accused (1988; 1132) | Lantana (2001; 2262)
+ 2 | Nishant (1975; 4790) | Dolores Claiborne (1995; 6375)
+ 3 | Ang Babaeng Humayo (2016; 5062) | Shattered Image (1998; 3435)
+ 4 | The Man Who Wasn't There (2001; 614) | The Man Who Wasn't There (2001; 614)
+ 5 | Le jour se lève (1939; 1681) | Madeo (2009; 9168)
+ 6 | Badlapur (2015; 4692) | 12 (2007; 1819)
+ 7 | 12 (2007; 1819) | Bir Zamanlar Anadolu’da (2011; 4835)
+ 8 | Justice est faite (1950; 876) | The Salton Sea (2002; 6481)
+ 9 | 容疑者xno献身 (2008; 8571) | Donzoko (1957; 3623)
+10 | Five Star Final (1931; 3091) | Justice est faite (1950; 876)
+
+【054】Tampopo (1985)，编号96
+原6候选NDCG@5：MiniLM 0.7546 | Jina 0.8119 | 变化 +0.0573
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Èr Mó (1994; 7149) | Tommy Boy (1995; 8873)
+ 2 | Méfiez-vous mesdames (1963; 5263) | Clerks II (2006; 3951)
+ 3 | Clerks II (2006; 3951) | Diplomaniacs (1933; 3659)
+ 4 | Un'estate ai Caraibi (2009; 8893) | Èr Mó (1994; 7149)
+ 5 | Week-end (1967; 1440) | Gli innamorati (1955; 3052)
+ 6 | Marusano女 (1987; 9158) | Tit for Tat (1935; 2991)
+ 7 | Spanish Movie (2009; 8517) | Oh Mr Porter! (1937; 2383)
+ 8 | Le Chemin des écoliers (1959; 7132) | Comfort and Joy (1984; 1652)
+ 9 | Three Ages (1923; 3745) | Bad Trip (2021; 9480)
+10 | Die Austernprinzessin (1919; 2997) | The Full Monty (1997; 495)
+
+【055】Ugetsu monogatari (1953)，编号102
+原6候选NDCG@5：MiniLM 0.9686 | Jina 0.9089 | 变化 -0.0597
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Gion Bayashi (1953; 2924) | Gion Bayashi (1953; 2924)
+ 2 | Sansho the Bailiff (1954; 1466) | Gion no shimai (1936; 2549)
+ 3 | Gion no shimai (1936; 2549) | Saikaku Ichidai Onna (1952; 2573)
+ 4 | Utamaro o meguru gonin no onna (1946; 2639) | Utamaro o meguru gonin no onna (1946; 2639)
+ 5 | Saikaku Ichidai Onna (1952; 2573) | Sansho the Bailiff (1954; 1466)
+ 6 | Naniwa erejii (1936; 2418) | The 47 Ronin (1941; 1661)
+ 7 | Yōkihi (1955; 2902) | 47 Ronin (2013; 6193)
+ 8 | Shichinin no Samurai (1954; 165) | Latas Vacías (2014; 6744)
+ 9 | Nihon no higeki (1953; 2813) | Yī Jiāng Chūn Shuǐ Xiàng Dōng Liú (1947; 9018)
+10 | The 47 Ronin (1941; 1661) | Yojimbo (1961; 864)
+
+【056】Shichinin no Samurai (1954)，编号165
+原6候选NDCG@5：MiniLM 0.8081 | Jina 0.8630 | 变化 +0.0549
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Kakushi toride no san akunin (1958; 3307) | Kakushi toride no san akunin (1958; 3307)
+ 2 | 四十七人no刺客 (1994; 6194) | Kagemusha (1980; 563)
+ 3 | Sanbiki no Samurai (1964; 3517) | Yojimbo (1961; 864)
+ 4 | Yojimbo (1961; 864) | Sanbiki no Samurai (1964; 3517)
+ 5 | The Idiot (1951; 1450) | 四十七人no刺客 (1994; 6194)
+ 6 | Akō Rōshi (1961; 6195) | 目中无人2 (2024; 10649)
+ 7 | Sonezaki Shinjū (1978; 3739) | 47 Ronin (2013; 6193)
+ 8 | 武士no一分 (2006; 8148) | Ran (1985; 2361)
+ 9 | Kagemusha (1980; 563) | Svoi (2004; 6872)
+10 | Dai-bosatsu Tōge (1966; 3187) | Throne of Blood 蜘蛛巣城 (1957; 813)
+
+【057】Kikujirō no Natsu (1999)，编号259
+原6候选NDCG@5：MiniLM 0.8283 | Jina 0.8208 | 变化 -0.0075
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Kenka erejii (1966; 3674) | Kenka erejii (1966; 3674)
+ 2 | Always 三丁目no夕日'64 (2012; 7576) | Always 三丁目no夕日 (2005; 7577)
+ 3 | Always 三丁目no夕日 (2005; 7577) | Amar Akbar Anthony (2015; 7109)
+ 4 | Onna ga kaidan o noboru toki (1960; 2413) | Always 三丁目no夕日'64 (2012; 7576)
+ 5 | Vanaprastham - The Last Dance (1999; 4725) | Shinjuku Dorobō Nikki (1969; 3202)
+ 6 | Gundamma Katha (1962; 4467) | Gion Bayashi (1953; 2924)
+ 7 | Dekh Indian Circus (2011; 5893) | A Real Pain (2024; 10461)
+ 8 | Ramudu Bheemudu (1964; 4470) | Onna ga kaidan o noboru toki (1960; 2413)
+ 9 | Ek Hota Vidushak (1992; 4933) | Kiraware Matsuko no Isshō (2006; 2368)
+10 | Unloved (2001; 3414) | Dean Spanley (2008; 2108)
+
+【058】Kagemusha (1980)，编号563
+原6候选NDCG@5：MiniLM 0.8851 | Jina 1.0000 | 变化 +0.1149
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Kakushi toride no san akunin (1958; 3307) | Ran (1985; 2361)
+ 2 | Throne of Blood 蜘蛛巣城 (1957; 813) | Throne of Blood 蜘蛛巣城 (1957; 813)
+ 3 | Ran (1985; 2361) | Kakushi toride no san akunin (1958; 3307)
+ 4 | Shichinin no Samurai (1954; 165) | Shichinin no Samurai (1954; 165)
+ 5 | Waga seishun ni kuinashi (1946; 3409) | Sekigahara (2017; 8466)
+ 6 | 四十七人no刺客 (1994; 6194) | Waga seishun ni kuinashi (1946; 3409)
+ 7 | Sanbiki no Samurai (1964; 3517) | 四十七人no刺客 (1994; 6194)
+ 8 | The Idiot (1951; 1450) | Yojimbo (1961; 864)
+ 9 | Yojimbo (1961; 864) | Viking (2016; 4642)
+10 | Donzoko (1957; 3623) | Donzoko (1957; 3623)
+
+【059】Dà Hóng Dēnglong Gāogāo Guà (1991)，编号712
+原6候选NDCG@5：MiniLM 0.8942 | Jina 0.9164 | 变化 +0.0222
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Mǎnchéng Jìndài Huángjīnjiǎ (2006; 9005) | Mǎnchéng Jìndài Huángjīnjiǎ (2006; 9005)
+ 2 | Jian Hu Nu Xia Qiu Jin (2011; 3275) | Jú Dòu (1990; 9012)
+ 3 | Jú Dòu (1990; 9012) | Huózhe (1994; 9002)
+ 4 | Huózhe (1994; 9002) | Jian Hu Nu Xia Qiu Jin (2011; 3275)
+ 5 | Qiū Jú Dǎ Guān Sī (1992; 9008) | Hugung: Chewangyi Ch-eop (2012; 8639)
+ 6 | Jīn Líng Shí Sān Chāi (2011; 984) | Xiāng Hún Nǚ (1993; 9036)
+ 7 | Hugung: Chewangyi Ch-eop (2012; 8639) | Yíge Dōu Bùnéng Shǎo (1999; 5070)
+ 8 | Yī Jiāng Chūn Shuǐ Xiàng Dōng Liú (1947; 9018) | Guī Lái (2014; 9015)
+ 9 | Harakiri (1919; 2535) | Wǔtái Jiěmèi (1964; 9007)
+10 | Jīng Kē Cì Qín Wáng (1998; 9025) | Yī Jiāng Chūn Shuǐ Xiàng Dōng Liú (1947; 9018)
+
+【060】Rén Zài Jiǒng Tú Zhī Tài Jiŏng (2012)，编号963
+原6候选NDCG@5：MiniLM 0.8855 | Jina 0.9469 | 变化 +0.0614
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Gong² Gwing² (2015; 8143) | 飞驰人生2 (2024; 10641)
+ 2 | Aìqíng Hūjiào Zhuǎnyí (2007; 9004) | Always 三丁目no夕日'64 (2012; 7576)
+ 3 | 飞驰人生2 (2024; 10641) | Gung Ho (1986; 7924)
+ 4 | Duhless (2012; 2183) | BlackBerry (2023; 10465)
+ 5 | The Bucket List (2007; 8633) | The Good Boss (2021; 10144)
+ 6 | Nobody's Fool (1994; 659) | Other People's Money (1991; 8329)
+ 7 | Burn After Reading (2008; 1986) | The Grand Budapest Hotel (2014; 3658)
+ 8 | Wǒ Zuì Hǎo Péngyǒu Dí Hūnlǐ (2016; 5522) | Official Competition (2021; 9795)
+ 9 | This Is 40 (2012; 6260) | Zeit der Kannibalen (2014; 6528)
+10 | BlackBerry (2023; 10465) | Barbershop 2: Back in Business (2004; 7633)
+
+【061】Zhì Qǔ Wēi Hǔ Shān (2014)，编号967
+原6候选NDCG@5：MiniLM 0.5996 | Jina 0.5826 | 变化 -0.0170
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Kingdom: Return of the Great General (2024; 10652) | First Blood (1982; 1088)
+ 2 | 射雕英雄传：侠之大者 (2025; 10622) | Von Ryan's Express (1965; 6132)
+ 3 | Dí Rén Jié Zhī Shén Dū Lóng Wáng (2013; 983) | Counterattack (2025; 10694)
+ 4 | Fēng Shēng (2009; 7146) | The Three Musketeers (2011; 5204)
+ 5 | Mission: Impossible (1996; 8221) | The Dogs of War (1980; 5849)
+ 6 | San¹ Lung⁴ Mun⁴ Haak³ Zaan⁶ (1992; 9128) | Goldfinger (1964; 511)
+ 7 | Kandahar (2023; 9883) | The Expendables (2010; 8664)
+ 8 | Siu³ Lam⁴ Saam¹ Sap⁶ Luk⁶ Fong⁴ (1978; 9047) | Dié Biàn (1979; 9046)
+ 9 | Léngxuě Shísān Yīng (1978; 2838) | Léngxuě Shísān Yīng (1978; 2838)
+10 | Hóng Yī Xiǎo Nǚ Hái 2 (2017; 8818) | DOA: Dead or Alive (2006; 2082)
+
+【062】Láng Tú Téng (2015)，编号978
+原6候选NDCG@5：MiniLM 0.7397 | Jina 0.9497 | 变化 +0.2099
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Genghis Khan (1965; 5240) | Bangarwadi (1995; 4935)
+ 2 | Bangarwadi (1995; 4935) | The Left Hand of God (1955; 4660)
+ 3 | Urga (1991; 3774) | The Bear (1988; 8848)
+ 4 | Sátántangó (1994; 2398) | Ice Palace (1960; 3022)
+ 5 | Never Cry Wolf (1983; 6351) | EO (2022; 10048)
+ 6 | Romance of a Horsethief (1971; 5094) | Le Rat d'Amérique (1963; 3518)
+ 7 | Life of Pi (2012; 988) | The Lion (1962; 7403)
+ 8 | Huáng Tǔdì (1984; 2905) | Lean on Pete (2017; 8991)
+ 9 | 狗阵 (2024; 10667) | Yī Jiāng Chūn Shuǐ Xiàng Dōng Liú (1947; 9018)
+10 | Tiāndì Yīngxíong (2003; 5909) | Urga (1991; 3774)
+
+【063】Ràng Zǐ Dàn Fēi (2010)，编号980
+原6候选NDCG@5：MiniLM 0.9265 | Jina 0.6941 | 变化 -0.2324
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Robin Hood: Men in Tights (1993; 4238) | Zeoi³ Kyun⁴ (1978; 3997)
+ 2 | The Story of Robin Hood and His Merrie Men (1952; 5700) | The Magic Hour (2008; 8742)
+ 3 | Main Khiladi Tu Anari मैं खिलाड़ी तू अनाड़ी (1994; 6933) | Pootie Tang (2001; 4210)
+ 4 | The Freshman (1990; 6966) | Zeoi³ Gaai¹ Paak³ Dong³ (1982; 9134)
+ 5 | The Adventures of Robin Hood (1938; 234) | Robin Hood: Men in Tights (1993; 4238)
+ 6 | Bulletproof (1996; 7685) | Black Dynamite (2009; 3893)
+ 7 | Kiler (1997; 4106) | Dǔ Shèng (1990; 7570)
+ 8 | Zeoi³ Gaai¹ Paak³ Dong³ (1982; 9134) | Calzonzin inspector (1974; 6817)
+ 9 | Beregis' avtomobilja (1966; 6615) | Dung¹ Ging¹ Gung¹ Leok⁶ (2000; 5582)
+10 | Breaking Point (1976; 4437) | Kung Pow! Enter the Fist (2002; 9117)
+
+【064】Dí Rén Jié Zhī Shén Dū Lóng Wáng (2013)，编号983
+原6候选NDCG@5：MiniLM 0.9608 | Jina 1.0000 | 变化 +0.0392
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Dik⁶ Jan⁴ Git⁶ Zi¹ Tung¹ Tin¹ Dai³ Gwok³ (2010; 9010) | Dik⁶ Jan⁴ Git⁶ Zi¹ Tung¹ Tin¹ Dai³ Gwok³ (2010; 9010)
+ 2 | Siu³ Lam⁴ Saam¹ Sap⁶ Luk⁶ Fong⁴ (1978; 9047) | The Mummy: Tomb of the Dragon Emperor (2008; 8757)
+ 3 | Tiān Shū Qí Tán (1983; 7154) | Xī Yóu Fú Yāo Piān (2017; 9113)
+ 4 | Zhì Qǔ Wēi Hǔ Shān (2014; 967) | Lung⁴ Mun⁴ Fei¹ Gaap³ (2011; 9091)
+ 5 | Siu³ Lam⁴ Zi² (1982; 7178) | Dié Biàn (1979; 9046)
+ 6 | 探偵habarniiru (2011; 8582) | The Forbidden Kingdom (2008; 8670)
+ 7 | Nézhà Nào Hǎi (1979; 7168) | Lara Croft Tomb Raider: The Cradle of Life (2003; 8115)
+ 8 | Maang⁵ Lung⁵ Gwo³ Gong¹ (1972; 9129) | Shang-Chi and the Legend of the Ten Rings (2021; 9447)
+ 9 | Daai⁶ Naau⁶ Tin¹ Gung¹ (2014; 9130) | The Mummy Returns (2001; 8755)
+10 | The Mummy: Tomb of the Dragon Emperor (2008; 8757) | Dragonkeeper (2024; 9516)
+
+【065】浪浪山小妖怪 (2025)，编号10687
+原6候选NDCG@5：MiniLM 1.0000 | Jina 1.0000 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Nézhà Nào Hǎi (1979; 7168) | Puss in Boots: The Last Wish (2022; 9217)
+ 2 | Haejeog: Padaro Kan Sanjeok (2014; 8775) | The Smurfs (2011; 8805)
+ 3 | Mononoke-hime (1997; 64) | Epic Movie (2007; 7822)
+ 4 | Gedo Senki (2006; 4293) | Yellow Submarine (1968; 863)
+ 5 | Luck (2022; 9507) | Wan Pīsu (2000; 8322)
+ 6 | Tiān Shū Qí Tán (1983; 7154) | Ice Age (2002; 1243)
+ 7 | Kung Fu Panda 2 (2011; 982) | Ice Age: Continental Drift (2012; 1033)
+ 8 | The Smurfs (2011; 8805) | Strange World (2022; 10255)
+ 9 | The Wizard of Oz (1933; 2498) | Luck (2022; 9507)
+10 | The Lost Prince (2020; 9353) | Peter Pan (1953; 347)
+
+【066】飞驰人生2 (2024)，编号10641
+原6候选NDCG@5：MiniLM 0.6488 | Jina 0.6689 | 变化 +0.0201
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Yī Bù Zhī Yáo (2014; 7911) | Always 三丁目no夕日'64 (2012; 7576)
+ 2 | Jiān Bǐng Xiá (2015; 8045) | The Great Race (1965; 3265)
+ 3 | Rén Zài Jiǒng Tú Zhī Tài Jiŏng (2012; 963) | Cool Runnings (1993; 1164)
+ 4 | Táolǐ Jié (1934; 9108) | Rén Zài Jiǒng Tú Zhī Tài Jiŏng (2012; 963)
+ 5 | My Favorite Year (1982; 3487) | Zǒng Pù Shī (2013; 8970)
+ 6 | Zǒng Pù Shī (2013; 8970) | De Marathon (2012; 2094)
+ 7 | Shanghai Noon (2000; 8481) | Hòu Huì Wú Qī (2014; 9090)
+ 8 | Nà Xiē Nián, Wǒ Men Yī Qǐ Zhuī De Nǚ Hái (2011; 9188) | Kukkadaep-yo (2009; 8580)
+ 9 | Breaking Away (1979; 385) | Cars (2006; 7695)
+10 | Fēngyǔn Érnǚ (1935; 5261) | Fear and Loathing in Las Vegas (1998; 4010)
+
+【067】好东西 (2024)，编号10670
+原6候选NDCG@5：MiniLM 0.8828 | Jina 0.7754 | 变化 -0.1075
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Shízì Jiētóu (1937; 6342) | Angst essen Seele auf (1974; 3342)
+ 2 | Xiǎo Shí Dài : Cì Jīn Shí Dài (2014; 8869) | Down to the Bone (2004; 6676)
+ 3 | Mù Mǎ Rén (1982; 7177) | Une histoire simple (1978; 3472)
+ 4 | Guī Lái (2014; 9015) | A Raisin in the Sun (1961; 7536)
+ 5 | Dzi Oi (2005; 2189) | Unhook the Stars (1996; 6031)
+ 6 | Urideuryi Haengbokhan Sigan (2006; 8177) | Ping guo (2007; 3770)
+ 7 | Tōkyō no yado (1935; 2666) | Xiǎo Shí Dài : Cì Jīn Shí Dài (2014; 8869)
+ 8 | Yī Jiāng Chūn Shuǐ Xiàng Dōng Liú (1947; 9018) | A Beautiful Life (2008; 4568)
+ 9 | Shān Zhā Shù Zhī Liàn (2010; 6545) | Die Legende von Paul und Paula (1973; 6799)
+10 | Lǎo Jǐng (1987; 9037) | After We Fell (2021; 9949)
+
+【068】抓娃娃 (2024)，编号10684
+原6候选NDCG@5：MiniLM 0.8777 | Jina 0.9315 | 变化 +0.0538
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Nosotros, los Nobles (2013; 8295) | Nosotros, los Nobles (2013; 8295)
+ 2 | Tono, Risoku de Gozaru! (2016; 4819) | Easy Money (1983; 7345)
+ 3 | Spoiled Brats (2021; 9803) | Spoiled Brats (2021; 9803)
+ 4 | Le Petit Monde de Don Camillo (1952; 197) | Flodder (1986; 4022)
+ 5 | Widaehan yusan (2003; 2337) | Billy Madison (1995; 7661)
+ 6 | Easy Money (1983; 7345) | Dance Dance Dragon (2012; 2088)
+ 7 | 97 Jiā Yǒu Xǐ Shì (1997; 7572) | Supahpapalicious (2008; 8563)
+ 8 | Dǔ Chéng Fēng Yún Ii (2015; 9131) | I Not Stupid (2002; 39)
+ 9 | Non me lo dire! (1940; 219) | Come Blow Your Horn (1963; 5989)
+10 | Buddy (2013; 1980) | A Man’s Gotta Do (2004; 6596)
+
+【069】Yeopgijeogin geunyeo (2001)，编号106
+原6候选NDCG@5：MiniLM 0.9885 | Jina 0.6946 | 变化 -0.2939
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Underground (1928; 3218) | Cet obscur objet du désir (1977; 802)
+ 2 | City Lights (1931; 115) | The Boy Friend (1926; 6607)
+ 3 | Zeoi³ Kyun⁴ (1978; 3997) | The Docks of New York (1928; 2431)
+ 4 | Mies vailla menneisyyttä (2002; 210) | As Good as It Gets (1997; 5540)
+ 5 | Le Repos du guerrier (1962; 6061) | Le notti bianche (1957; 5848)
+ 6 | Employee of the Month (2006; 2218) | Dekigokoro (1933; 3344)
+ 7 | Rejs (1970; 4229) | Angel-A (2005; 1828)
+ 8 | Punch-Drunk Love (2002; 4217) | La Ronde (1950; 2572)
+ 9 | A Patch of Blue (1965; 7534) | Barfi! (2012; 1014)
+10 | The Knack …and How to Get It (1965; 918) | Reuben, Reuben (1983; 724)
+
+【070】Joseon Myeongtamjeong: Gakshituku Ggotui Bimil (2011)，编号2032
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.9479 | 变化 -0.0521
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Choseonmyeongt-amjeong: Sarajin Nobyi Ddal (2015; 7770) | Choseonmyeongt-amjeong: Sarajin Nobyi Ddal (2015; 7770)
+ 2 | Gorky Park (1983; 4626) | Yeongnin (2014; 8666)
+ 3 | The Roundup: No Way Out (2023; 10367) | A Shot in the Dark (1964; 7538)
+ 4 | The Alphabet Murders (1965; 6697) | The Roundup: No Way Out (2023; 10367)
+ 5 | Charlie Chan's Murder Cruise (1940; 6165) | Peuiaip-i (2017; 8902)
+ 6 | Le Pacha (1968; 5093) | The Alphabet Murders (1965; 6697)
+ 7 | Táng Rén Jiē Tàn Àn (2015; 7237) | Der Wixxer (2004; 6533)
+ 8 | 探偵habarniiru (2011; 8582) | Murder by Decree (1979; 6900)
+ 9 | Homicide (1991; 6349) | Bat¹ Ji⁶ San⁶ Taam³ (2013; 1979)
+10 | The Trial (1962; 1602) | Komisario Palmun erehdys (1960; 6093)
+
+【071】Widaehan yusan (2003)，编号2337
+原6候选NDCG@5：MiniLM 0.9798 | Jina 0.9565 | 变化 -0.0234
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Fēn Shǒu Dà Shī (2014; 981) | Stuck on You (2003; 6613)
+ 2 | Laogong Zhi Aiqing (1922; 9126) | Orkestar bez ime (1982; 75)
+ 3 | I Not Stupid (2002; 39) | Mike and Dave Need Wedding Dates (2016; 8207)
+ 4 | 抓娃娃 (2024; 10684) | Festival in Cannes (2001; 6813)
+ 5 | Ā Zī Yǒu Nán (2004; 1774) | First a Girl (1935; 3016)
+ 6 | 97 Jiā Yǒu Xǐ Shì (1997; 7572) | Che bella giornata (2011; 2017)
+ 7 | Joy Ride (2023; 10235) | Dickie Roberts: Former Child Star (2003; 7774)
+ 8 | Dǔ Chéng Fēng Yún Ii (2015; 9131) | Egy pikoló világos (1955; 6398)
+ 9 | Děng Yī Gè Rén Kā Fēi (2014; 7691) | Fēn Shǒu Dà Shī (2014; 981)
+10 | Nosotros, los Nobles (2013; 8295) | Miquette (1940; 6221)
+
+【072】Sirano; yeonaejojakdo (2010)，编号2256
+原6候选NDCG@5：MiniLM 0.9413 | Jina 1.0000 | 变化 +0.0587
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Alfredo Alfredo (1972; 5051) | Fēn Shǒu Dà Shī (2014; 981)
+ 2 | Rock Around the Clock (1956; 5987) | Wedding Crashers (2005; 1266)
+ 3 | Run to You (2022; 9749) | Kau Neoi Bat Lei Saam Hing Dai (2013; 1920)
+ 4 | Boomerang (1992; 7671) | La Chance de ma vie (2011; 8108)
+ 5 | Totò, Peppino e la... malafemmina (1956; 5514) | That Touch of Mink (1962; 4674)
+ 6 | Through My Window: Across the Sea (2023; 10425) | Serendipity (2001; 7113)
+ 7 | Crush (2022; 10227) | Les Jeux de l'amour (1960; 2635)
+ 8 | Houseboat (1958; 5401) | Bride for Rent (2014; 7680)
+ 9 | Moonstruck (1987; 637) | About Fate (2022; 10158)
+10 | Préparez vos mouchoirs (1978; 506) | Good Luck Chuck (2007; 7912)
+
+【073】Dil Chahta Hai (2001)，编号25
+原6候选NDCG@5：MiniLM 0.9072 | Jina 0.9481 | 变化 +0.0409
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Moskva slezam ne verit (1980; 65) | Circle of Friends (1995; 7715)
+ 2 | Vincent, François, Paul… et les autres (1974; 3688) | Xiǎo Shí Dài : Cì Jīn Shí Dài (2014; 8869)
+ 3 | Notes on a Scandal (2006; 6733) | En kärlekshistoria (1970; 2875)
+ 4 | Carnal Knowledge (1971; 399) | Your Fault (2024; 10607)
+ 5 | Romeo and Juliet (1936; 730) | Zhì Wǒ Men Zhōng Jiāng Shì Qù De Qīng Chūn (2013; 9088)
+ 6 | Circle of Friends (1995; 7715) | Devdas (1955; 145)
+ 7 | Zhì Wǒ Men Zhōng Jiāng Shì Qù De Qīng Chūn (2013; 9088) | Chemical Hearts (2020; 9640)
+ 8 | 20th Century Girl (2022; 10217) | The Last Picture Show (1971; 577)
+ 9 | Brief Ecstasy (1937; 2779) | O Kadhal Kanmani (2015; 4617)
+10 | Maro Charitra (1978; 4502) | Fa Yeung Nin Wa (2000; 243)
+
+【074】Gol Maal (1979)，编号34
+原6候选NDCG@5：MiniLM 0.8518 | Jina 0.9659 | 变化 +0.1141
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Viva l'Italia (2012; 8919) | Thillu Mullu (2013; 4561)
+ 2 | Le Placard (2001; 6726) | Le Placard (2001; 6726)
+ 3 | Office Space (1999; 4189) | Office Space (1999; 4189)
+ 4 | 9 to 5 (1980; 7519) | Nothing but the Best (1964; 661)
+ 5 | Good Neighbor Sam (1964; 5915) | El mesero (2021; 9823)
+ 6 | An Ideal Husband (1947; 4801) | Good Neighbor Sam (1964; 5915)
+ 7 | I'm All Right Jack (1959; 1390) | Blondie's Holiday (1947; 5922)
+ 8 | The Cure (1917; 2529) | 9 to 5 (1980; 7519)
+ 9 | Schizopolis (1996; 4251) | Die Austernprinzessin (1919; 2997)
+10 | Calzonzin inspector (1974; 6817) | Wolfs (2024; 10257)
+
+【075】Mother India (1957)，编号66
+原6候选NDCG@5：MiniLM 0.7449 | Jina 0.9329 | 变化 +0.1881
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Curse (1925; 6212) | Shénnǚ (1934; 5637)
+ 2 | Adalat o Ekti Meye (1982; 4748) | Nihon no higeki (1953; 2813)
+ 3 | La casa del ángel (1957; 2729) | Stella Dallas (1925; 3026)
+ 4 | Shénnǚ (1934; 5637) | Rosetta (1999; 86)
+ 5 | Gejje Pooje (1969; 7601) | Gejje Pooje (1969; 7601)
+ 6 | Stark Love (1927; 4413) | This Boy's Life (1993; 8851)
+ 7 | Stella Dallas (1925; 3026) | Europe '51 (1952; 6244)
+ 8 | The Glass Menagerie (1950; 5651) | Jeanne Dielman, 23, quai du commerce, 1080 Bruxelles (1975; 1465)
+ 9 | The Glass Menagerie (1987; 5652) | Shyamchi Aai (1953; 4693)
+10 | At Midnight (1913; 2425) | At Midnight (1913; 2425)
+
+【076】Om Shanti Om (2007)，编号71
+原6候选NDCG@5：MiniLM 0.7739 | Jina 0.9125 | 变化 +0.1386
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Caught Stealing (2025; 10663) | Por Trás do Pano (1999; 5169)
+ 2 | Aadhavan (2009; 1755) | Birdman (2014; 327)
+ 3 | The Power and the Glory (1933; 4403) | El Aura (2005; 2201)
+ 4 | Un revenant (1946; 4802) | In a Violent Nature (2024; 10631)
+ 5 | Silent Night (2023; 10273) | O Drakos (1956; 6095)
+ 6 | Eye for an Eye (1996; 1193) | Je me souviens (2009; 6494)
+ 7 | In a Violent Nature (2024; 10631) | 13 (2010; 1820)
+ 8 | Targets (1968; 3601) | César (1936; 5877)
+ 9 | Adulthood (2008; 1764) | The Postcard Killings (2020; 9273)
+10 | Ukikusa monogatari (1934; 3030) | They Made Me a Fugitive (1947; 2885)
+
+【077】Rudraveena (1988)，编号87
+原6候选NDCG@5：MiniLM 0.9222 | Jina 0.9398 | 变化 +0.0176
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Unnal Mudiyum Thambi (1988; 5959) | Unnal Mudiyum Thambi (1988; 5959)
+ 2 | Thalapathi (1991; 4477) | Sindhu Bhairavi (1985; 4496)
+ 3 | Aaina (1977; 5116) | Purple Rain (1984; 1102)
+ 4 | Soshite父ninaru (2013; 8129) | Young Man with a Horn (1950; 5510)
+ 5 | Nagin (1954; 8261) | Ek Duuje Ke Liye (1981; 28)
+ 6 | Awara (2012; 7617) | Tous les matins du monde (1991; 2275)
+ 7 | Sindhu Bhairavi (1985; 4496) | Golden Boy (1939; 7048)
+ 8 | Purple Rain (1984; 1102) | Aaina (1977; 5116)
+ 9 | Bhalobasa Bhalobasa (2008; 7657) | August Rush (2007; 1863)
+10 | Dì Yī Cì (2012; 8012) | Bhalobasa Bhalobasa (2008; 7657)
+
+【078】Das Leben der Anderen (2006)，编号19
+原6候选NDCG@5：MiniLM 0.7079 | Jina 0.8397 | 变化 +0.1318
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Watch on the Rhine (1943; 842) | Salonique, nid d'espions (1937; 5880)
+ 2 | Unknown Origins (2020; 9261) | Topaz (1969; 817)
+ 3 | Conspirator (1949; 5568) | Watch on the Rhine (1943; 842)
+ 4 | Salonique, nid d'espions (1937; 5880) | Bridge of Spies (2015; 2300)
+ 5 | Prag (2006; 6640) | Escape from East Berlin (1962; 5538)
+ 6 | Foolish Wives (1922; 2605) | Teheran 43 (1981; 3817)
+ 7 | Gösta Berlings saga (1924; 2703) | The Tailor of Panama (2001; 5887)
+ 8 | The Debt (2010; 4654) | 5 Fingers (1952; 7251)
+ 9 | Mephisto (1981; 1662) | The Strange Love of Martha Ivers (1946; 3569)
+10 | Man on Fire (2004; 1988) | Mephisto (1981; 1662)
+
+【079】Good Bye Lenin! (2003)，编号37
+原6候选NDCG@5：MiniLM 0.9808 | Jina 0.9445 | 变化 -0.0363
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Hospital (1971; 3489) | Short Cuts (1993; 887)
+ 2 | A Day in the Death of Joe Egg (1972; 3602) | A Good Person (2023; 10094)
+ 3 | La mort de Mario Ricci (1983; 52) | A Day in the Death of Joe Egg (1972; 3602)
+ 4 | Friday the Thirteenth (1933; 3008) | Kolja (1996; 48)
+ 5 | Zerkalo (1975; 3822) | Le Péril jeune (1995; 4201)
+ 6 | Sputnik (2020; 9536) | Mères et filles (2009; 2531)
+ 7 | Dr. Strangelove (1964; 2232) | The Royal Tenenbaums (2001; 3478)
+ 8 | Utomlennye solntsem (1994; 3379) | Kingdom Come (2001; 6186)
+ 9 | White Nights (1985; 5304) | End of the Road (1970; 1485)
+10 | Moartea domnului Lăzărescu (2005; 1580) | Friday the Thirteenth (1933; 3008)
+
+【080】Das Boot (1981)，编号152
+原6候选NDCG@5：MiniLM 0.9250 | Jina 0.9250 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Battle of the River Plate (Pursuit of the Graf Spee) (1956; 5519) | The Battle of the River Plate (Pursuit of the Graf Spee) (1956; 5519)
+ 2 | Les Maudits (1947; 7140) | The Cruel Sea (1953; 7473)
+ 3 | Lifeboat (1944; 3782) | Lifeboat (1944; 3782)
+ 4 | Greyhound (2020; 9343) | Les Maudits (1947; 7140)
+ 5 | Master and Commander: The Far Side of the World (2003; 4213) | The Thin Red Line (1998; 808)
+ 6 | Unter dem Sand (2015; 6187) | Unter dem Sand (2015; 6187)
+ 7 | The Cruel Sea (1953; 7473) | Greyhound (2020; 9343)
+ 8 | Stalingrad (1993; 7868) | Stalingrad (1993; 7868)
+ 9 | The Sea Chase (1955; 7380) | Beneath Hill 60 (2010; 1916)
+10 | The Enemy Below (1957; 5588) | Tobruk (1967; 7298)
+
+【081】M (1931)，编号605
+原6候选NDCG@5：MiniLM 0.9659 | Jina 0.8699 | 变化 -0.0961
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | M (1951; 5147) | Dr. Mabuse, der Spieler (1922; 1532)
+ 2 | The Big Heat (1953; 365) | The Big Heat (1953; 365)
+ 3 | Sarinyi Ch-ueok (2003; 8194) | M (1951; 5147)
+ 4 | White Heat (1949; 846) | The Little Things (2021; 9562)
+ 5 | Strangers on a Train (1951; 127) | Sarinyi Ch-ueok (2003; 8194)
+ 6 | Sarinyiroe (2015; 8650) | To Catch a Killer (2023; 9574)
+ 7 | They Made Me a Fugitive (1947; 2885) | Nora Inu (1949; 2920)
+ 8 | Badlapur (2015; 4692) | Police Python 357 (1976; 5868)
+ 9 | Gangster Story (1959; 5191) | Broken City (2013; 1970)
+10 | Dahmer (2002; 6182) | The Boston Strangler (1968; 5534)
+
+【082】La vita è bella (1997)，编号53
+原6候选NDCG@5：MiniLM 0.8337 | Jina 0.8692 | 变化 +0.0356
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Le Vieil Homme et l'Enfant (1967; 3779) | Le Vieil Homme et l'Enfant (1967; 3779)
+ 2 | The Book Thief (2013; 2829) | Tokyo no kôrasu (1931; 3133)
+ 3 | Saving Grace (1986; 5543) | The Pawnbroker (1964; 1417)
+ 4 | Anora (2024; 10517) | The Book Thief (2013; 2829)
+ 5 | Sudba Cheloveka (1959; 3249) | To Be or Not to Be (1983; 2375)
+ 6 | The Apprenticeship of Duddy Kravitz (1974; 947) | Bon Voyage (2003; 6127)
+ 7 | Amarcord (1973; 1352) | Abbasso la ricchezza! (1946; 6238)
+ 8 | The Pianist (2002; 687) | Nous trois ou rien (2015; 7379)
+ 9 | Le Jouet (1976; 6722) | Barbershop (2002; 7634)
+10 | Ten Canoes (2006; 6286) | The Grand Budapest Hotel (2014; 3658)
+
+【083】Ladri di biciclette (1948)，编号158
+原6候选NDCG@5：MiniLM 0.8751 | Jina 0.8874 | 变化 +0.0124
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Sciuscià (1946; 2594) | Sciuscià (1946; 2594)
+ 2 | Carmen di Trastevere (1962; 5841) | Umberto D. (1952; 103)
+ 3 | Taste of Cherry (1997; 2609) | Il Posto (1961; 3209)
+ 4 | O Maior Amor do Mundo (2006; 5423) | Lamerica (1994; 574)
+ 5 | Une étrange affaire (1981; 6657) | I Magliari (1959; 5117)
+ 6 | Umberto D. (1952; 103) | Carmen di Trastevere (1962; 5841)
+ 7 | Feldobott kő (1969; 6399) | Le notti di Cabiria (1957; 2544)
+ 8 | Pickpocket (1959; 1690) | Miracolo a Milano (1951; 911)
+ 9 | Columbus (2017; 7262) | Chi lavora è perduto (1963; 6229)
+10 | Europe '51 (1952; 6244) | City of Hope (1991; 2693)
+
+【084】Umberto D. (1952)，编号103
+原6候选NDCG@5：MiniLM 0.9117 | Jina 0.9641 | 变化 +0.0524
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Ladri di biciclette (1948; 158) | Ladri di biciclette (1948; 158)
+ 2 | Passione d'amore (1981; 5859) | Miracolo a Milano (1951; 911)
+ 3 | Dare mo Shiranai (2004; 3841) | Sciuscià (1946; 2594)
+ 4 | Posti in piedi in paradiso (2012; 7526) | Wūyā Yŭ Máquè (1949; 9017)
+ 5 | Gion no shimai (1936; 2549) | Il Posto (1961; 3209)
+ 6 | Febbre di vivere (1953; 6246) | The Old Curiosity Shop (1934; 6825)
+ 7 | Caos calmo (2008; 1995) | Der letzte Mann (1924; 2472)
+ 8 | Aquarius (2016; 7265) | Halodhia Choraye Baodhan Khai (1987; 4719)
+ 9 | Il Posto (1961; 3209) | Odayil Ninnu (1965; 4886)
+10 | Sciuscià (1946; 2594) | Lamerica (1994; 574)
+
+【085】La Grande Illusion (1937)，编号230
+原6候选NDCG@5：MiniLM 0.8358 | Jina 0.9479 | 变化 +0.1121
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Un homme de trop (1967; 6504) | Mademoiselle Fifi (1944; 3799)
+ 2 | Vier von der Infanterie (1930; 2889) | Le Caporal épinglé (1962; 6501)
+ 3 | Stalingrad (1993; 7868) | Stalingrad (1993; 7868)
+ 4 | The Battle of Algiers (1966; 880) | The Colditz Story (1955; 7124)
+ 5 | March or Die (1977; 6562) | This Land Is Mine (1943; 5786)
+ 6 | All Quiet on the Western Front (1930; 266) | Camp de Thiaroye (1988; 3182)
+ 7 | This Land Is Mine (1943; 5786) | Vier von der Infanterie (1930; 2889)
+ 8 | Le Caporal épinglé (1962; 6501) | Unter dem Sand (2015; 6187)
+ 9 | Mademoiselle Fifi (1944; 3799) | Laissez-passer (2002; 6654)
+10 | Avoir vingt ans dans les Aurès (1972; 6417) | The Road to Glory (1936; 5390)
+
+【086】La Nuit américaine (1973)，编号430
+原6候选NDCG@5：MiniLM 1.0000 | Jina 0.9840 | 变化 -0.0160
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | CQ (2001; 3970) | Hold Me While I'm Naked (1966; 3508)
+ 2 | Hold Me While I'm Naked (1966; 3508) | CQ (2001; 3970)
+ 3 | Synecdoche New York (2008; 4291) | State and Main (2000; 6348)
+ 4 | Rental Family (2025; 10627) | Dangerous Game (1993; 7744)
+ 5 | Crimes and Misdemeanors (1989; 3124) | Por Trás do Pano (1999; 5169)
+ 6 | Malcolm & Marie (2021; 9898) | Living in Oblivion (1995; 4141)
+ 7 | Heart Attack (2015; 7948) | A Brighter Tomorrow (2023; 10316)
+ 8 | L'Argent de poche (1976; 7299) | Official Competition (2021; 9795)
+ 9 | The Square (2017; 7213) | The Bubble (2022; 10016)
+10 | Bo Burnham: Inside (2021; 10151) | Jay Kelly (2025; 10519)
+
+【087】La Belle et la Bête (1946)，编号437
+原6候选NDCG@5：MiniLM 0.8703 | Jina 0.7853 | 变化 -0.0850
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Beastly (2011; 1885) | Orphée (1950; 1678)
+ 2 | Orphée (1950; 1678) | Beastly (2011; 1885)
+ 3 | Splendor in the Grass (1961; 5645) | Twilight (2008; 1290)
+ 4 | The Enchanted Cottage (1945; 6891) | Blood & Chocolate (2007; 1942)
+ 5 | The Dragon Painter (1919; 4367) | City of Angels (1998; 1207)
+ 6 | Sud pralad (2004; 4836) | The Twilight Saga: New Moon (2009; 1716)
+ 7 | Gertrud (1964; 2655) | Splendor in the Grass (1961; 5645)
+ 8 | City of Angels (1998; 1207) | Only Lovers Left Alive (2013; 4829)
+ 9 | Beauty and the Beast (1991; 358) | A Whisker Away (2020; 9788)
+10 | A Beautiful Life (2008; 4568) | Moj laskovyj i nezhnyj zver' (1978; 3213)
+
+【088】Todo sobre mi madre (1999)，编号101
+原6候选NDCG@5：MiniLM 0.9099 | Jina 0.8114 | 变化 -0.0985
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Martín (hache) (1997; 4647) | Mujeres al borde de un ataque de nervios (1988; 853)
+ 2 | Mujeres al borde de un ataque de nervios (1988; 853) | ¡Átame! (1990; 5937)
+ 3 | Lo que le pasó a Santiago (1989; 6746) | L'Argent de poche (1976; 7299)
+ 4 | Gli innamorati (1955; 3052) | Bye Bye Morons (2020; 9737)
+ 5 | Jamón, jamón (1992; 5479) | César (1936; 5877)
+ 6 | Vale Abraão (1993; 1576) | The Room Next Door (2024; 10545)
+ 7 | El hijo de la novia (2001; 6387) | Truman (2015; 5477)
+ 8 | La prima Angélica (1974; 3522) | Postcards from the Edge (1990; 8385)
+ 9 | Le Péril jeune (1995; 4201) | Kolja (1996; 48)
+10 | Sexo, pudor y lágrimas (1999; 89) | Kinds of Kindness (2024; 10484)
+
+【089】Mujeres al borde de un ataque de nervios (1988)，编号853
+原6候选NDCG@5：MiniLM 0.8227 | Jina 0.8851 | 变化 +0.0624
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Todo sobre mi madre (1999; 101) | Todo sobre mi madre (1999; 101)
+ 2 | ¡Átame! (1990; 5937) | ¡Átame! (1990; 5937)
+ 3 | La dolce vita (1960; 908) | The Roses (2025; 10674)
+ 4 | The White Masai (2005; 2140) | A Good Person (2023; 10094)
+ 5 | Kao (2000; 2222) | Anni felici (2013; 1836)
+ 6 | Vale Abraão (1993; 1576) | Knave of Hearts (1954; 2400)
+ 7 | How to Be a Latin Lover (2017; 7985) | The Madwoman of Chaillot (1969; 5360)
+ 8 | Pieces of a Woman (2020; 9706) | Mères et filles (2009; 2531)
+ 9 | Waiting to Exhale (1995; 7045) | Abbasso la ricchezza! (1946; 6238)
+10 | Aide-toi, le ciel t'aidera (2008; 5336) | How to Be a Latin Lover (2017; 7985)
+
+【090】Central do Brasil (1998)，编号935
+原6候选NDCG@5：MiniLM 0.6952 | Jina 0.6952 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Jagten (2012; 5794) | O Primeiro Dia (1998; 5170)
+ 2 | Pieces of a Woman (2020; 9706) | Jagten (2012; 5794)
+ 3 | Vaaranam Aayiram (2008; 4996) | The Miracle Worker (1962; 626)
+ 4 | Wild in the Country (1961; 8943) | Hái Zǐ Wáng (1987; 7169)
+ 5 | Hái Zǐ Wáng (1987; 7169) | The Whale (2022; 10047)
+ 6 | Moonrise (1948; 3419) | Ghatashraddha (1977; 4710)
+ 7 | The Miracle Worker (1962; 626) | Aeja (2009; 9167)
+ 8 | Black Butterflies (2011; 1931) | Mandy (1952; 3716)
+ 9 | At Midnight (1913; 2425) | The Fallout (2021; 10074)
+10 | The Whale (2022; 10047) | Dangerous Minds (1995; 1179)
+
+【091】Cidade de Deus (2002)，编号1080
+原6候选NDCG@5：MiniLM 0.7503 | Jina 0.9156 | 变化 +0.1653
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Il bidone (1955; 3749) | Dead End (1937; 435)
+ 2 | Madame Satã (2002; 5420) | The Public Ennemy (1931; 182)
+ 3 | The Mack (1973; 4151) | Boyz n the Hood (1991; 380)
+ 4 | Entranced Earth (1967; 1542) | Angels with Dirty Faces (1938; 221)
+ 5 | Scarface (1983; 1560) | Xích lô (1995; 6209)
+ 6 | Boyz n the Hood (1991; 380) | Nikutai no mon (1964; 2658)
+ 7 | El pez que fuma (1977; 6393) | A Bronx Tale (1993; 6065)
+ 8 | Xích lô (1995; 6209) | Bound by Honor (1993; 3897)
+ 9 | Evil Under the Sun (1982; 6700) | Chandni Bar (2001; 5221)
+10 | Diarios de motocicleta (2004; 24) | Il bidone (1955; 3749)
+
+【092】Tropa de Elite (2007)，编号1081
+原6候选NDCG@5：MiniLM 0.6084 | Jina 0.8102 | 变化 +0.2017
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Down by Law (1986; 459) | Fort Apache: The Bronx (1981; 7869)
+ 2 | Carandiru (2003; 5335) | Scarface (1983; 1560)
+ 3 | The French Connection (1971; 312) | 2 Coelhos (2012; 1702)
+ 4 | S.W.A.T. (2003; 1249) | Colors (1988; 7728)
+ 5 | Johnny Cool (1963; 8050) | Training Day (2001; 1231)
+ 6 | Cidade de Deus (2002; 1080) | Rogue City (2020; 9802)
+ 7 | Scarface (1983; 1560) | RoboCop (2014; 6907)
+ 8 | 2 Coelhos (2012; 1702) | Cidade de Deus (2002; 1080)
+ 9 | The Mack (1973; 4151) | The Raid (2011; 5902)
+10 | Maang⁵ Lung⁵ Gwo³ Gong¹ (1972; 9129) | Marked for Death (1990; 1142)
+
+【093】A Separation (2011)，编号928
+原6候选NDCG@5：MiniLM 1.0000 | Jina 1.0000 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Thanmathra (2005; 4917) | This Boy's Life (1993; 8851)
+ 2 | 5 Flights Up (2014; 1720) | The Salesman (2016; 6189)
+ 3 | Mithunam (2012; 4559) | Minari (2021; 9607)
+ 4 | Todake no kyodai (1941; 3257) | A Dream of Kings (1969; 5704)
+ 5 | Tōkyō no yado (1935; 2666) | 5 Flights Up (2014; 1720)
+ 6 | Revolutionary Road (2008; 3075) | Un lugar en el mundo (1992; 6390)
+ 7 | Make Way for Tomorrow (1937; 609) | Die My Love (2025; 10487)
+ 8 | Stromboli (1950; 6241) | A Hero (2021; 9804)
+ 9 | Not Without My Daughter (1991; 8296) | The Nest (2020; 9407)
+10 | Another Year (2010; 3020) | Desadanam (1996; 4909)
+
+【094】Taxi (2015)，编号946
+原6候选NDCG@5：MiniLM 0.7859 | Jina 1.0000 | 变化 +0.2141
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Nous trois ou rien (2015; 7379) | Night on Earth (1992; 8277)
+ 2 | Barney's Version (2010; 1890) | La Nuit américaine (1973; 430)
+ 3 | Night on Earth (1992; 8277) | CQ (2001; 3970)
+ 4 | It Was Just an Accident (2025; 10702) | Sånger från andra våningen (2000; 1575)
+ 5 | Brick Lane (2007; 5891) | Friday the Thirteenth (1933; 3008)
+ 6 | Car Wash (1976; 3934) | Amar Akbar Anthony (2015; 7109)
+ 7 | Kotch (1971; 8100) | Dah (2002; 4821)
+ 8 | Rental Family (2025; 10627) | The Grand Budapest Hotel (2014; 3658)
+ 9 | Amar Akbar Anthony (2015; 7109) | Nous trois ou rien (2015; 7379)
+10 | Short Cuts (1993; 887) | 25 watts (2001; 3854)
+
+【095】Close-Up (1990)，编号4423
+原6候选NDCG@5：MiniLM 0.8688 | Jina 0.8688 | 变化 +0.0000
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Mask of Dimitrios (1944; 2936) | Shattered Image (1998; 3435)
+ 2 | Shattered Image (1998; 3435) | Catch Me If You Can (2002; 7696)
+ 3 | Crimes and Misdemeanors (1989; 3124) | La mala educación (2004; 6183)
+ 4 | The Iceman (2012; 6540) | The Life and Death of 9413: a Hollywood Extra (1928; 3308)
+ 5 | American Hustle (2013; 6011) | Le Dossier noir (1955; 5882)
+ 6 | Nikutai no mon (1964; 2658) | I Am Curious (Yellow) (1967; 3004)
+ 7 | Catch Me If You Can (2002; 7696) | The Fabelmans (2022; 10107)
+ 8 | 真夏no方程式 (2013; 8204) | The Man Who Wasn't There (2001; 614)
+ 9 | Ain (2015; 4924) | Bir Zamanlar Anadolu’da (2011; 4835)
+10 | Monsieur Verdoux (1947; 634) | Nikutai no mon (1964; 2658)
+
+【096】Stagecoach (1939)，编号773
+原6候选NDCG@5：MiniLM 0.9504 | Jina 1.0000 | 变化 +0.0496
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Wagon Master (1950; 3559) | Wagon Master (1950; 3559)
+ 2 | Stagecoach (1966; 4813) | Cheyenne Autumn (1964; 7711)
+ 3 | Cheyenne Autumn (1964; 7711) | Stagecoach (1966; 4813)
+ 4 | Comanche Station (1960; 3278) | Two Rode Together (1961; 5807)
+ 5 | Two Rode Together (1961; 5807) | The Covered Wagon (1923; 1051)
+ 6 | Prometheus (2012; 1705) | The Treasure of the Sierra Madre (1948; 118)
+ 7 | The Covered Wagon (1923; 1051) | The Tornado (1917; 2740)
+ 8 | Old Shatterhand (1964; 6317) | The Big Sky (1952; 366)
+ 9 | The Man Who Shot Liberty Valance (1962; 220) | Fort Apache (1948; 3422)
+10 | The Treasure of the Sierra Madre (1948; 118) | The Indian Fighter (1955; 7243)
+
+【097】Unforgiven (1992)，编号874
+原6候选NDCG@5：MiniLM 0.9947 | Jina 1.0000 | 变化 +0.0053
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Desperados Are in Town (1956; 6452) | The Outlaw Josey Wales (1976; 677)
+ 2 | Ride Lonesome (1959; 2859) | Ride Lonesome (1959; 2859)
+ 3 | The Outlaw Josey Wales (1976; 677) | In Old Arizona (1928; 5376)
+ 4 | El Dorado (1966; 1645) | Lone Texas Ranger (1945; 6440)
+ 5 | True Grit (1969; 826) | Cry Macho (2021; 9966)
+ 6 | The Big Punch (1921; 3229) | The Duel at Silver Creek (1952; 6436)
+ 7 | Best of the Badmen (1951; 7499) | The Cimarron Kid (1952; 6435)
+ 8 | Young Billy Young (1969; 5100) | The Desperados Are in Town (1956; 6452)
+ 9 | Day of the Outlaw (1959; 2971) | The Tin Star (1957; 3375)
+10 | 3:10 to Yuma (2007; 1717) | The Kid from Texas (1950; 6434)
+
+【098】Inside Job (2010)，编号3128
+原6候选NDCG@5：MiniLM 0.5907 | Jina 0.7285 | 变化 +0.1378
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Hearts of Darkness: A Filmmaker's Apocalypse (1991; 529) | Wall Street: Money Never Sleeps (2010; 8922)
+ 2 | Monsieur Verdoux (1947; 634) | Seaspiracy (2021; 10098)
+ 3 | Capitalism: A Love Story (2009; 1996) | Money Heist: The Phenomenon (2020; 9834)
+ 4 | Seaspiracy (2021; 10098) | Heroin(e) (2017; 8284)
+ 5 | Fahrenheit 9/11 (2004; 906) | We Feed the World (2005; 252)
+ 6 | Roger & Me (1989; 5176) | The Thin Blue Line (1988; 806)
+ 7 | An Inconvenient Truth (2006; 1813) | American Murder: The Family Next Door (2020; 9947)
+ 8 | We Feed the World (2005; 252) | The Song of Ceylon (1934; 2749)
+ 9 | The Thin Blue Line (1988; 806) | The Plow That Broke the Plains (1936; 3115)
+10 | The Tinder Swindler (2022; 10311) | Hearts of Darkness: A Filmmaker's Apocalypse (1991; 529)
+
+【099】The Social Dilemma (2020)，编号9754
+原6候选NDCG@5：MiniLM 0.6701 | Jina 0.3559 | 变化 -0.3141
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | Mythri (2015; 8334) | Nanook of the North (1922; 2755)
+ 2 | Happiness (1998; 523) | Mythri (2015; 8334)
+ 3 | The Hater (2020; 9521) | In The Beginning There Was Light (2010; 1802)
+ 4 | Mainstream (2021; 9433) | Bowling for Columbine (2002; 3352)
+ 5 | Follow Me (2020; 9577) | I Am Curious (Yellow) (1967; 3004)
+ 6 | Chatroom (2010; 2016) | The Song of Ceylon (1934; 2749)
+ 7 | The Social Network (2010; 3334) | David Attenborough: A Life on Our Planet (2020; 9776)
+ 8 | Money Heist: The Phenomenon (2020; 9834) | Nerves (1919; 3061)
+ 9 | Dah (2002; 4821) | The Life and Death of 9413: a Hollywood Extra (1928; 3308)
+10 | Sauve qui peut (la vie) (1980; 472) | Bioscope (2008; 4731)
+
+【100】The Sixth Sense (1999)，编号1213
+原6候选NDCG@5：MiniLM 0.6534 | Jina 0.7420 | 变化 +0.0886
+排名 | MiniLM电影（年份；编号） | Jina电影（年份；编号）
+ 1 | The Bourne Ultimatum (2007; 1283) | Unbreakable (2000; 4318)
+ 2 | Iggi (2010; 8233) | The Village (2004; 8833)
+ 3 | Edge of Darkness (2010; 6976) | The Forgotten (2004; 1257)
+ 4 | Unbreakable (2000; 4318) | The Ritual Killer (2023; 10230)
+ 5 | The Red House (1947; 3174) | Lady in the Water (2006; 2801)
+ 6 | Regression (2015; 8417) | Kiss the Girls (1997; 8093)
+ 7 | The Long Kiss Goodnight (1996; 6478) | Edge of Darkness (2010; 6976)
+ 8 | 12 Monkeys (1995; 3851) | Missing (1982; 957)
+ 9 | Sleeping Dogs (2024; 10408) | El secreto de sus ojos (2009; 4823)
+10 | Knock at the Cabin (2023; 9673) | Iggi (2010; 8233)
+

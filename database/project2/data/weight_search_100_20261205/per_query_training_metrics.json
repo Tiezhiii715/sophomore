@@ -1,0 +1,602 @@
+[
+  {
+    "movieid": 969,
+    "title": "Interstellar",
+    "baseline_ndcg_at_5": 0.8884862264047996,
+    "tuned_ndcg_at_5": 0.9306514554231109
+  },
+  {
+    "movieid": 1037,
+    "title": "Inception",
+    "baseline_ndcg_at_5": 0.5568545000993048,
+    "tuned_ndcg_at_5": 0.5785465666776379
+  },
+  {
+    "movieid": 10191,
+    "title": "流浪地球2",
+    "baseline_ndcg_at_5": 0.6055153704023091,
+    "tuned_ndcg_at_5": 0.6055153704023091
+  },
+  {
+    "movieid": 10414,
+    "title": "哪吒之魔童闹海",
+    "baseline_ndcg_at_5": 0.8756960701071288,
+    "tuned_ndcg_at_5": 0.8756960701071288
+  },
+  {
+    "movieid": 7514,
+    "title": "Coco",
+    "baseline_ndcg_at_5": 0.48484285932934496,
+    "tuned_ndcg_at_5": 0.43987659434362136
+  },
+  {
+    "movieid": 10642,
+    "title": "热辣滚烫",
+    "baseline_ndcg_at_5": 0.9754129984891173,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 1216,
+    "title": "The Matrix",
+    "baseline_ndcg_at_5": 0.8380129575602213,
+    "tuned_ndcg_at_5": 0.8380129575602213
+  },
+  {
+    "movieid": 1341,
+    "title": "The Martian",
+    "baseline_ndcg_at_5": 0.9798137418676376,
+    "tuned_ndcg_at_5": 0.9107964694528202
+  },
+  {
+    "movieid": 1325,
+    "title": "Gravity",
+    "baseline_ndcg_at_5": 0.8683105239946253,
+    "tuned_ndcg_at_5": 0.8683105239946253
+  },
+  {
+    "movieid": 962,
+    "title": "Avatar",
+    "baseline_ndcg_at_5": 0.4833959958058466,
+    "tuned_ndcg_at_5": 0.6778355452225653
+  },
+  {
+    "movieid": 1019,
+    "title": "Jurassic Park",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 1074,
+    "title": "Terminator 2: Judgment Day",
+    "baseline_ndcg_at_5": 0.9844954897537884,
+    "tuned_ndcg_at_5": 0.9844954897537884
+  },
+  {
+    "movieid": 351,
+    "title": "Back to the Future",
+    "baseline_ndcg_at_5": 0.9659238902765536,
+    "tuned_ndcg_at_5": 0.890411420727646
+  },
+  {
+    "movieid": 2745,
+    "title": "Things to Come",
+    "baseline_ndcg_at_5": 0.6868750679130504,
+    "tuned_ndcg_at_5": 0.7413510600414399
+  },
+  {
+    "movieid": 1430,
+    "title": "Sen to Chihiro no Kamikakushi",
+    "baseline_ndcg_at_5": 0.7844895642884259,
+    "tuned_ndcg_at_5": 0.8215929389056403
+  },
+  {
+    "movieid": 1495,
+    "title": "Tonari no Totoro",
+    "baseline_ndcg_at_5": 0.8343228640807433,
+    "tuned_ndcg_at_5": 0.8343228640807433
+  },
+  {
+    "movieid": 7984,
+    "title": "How to Train Your Dragon",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 982,
+    "title": "Kung Fu Panda 2",
+    "baseline_ndcg_at_5": 0.99273940647578,
+    "tuned_ndcg_at_5": 0.99273940647578
+  },
+  {
+    "movieid": 2243,
+    "title": "Inside Out",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 7807,
+    "title": "Up",
+    "baseline_ndcg_at_5": 0.46253062282921137,
+    "tuned_ndcg_at_5": 0.46253062282921137
+  },
+  {
+    "movieid": 1026,
+    "title": "Finding Nemo",
+    "baseline_ndcg_at_5": 0.8307820888596468,
+    "tuned_ndcg_at_5": 0.9879538239787089
+  },
+  {
+    "movieid": 1075,
+    "title": "Toy Story",
+    "baseline_ndcg_at_5": 0.9835230984902238,
+    "tuned_ndcg_at_5": 0.9899048708410192
+  },
+  {
+    "movieid": 1015,
+    "title": "Frozen",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 7659,
+    "title": "Big Hero 6",
+    "baseline_ndcg_at_5": 0.63979575041574,
+    "tuned_ndcg_at_5": 0.63979575041574
+  },
+  {
+    "movieid": 98,
+    "title": "The Godfather",
+    "baseline_ndcg_at_5": 0.9243517417861665,
+    "tuned_ndcg_at_5": 0.9243517417861665
+  },
+  {
+    "movieid": 5373,
+    "title": "Sherlock Holmes",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 2344,
+    "title": "The Truman Show",
+    "baseline_ndcg_at_5": 0.6294594810005499,
+    "tuned_ndcg_at_5": 0.6294594810005499
+  },
+  {
+    "movieid": 2563,
+    "title": "Memento",
+    "baseline_ndcg_at_5": 0.9659238902765536,
+    "tuned_ndcg_at_5": 0.9659238902765536
+  },
+  {
+    "movieid": 1309,
+    "title": "Shutter Island",
+    "baseline_ndcg_at_5": 0.9595620305869816,
+    "tuned_ndcg_at_5": 0.99273940647578
+  },
+  {
+    "movieid": 7696,
+    "title": "Catch Me If You Can",
+    "baseline_ndcg_at_5": 0.9935774939007994,
+    "tuned_ndcg_at_5": 0.9630988000371627
+  },
+  {
+    "movieid": 8305,
+    "title": "Ocean's Eleven",
+    "baseline_ndcg_at_5": 0.9590920655888326,
+    "tuned_ndcg_at_5": 0.9590920655888326
+  },
+  {
+    "movieid": 5184,
+    "title": "La La Land",
+    "baseline_ndcg_at_5": 0.9578347709816888,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 2119,
+    "title": "The Notebook",
+    "baseline_ndcg_at_5": 0.9098794036419109,
+    "tuned_ndcg_at_5": 0.9098794036419109
+  },
+  {
+    "movieid": 729,
+    "title": "Roman Holiday",
+    "baseline_ndcg_at_5": 0.6327535954699907,
+    "tuned_ndcg_at_5": 0.6327535954699907
+  },
+  {
+    "movieid": 1492,
+    "title": "Pride & Prejudice",
+    "baseline_ndcg_at_5": 0.9939948506250893,
+    "tuned_ndcg_at_5": 0.9939948506250893
+  },
+  {
+    "movieid": 1826,
+    "title": "About Time",
+    "baseline_ndcg_at_5": 0.6484718414168806,
+    "tuned_ndcg_at_5": 0.6719272411967535
+  },
+  {
+    "movieid": 8789,
+    "title": "The Pursuit of Happyness",
+    "baseline_ndcg_at_5": 0.7131462888755356,
+    "tuned_ndcg_at_5": 0.7131462888755356
+  },
+  {
+    "movieid": 207,
+    "title": "Forrest Gump",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 301,
+    "title": "Rain Man",
+    "baseline_ndcg_at_5": 0.706179590482699,
+    "tuned_ndcg_at_5": 0.706179590482699
+  },
+  {
+    "movieid": 6003,
+    "title": "Good Will Hunting",
+    "baseline_ndcg_at_5": 0.9879538239787089,
+    "tuned_ndcg_at_5": 0.9879538239787089
+  },
+  {
+    "movieid": 316,
+    "title": "The King's Speech",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 0.6647467502342808
+  },
+  {
+    "movieid": 264,
+    "title": "A Beautiful Mind",
+    "baseline_ndcg_at_5": 0.3218954352351438,
+    "tuned_ndcg_at_5": 0.43059760151999166
+  },
+  {
+    "movieid": 741,
+    "title": "Saving Private Ryan",
+    "baseline_ndcg_at_5": 0.8627755259802692,
+    "tuned_ndcg_at_5": 0.8627755259802692
+  },
+  {
+    "movieid": 7267,
+    "title": "Dunkirk",
+    "baseline_ndcg_at_5": 0.8848529619912747,
+    "tuned_ndcg_at_5": 0.8848529619912747
+  },
+  {
+    "movieid": 88,
+    "title": "Schindler's List",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 870,
+    "title": "Rocky",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 292,
+    "title": "Million Dollar Baby",
+    "baseline_ndcg_at_5": 0.7774223293252975,
+    "tuned_ndcg_at_5": 0.7774223293252975
+  },
+  {
+    "movieid": 546,
+    "title": "The Hustler",
+    "baseline_ndcg_at_5": 0.9244875304510924,
+    "tuned_ndcg_at_5": 0.9244875304510924
+  },
+  {
+    "movieid": 167,
+    "title": "The Sound of Music",
+    "baseline_ndcg_at_5": 0.7068216109218513,
+    "tuned_ndcg_at_5": 0.7068216109218513
+  },
+  {
+    "movieid": 113,
+    "title": "Singin' in the Rain",
+    "baseline_ndcg_at_5": 0.9439555133653573,
+    "tuned_ndcg_at_5": 0.9439555133653573
+  },
+  {
+    "movieid": 9,
+    "title": "Banshun",
+    "baseline_ndcg_at_5": 0.5972924695123232,
+    "tuned_ndcg_at_5": 0.7938848946677248
+  },
+  {
+    "movieid": 64,
+    "title": "Mononoke-hime",
+    "baseline_ndcg_at_5": 0.9891413446337513,
+    "tuned_ndcg_at_5": 0.9891413446337513
+  },
+  {
+    "movieid": 85,
+    "title": "Rashômon",
+    "baseline_ndcg_at_5": 0.7926063426251276,
+    "tuned_ndcg_at_5": 0.7926063426251276
+  },
+  {
+    "movieid": 96,
+    "title": "Tampopo",
+    "baseline_ndcg_at_5": 0.7655022006375938,
+    "tuned_ndcg_at_5": 0.754643545271345
+  },
+  {
+    "movieid": 102,
+    "title": "Ugetsu monogatari",
+    "baseline_ndcg_at_5": 0.9322978750325865,
+    "tuned_ndcg_at_5": 0.9686152031181796
+  },
+  {
+    "movieid": 165,
+    "title": "Shichinin no Samurai",
+    "baseline_ndcg_at_5": 0.6310429627893981,
+    "tuned_ndcg_at_5": 0.808089222910768
+  },
+  {
+    "movieid": 259,
+    "title": "Kikujirō no Natsu",
+    "baseline_ndcg_at_5": 0.8282809531097817,
+    "tuned_ndcg_at_5": 0.8282809531097817
+  },
+  {
+    "movieid": 563,
+    "title": "Kagemusha",
+    "baseline_ndcg_at_5": 0.8227149188007639,
+    "tuned_ndcg_at_5": 0.8850729764703047
+  },
+  {
+    "movieid": 712,
+    "title": "Dà Hóng Dēnglong Gāogāo Guà",
+    "baseline_ndcg_at_5": 0.8587958337793852,
+    "tuned_ndcg_at_5": 0.8941993951642352
+  },
+  {
+    "movieid": 963,
+    "title": "Rén Zài Jiǒng Tú Zhī Tài Jiŏng",
+    "baseline_ndcg_at_5": 0.7122630665145961,
+    "tuned_ndcg_at_5": 0.8854598815714874
+  },
+  {
+    "movieid": 967,
+    "title": "Zhì Qǔ Wēi Hǔ Shān",
+    "baseline_ndcg_at_5": 0.6697172047679031,
+    "tuned_ndcg_at_5": 0.5996408271344257
+  },
+  {
+    "movieid": 978,
+    "title": "Láng Tú Téng",
+    "baseline_ndcg_at_5": 0.7397374638389677,
+    "tuned_ndcg_at_5": 0.7397374638389677
+  },
+  {
+    "movieid": 980,
+    "title": "Ràng Zǐ Dàn Fēi",
+    "baseline_ndcg_at_5": 0.9504088699980561,
+    "tuned_ndcg_at_5": 0.9264617029908001
+  },
+  {
+    "movieid": 983,
+    "title": "Dí Rén Jié Zhī Shén Dū Lóng Wáng",
+    "baseline_ndcg_at_5": 0.960774349394407,
+    "tuned_ndcg_at_5": 0.960774349394407
+  },
+  {
+    "movieid": 10687,
+    "title": "浪浪山小妖怪",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 10641,
+    "title": "飞驰人生2",
+    "baseline_ndcg_at_5": 0.8724997542842517,
+    "tuned_ndcg_at_5": 0.6487511665549138
+  },
+  {
+    "movieid": 10670,
+    "title": "好东西",
+    "baseline_ndcg_at_5": 0.8828159614250647,
+    "tuned_ndcg_at_5": 0.8828159614250647
+  },
+  {
+    "movieid": 10684,
+    "title": "抓娃娃",
+    "baseline_ndcg_at_5": 0.8776614788035696,
+    "tuned_ndcg_at_5": 0.8776614788035696
+  },
+  {
+    "movieid": 106,
+    "title": "Yeopgijeogin geunyeo",
+    "baseline_ndcg_at_5": 0.6855052752796292,
+    "tuned_ndcg_at_5": 0.9884819477308039
+  },
+  {
+    "movieid": 2032,
+    "title": "Joseon Myeongtamjeong: Gakshituku Ggotui Bimil",
+    "baseline_ndcg_at_5": 0.9659238902765536,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 2337,
+    "title": "Widaehan yusan",
+    "baseline_ndcg_at_5": 0.9798137418676376,
+    "tuned_ndcg_at_5": 0.9798137418676376
+  },
+  {
+    "movieid": 2256,
+    "title": "Sirano; yeonaejojakdo",
+    "baseline_ndcg_at_5": 0.9413045508496032,
+    "tuned_ndcg_at_5": 0.9413045508496032
+  },
+  {
+    "movieid": 25,
+    "title": "Dil Chahta Hai",
+    "baseline_ndcg_at_5": 0.9071889119489127,
+    "tuned_ndcg_at_5": 0.9071889119489127
+  },
+  {
+    "movieid": 34,
+    "title": "Gol Maal",
+    "baseline_ndcg_at_5": 0.851826437108253,
+    "tuned_ndcg_at_5": 0.851826437108253
+  },
+  {
+    "movieid": 66,
+    "title": "Mother India",
+    "baseline_ndcg_at_5": 0.744865901816983,
+    "tuned_ndcg_at_5": 0.744865901816983
+  },
+  {
+    "movieid": 71,
+    "title": "Om Shanti Om",
+    "baseline_ndcg_at_5": 0.7738931964842559,
+    "tuned_ndcg_at_5": 0.7738931964842559
+  },
+  {
+    "movieid": 87,
+    "title": "Rudraveena",
+    "baseline_ndcg_at_5": 0.8072239594865238,
+    "tuned_ndcg_at_5": 0.9221509830162191
+  },
+  {
+    "movieid": 19,
+    "title": "Das Leben der Anderen",
+    "baseline_ndcg_at_5": 0.7078883128159498,
+    "tuned_ndcg_at_5": 0.7078883128159498
+  },
+  {
+    "movieid": 37,
+    "title": "Good Bye Lenin!",
+    "baseline_ndcg_at_5": 0.980771046184723,
+    "tuned_ndcg_at_5": 0.980771046184723
+  },
+  {
+    "movieid": 152,
+    "title": "Das Boot",
+    "baseline_ndcg_at_5": 0.9250256699929476,
+    "tuned_ndcg_at_5": 0.9250256699929476
+  },
+  {
+    "movieid": 605,
+    "title": "M",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 0.9659238902765536
+  },
+  {
+    "movieid": 53,
+    "title": "La vita è bella",
+    "baseline_ndcg_at_5": 0.8409449237134675,
+    "tuned_ndcg_at_5": 0.8336828077815833
+  },
+  {
+    "movieid": 158,
+    "title": "Ladri di biciclette",
+    "baseline_ndcg_at_5": 0.5827237106495737,
+    "tuned_ndcg_at_5": 0.8750698853692561
+  },
+  {
+    "movieid": 103,
+    "title": "Umberto D.",
+    "baseline_ndcg_at_5": 0.7479421265260928,
+    "tuned_ndcg_at_5": 0.9116730277265138
+  },
+  {
+    "movieid": 230,
+    "title": "La Grande Illusion",
+    "baseline_ndcg_at_5": 0.8357926221960373,
+    "tuned_ndcg_at_5": 0.8357926221960373
+  },
+  {
+    "movieid": 430,
+    "title": "La Nuit américaine",
+    "baseline_ndcg_at_5": 1.0,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 437,
+    "title": "La Belle et la Bête",
+    "baseline_ndcg_at_5": 0.8812331830579031,
+    "tuned_ndcg_at_5": 0.8702522281569791
+  },
+  {
+    "movieid": 101,
+    "title": "Todo sobre mi madre",
+    "baseline_ndcg_at_5": 0.8767234626273532,
+    "tuned_ndcg_at_5": 0.9099008385161517
+  },
+  {
+    "movieid": 853,
+    "title": "Mujeres al borde de un ataque de nervios",
+    "baseline_ndcg_at_5": 0.8227149188007639,
+    "tuned_ndcg_at_5": 0.8227149188007639
+  },
+  {
+    "movieid": 935,
+    "title": "Central do Brasil",
+    "baseline_ndcg_at_5": 0.6952465876170592,
+    "tuned_ndcg_at_5": 0.6952465876170592
+  },
+  {
+    "movieid": 1080,
+    "title": "Cidade de Deus",
+    "baseline_ndcg_at_5": 0.6496168674808785,
+    "tuned_ndcg_at_5": 0.7503001602127553
+  },
+  {
+    "movieid": 1081,
+    "title": "Tropa de Elite",
+    "baseline_ndcg_at_5": 0.6084417613470554,
+    "tuned_ndcg_at_5": 0.6084417613470554
+  },
+  {
+    "movieid": 928,
+    "title": "A Separation",
+    "baseline_ndcg_at_5": 0.9659238902765536,
+    "tuned_ndcg_at_5": 1.0
+  },
+  {
+    "movieid": 946,
+    "title": "Taxi",
+    "baseline_ndcg_at_5": 0.6719272411967535,
+    "tuned_ndcg_at_5": 0.7858663548220763
+  },
+  {
+    "movieid": 4423,
+    "title": "Close-Up",
+    "baseline_ndcg_at_5": 0.8687949224876582,
+    "tuned_ndcg_at_5": 0.8687949224876582
+  },
+  {
+    "movieid": 773,
+    "title": "Stagecoach",
+    "baseline_ndcg_at_5": 0.9504088699980561,
+    "tuned_ndcg_at_5": 0.9504088699980561
+  },
+  {
+    "movieid": 874,
+    "title": "Unforgiven",
+    "baseline_ndcg_at_5": 0.9947185635479169,
+    "tuned_ndcg_at_5": 0.9947185635479169
+  },
+  {
+    "movieid": 3128,
+    "title": "Inside Job",
+    "baseline_ndcg_at_5": 0.6282077587484681,
+    "tuned_ndcg_at_5": 0.5907159530790977
+  },
+  {
+    "movieid": 9754,
+    "title": "The Social Dilemma",
+    "baseline_ndcg_at_5": 0.6700560111673489,
+    "tuned_ndcg_at_5": 0.6700560111673489
+  },
+  {
+    "movieid": 1213,
+    "title": "The Sixth Sense",
+    "baseline_ndcg_at_5": 0.6670168848332021,
+    "tuned_ndcg_at_5": 0.6533703411398151
+  }
+]

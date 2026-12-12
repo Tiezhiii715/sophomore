@@ -1,0 +1,269 @@
+{
+  "method": "ORDER BY random() LIMIT 25 over all current public.movies; no popularity, country or genre filtering.",
+  "movies": [
+    {
+      "title": "Stomp the Yard: Homecoming",
+      "aliases": null,
+      "country": "us",
+      "movieid": 1288,
+      "tmdb_id": "33473",
+      "sample_no": 1,
+      "description": "Chance Harris looks to find a balance between his school, work, relationships and opportunity to perform at the nationally televised step competition during homecoming weekend at Truth University.",
+      "year_released": 2010
+    },
+    {
+      "title": "Cado dalle nubi",
+      "aliases": null,
+      "country": "it",
+      "movieid": 7690,
+      "tmdb_id": "35554",
+      "sample_no": 2,
+      "description": "An aspiring singer from southern Italy who's just been dumped moves north to Milan, where he falls in love and enters a TV singing competition show.",
+      "year_released": 2009
+    },
+    {
+      "title": "The Quiet American",
+      "aliases": null,
+      "country": "us",
+      "movieid": 4643,
+      "tmdb_id": "8198",
+      "sample_no": 3,
+      "description": "Cynical British journalist Fowler falls in love with a young Vietnamese woman but is dismayed when a naïve U.S. official also begins vying for her attention. In retaliation, Fowler informs the communists that the American is selling arms to their enemy.",
+      "year_released": 2002
+    },
+    {
+      "title": "The Ten",
+      "aliases": null,
+      "country": "us",
+      "movieid": 2841,
+      "tmdb_id": "13173",
+      "sample_no": 4,
+      "description": "Ten stories, each inspired by one of the ten commandments.",
+      "year_released": 2007
+    },
+    {
+      "title": "The Ghost Writer",
+      "aliases": null,
+      "country": "de",
+      "movieid": 8677,
+      "tmdb_id": "11439",
+      "sample_no": 5,
+      "description": "A writer stumbles upon a long-hidden secret when he agrees to help former British Prime Minister Adam Lang complete his memoirs on a remote island after the politician's assistant drowns in a mysterious accident.",
+      "year_released": 2010
+    },
+    {
+      "title": "The Memory of Justice",
+      "aliases": null,
+      "country": "us",
+      "movieid": 623,
+      "tmdb_id": "87041",
+      "sample_no": 6,
+      "description": "This exceptional, disturbing, and thought-provoking two-part documentary compares the atrocities committed by the Nazis as revealed during the Nuremberg trials to those committed by the French in Algeria and those done by the Americans in Vietnam. The four-hour epic questions the right of any country to pass self-righteous moral judgements upon the actions of another country.",
+      "year_released": 1976
+    },
+    {
+      "title": "The Heartbreak Kid",
+      "aliases": null,
+      "country": "us",
+      "movieid": 528,
+      "tmdb_id": "40687",
+      "sample_no": 7,
+      "description": "Three days into his Miami honeymoon with needy and unsophisticated Lila, Lenny meets tall, blonde Kelly. This confirms his fear that he has made a serious mistake and he decides he wants to be with Kelly instead.",
+      "year_released": 1972
+    },
+    {
+      "title": "The Catholic School",
+      "aliases": [
+        "La scuola cattolica"
+      ],
+      "country": "it",
+      "movieid": 9958,
+      "tmdb_id": "747687",
+      "sample_no": 8,
+      "description": "Three well-off young men—former students at Rome’s prestigious all-boys Catholic high school San Leone Magno—brutally tortured, raped, and murdered two young women in 1975. The event, which came to be known as the Circeo massacre, shocked and captivated the country, exposing the violence and dark underbelly of the upper middle class at a moment when the traditional structures of family and religion were seen as under threat.",
+      "year_released": 2021
+    },
+    {
+      "title": "American Psycho",
+      "aliases": null,
+      "country": "us",
+      "movieid": 5751,
+      "tmdb_id": "1359",
+      "sample_no": 9,
+      "description": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
+      "year_released": 2000
+    },
+    {
+      "title": "Sleuth",
+      "aliases": null,
+      "country": "gb",
+      "movieid": 492,
+      "tmdb_id": "993",
+      "sample_no": 10,
+      "description": "A man who loves games and theatre invites his wife's lover to meet, setting up a battle of wits with potentially deadly results.",
+      "year_released": 1972
+    },
+    {
+      "title": "The King and I",
+      "aliases": null,
+      "country": "us",
+      "movieid": 566,
+      "tmdb_id": "16520",
+      "sample_no": 11,
+      "description": "Widowed Welsh mother Anna Leonowens becomes a governess and English tutor to the wives and many children of the stubborn King Mongkut of Siam. Anna and the King have a clash of personalities as she works to teach the royal family about the English language, customs and etiquette, and rushes to prepare a party for a group of European diplomats who must change their opinions about the King.",
+      "year_released": 1956
+    },
+    {
+      "title": "Crank: High Voltage",
+      "aliases": null,
+      "country": "us",
+      "movieid": 2070,
+      "tmdb_id": "15092",
+      "sample_no": 12,
+      "description": "Chelios faces a Chinese mobster who has stolen his nearly indestructible heart and replaced it with a battery-powered ticker that requires regular jolts of electricity to keep working.",
+      "year_released": 2009
+    },
+    {
+      "title": "Madame Bovary",
+      "aliases": null,
+      "country": "ar",
+      "movieid": 5495,
+      "tmdb_id": "491588",
+      "sample_no": 13,
+      "description": "Paris, 1857. While on trial for moral outrage, French writer G. Flaubert tells the court and the audience the true story of the heroine of his novel Madame Bovary, a sensitive but capricious woman whose desperate efforts to overcome the bourgeois conventions of a dull, provincial life led her family first to ruin and disrepute and finally to the abyss of tragedy.",
+      "year_released": 1947
+    },
+    {
+      "title": "Two Smart People",
+      "aliases": null,
+      "country": "us",
+      "movieid": 5924,
+      "tmdb_id": "87939",
+      "sample_no": 14,
+      "description": "Con woman Ricki Woodner and detective Bob Simms follow a prison-bound swindler Ace Connors  on his five-day gourmet binge.",
+      "year_released": 1946
+    },
+    {
+      "title": "The Snapper",
+      "aliases": null,
+      "country": "us",
+      "movieid": 7121,
+      "tmdb_id": "12664",
+      "sample_no": 15,
+      "description": "Sharon Curley is a 20-year-old living with her parents and many brothers and sisters in Dublin. When she gets pregnant and refuses to name the father, she becomes the talk of the town.",
+      "year_released": 1993
+    },
+    {
+      "title": "Sleep My Love",
+      "aliases": null,
+      "country": "us",
+      "movieid": 5111,
+      "tmdb_id": "74525",
+      "sample_no": 16,
+      "description": "A woman wakes up in the middle of the night on board a train, but she can't remember how she got there. Danger and suspense ensue.",
+      "year_released": 1948
+    },
+    {
+      "title": "Unstoppable",
+      "aliases": null,
+      "country": "us",
+      "movieid": 8900,
+      "tmdb_id": "44048",
+      "sample_no": 17,
+      "description": "When a massive, unmanned locomotive roars out of control, the threat is more ominous than just a derailment. The train is laden with toxic chemicals, and an accident would decimate human life and cause an environmental disaster. The only hope of bringing the train to a safe stop is in the hands of veteran engineer Frank Barnes, and young conductor Will Colson, who must risk their lives to save those in the runaway's path. Inspired by true events.",
+      "year_released": 2010
+    },
+    {
+      "title": "Baby Mama",
+      "aliases": null,
+      "country": "us",
+      "movieid": 1874,
+      "tmdb_id": "8780",
+      "sample_no": 18,
+      "description": "A successful, single businesswoman who dreams of having a baby discovers she is infertile and hires a working class woman to be her unlikely surrogate.",
+      "year_released": 2008
+    },
+    {
+      "title": "The Conquest of Everest",
+      "aliases": null,
+      "country": "gb",
+      "movieid": 413,
+      "tmdb_id": "75901",
+      "sample_no": 19,
+      "description": "A documentary of the first successful expedition to the summit of Mount Everest. New Zealand's Edmund Hillary and Sherpa Tenzing Norgay climb Mount Everest in 1953.",
+      "year_released": 1953
+    },
+    {
+      "title": "Don 2",
+      "aliases": [
+        "डॉन २"
+      ],
+      "country": "in",
+      "movieid": 1005,
+      "tmdb_id": "41109",
+      "sample_no": 20,
+      "description": "Having conquered the Asian underworld, crime boss Don sets in motion a plan that will give him dominion over Europe.",
+      "year_released": 2011
+    },
+    {
+      "title": "Crazy Heart",
+      "aliases": null,
+      "country": "us",
+      "movieid": 2072,
+      "tmdb_id": "25196",
+      "sample_no": 21,
+      "description": "When reporter Jean Craddock interviews Bad Blake—an alcoholic, seen-better-days country music legend—they connect, and the hard-living crooner sees a possible saving grace in a life with Jean and her young son.",
+      "year_released": 2009
+    },
+    {
+      "title": "Resident Evil: Death Island",
+      "aliases": [
+        "バイオハザード：デスアイランド"
+      ],
+      "country": "jp",
+      "movieid": 10536,
+      "tmdb_id": "1083862",
+      "sample_no": 22,
+      "description": "In San Francisco, Jill Valentine is dealing with a zombie outbreak and a new T-Virus, Leon Kennedy is on the trail of a kidnapped DARPA scientist, and Claire Redfield is investigating a monstrous fish that is killing whales in the bay. Joined by Chris Redfield and Rebecca Chambers, they discover the trail of clues from their separate cases all converge on the same location, Alcatraz Island, where a new evil has taken residence and awaits their arrival.",
+      "year_released": 2023
+    },
+    {
+      "title": "Mù Mǎ Rén",
+      "aliases": [
+        "The Herdsman",
+        "牧马人"
+      ],
+      "country": "cn",
+      "movieid": 7177,
+      "tmdb_id": "255973",
+      "sample_no": 23,
+      "description": "In 1980, Xu Jingshan, a wealthy Chinese-American businessman returns to China to find his son, Xu Lingjun, whom he had abandoned over 30 years earlier. Labeled a rightist because of his capitalist father, Lingjun has been forced to live as a humble herdsman on the grasslands. His bitter life has been transformed by a happy marriage to the wise and beautiful Xiuzhi, and more recently by his rehabilitation by the Party. When he goes to Beijing for their reunion, he discovers his father wants him to work for his chemical company in San Francisco. Lingjun tells the story of his life to his father, as he ponders his future.",
+      "year_released": 1982
+    },
+    {
+      "title": "Komt een vrouw bij de dokter",
+      "aliases": [
+        "Stricken"
+      ],
+      "country": "nl",
+      "movieid": 8099,
+      "tmdb_id": "36784",
+      "sample_no": 24,
+      "description": "Handsome Dutchman Stijn is the star of an advertising agency with his buddy Frenk and a hot womanizer. The boys start their own agency and Stijn marries colleague Carmen, who accepts his incurable greed for truly meaningless one-night-stands. Even fatherhood and a move to the boring country go well, until Carmen gets breast cancer. Now their lives are turned upside-down, maybe wrecked",
+      "year_released": 2009
+    },
+    {
+      "title": "Cherry Falls",
+      "aliases": null,
+      "country": "us",
+      "movieid": 2979,
+      "tmdb_id": "12619",
+      "sample_no": 25,
+      "description": "When students in the small town of Cherry Falls learn a serial killer is targeting virgins, they realize their only chance of survival is to throw a “Pop Your Cherry” party.",
+      "year_released": 2000
+    }
+  ],
+  "database": "project2",
+  "drawn_at": "2026-12-05T07:44:33.366464+00:00",
+  "catalog_movies": 9951
+}

@@ -1,0 +1,117 @@
+{
+  "selection": "Curated familiar classics and popular films after user found uniform random draw mostly unseen; not a random sample.",
+  "movies": [
+    {
+      "sample_no": 1,
+      "movieid": 99,
+      "title": "The Shawshank Redemption",
+      "chinese_title": "肖申克的救赎",
+      "year": 1994
+    },
+    {
+      "sample_no": 2,
+      "movieid": 100,
+      "title": "Titanic",
+      "chinese_title": "泰坦尼克号",
+      "year": 1997
+    },
+    {
+      "sample_no": 3,
+      "movieid": 1037,
+      "title": "Inception",
+      "chinese_title": "盗梦空间",
+      "year": 2010
+    },
+    {
+      "sample_no": 4,
+      "movieid": 969,
+      "title": "Interstellar",
+      "chinese_title": "星际穿越",
+      "year": 2014
+    },
+    {
+      "sample_no": 5,
+      "movieid": 2344,
+      "title": "The Truman Show",
+      "chinese_title": "楚门的世界",
+      "year": 1998
+    },
+    {
+      "sample_no": 6,
+      "movieid": 2921,
+      "title": "Léon: The Professional",
+      "chinese_title": "这个杀手不太冷",
+      "year": 1994
+    },
+    {
+      "sample_no": 7,
+      "movieid": 1430,
+      "title": "Sen to Chihiro no Kamikakushi",
+      "chinese_title": "千与千寻",
+      "year": 2001
+    },
+    {
+      "sample_no": 8,
+      "movieid": 1495,
+      "title": "Tonari no Totoro",
+      "chinese_title": "龙猫",
+      "year": 1988
+    },
+    {
+      "sample_no": 9,
+      "movieid": 7514,
+      "title": "Coco",
+      "chinese_title": "寻梦环游记",
+      "year": 2017
+    },
+    {
+      "sample_no": 10,
+      "movieid": 1294,
+      "title": "WALL-E",
+      "chinese_title": "机器人总动员",
+      "year": 2008
+    },
+    {
+      "sample_no": 11,
+      "movieid": 962,
+      "title": "Avatar",
+      "chinese_title": "阿凡达",
+      "year": 2009
+    },
+    {
+      "sample_no": 12,
+      "movieid": 1216,
+      "title": "The Matrix",
+      "chinese_title": "黑客帝国",
+      "year": 1999
+    },
+    {
+      "sample_no": 13,
+      "movieid": 4120,
+      "title": "Gung¹ Fu¹",
+      "chinese_title": "功夫",
+      "year": 2004
+    },
+    {
+      "sample_no": 14,
+      "movieid": 9011,
+      "title": "Bàwáng Bié Jí",
+      "chinese_title": "霸王别姬",
+      "year": 1993
+    },
+    {
+      "sample_no": 15,
+      "movieid": 980,
+      "title": "Ràng Zǐ Dàn Fēi",
+      "chinese_title": "让子弹飞",
+      "year": 2010
+    },
+    {
+      "sample_no": 16,
+      "movieid": 10191,
+      "title": "流浪地球2",
+      "chinese_title": "流浪地球2",
+      "year": 2023
+    }
+  ]
+}

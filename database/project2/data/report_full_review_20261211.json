@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-11",
+  "scope": "Report review only; no live database changes or new API requests.",
+  "catalog_movies": 9971,
+  "base_catalog_movies": 9951,
+  "later_additions": 20,
+  "current_recent_chinese_movies": 30,
+  "base_recent_chinese_movies": 28,
+  "task4_archived_catalog_replay": [
+    {
+      "question": 1,
+      "rows": 1,
+      "matches": true
+    },
+    {
+      "question": 3,
+      "rows": 10,
+      "matches": true
+    },
+    {
+      "question": 4,
+      "rows": 10,
+      "matches": true
+    },
+    {
+      "question": 5,
+      "rows": 5,
+      "matches": true
+    },
+    {
+      "question": 6,
+      "rows": 10,
+      "matches": true
+    },
+    {
+      "question": 7,
+      "rows": 10,
+      "matches": true
+    },
+    {
+      "question": 8,
+      "rows": 1,
+      "matches": true
+    },
+    {
+      "question": 9,
+      "rows": 11,
+      "matches": true
+    },
+    {
+      "question": 10,
+      "rows": 19,
+      "matches": true
+    }
+  ],
+  "task4_replay_limits": "Question 2 actor links not available in the movie-feature snapshot; existing real run and validated role predicates remain the evidence. Other nine queries replayed in memory using saved movie metadata, not live PostgreSQL.",
+  "model_comparison_ndcg": {
+    "minilm": 0.8486847695820272,
+    "jina": 0.868746840615869
+  },
+  "historical_mcr_expected_liking_mean": 7.6,
+  "final_document_checks": {
+    "local_links_checked": 86,
+    "missing_links": [],
+    "section_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "working_notes_removed_from_report": true,
+    "remaining_placeholders": [
+      {
+        "line": 2,
+        "text": "- 作者：[待填写]"
+      }
+    ]
+  }
+}

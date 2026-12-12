@@ -1,0 +1,19 @@
+{
+  "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+  "dimensions": 768,
+  "weights": {
+    "genres": 0.04,
+    "synopsis": 0.91,
+    "directors": 0.05
+  },
+  "default_function": "p2_similarity_trial20261204.similar_movies",
+  "original_function_preserved_as": "p2_similarity_trial20261204.similar_movies_minilm_80_17_3",
+  "adopted_at": "2026-12-05T03:30:02.099134+00:00",
+  "genre_exclusion": {
+    "genreid": 7,
+    "genre_name": "Drama",
+    "policy": "Remove before intersection and denominator calculations; empty sets score zero; source metadata kept.",
+    "applied_at": "2026-12-06",
+    "verification_file": "task3_yjx_20261206/without_drama/rule_verification.json"
+  }
+}

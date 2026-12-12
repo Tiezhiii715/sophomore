@@ -1,0 +1,524 @@
+{
+  "query_url": "https://datasets-server.huggingface.co/filter?dataset=HenryWaltson%2FTMDB-IMDB-Movies-Dataset&config=default&split=train&where=%22release_date%22+%3E%3D+%272025-01-01%27+AND+%22release_date%22+%3C%3D+%272026-11-29%27+AND+%22adult%22+%3D+false&offset=0&length=20",
+  "response": {
+    "features": [
+      {
+        "feature_idx": 0,
+        "name": "id",
+        "type": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 1,
+        "name": "title",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 2,
+        "name": "vote_average",
+        "type": {
+          "dtype": "float64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 3,
+        "name": "vote_count",
+        "type": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 4,
+        "name": "status",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 5,
+        "name": "release_date",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 6,
+        "name": "revenue",
+        "type": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 7,
+        "name": "runtime",
+        "type": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 8,
+        "name": "adult",
+        "type": {
+          "dtype": "bool",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 9,
+        "name": "backdrop_path",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 10,
+        "name": "budget",
+        "type": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 11,
+        "name": "homepage",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 12,
+        "name": "tconst",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 13,
+        "name": "original_language",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 14,
+        "name": "original_title",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 15,
+        "name": "overview",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 16,
+        "name": "popularity",
+        "type": {
+          "dtype": "float64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 17,
+        "name": "poster_path",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 18,
+        "name": "tagline",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 19,
+        "name": "genres",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 20,
+        "name": "production_companies",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 21,
+        "name": "production_countries",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 22,
+        "name": "spoken_languages",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 23,
+        "name": "keywords",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 24,
+        "name": "directors",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 25,
+        "name": "writers",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 26,
+        "name": "averageRating",
+        "type": {
+          "dtype": "float64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 27,
+        "name": "numVotes",
+        "type": {
+          "dtype": "int64",
+          "_type": "Value"
+        }
+      },
+      {
+        "feature_idx": 28,
+        "name": "cast",
+        "type": {
+          "dtype": "string",
+          "_type": "Value"
+        }
+      }
+    ],
+    "rows": [
+      {
+        "row_idx": 360786,
+        "row": {
+          "id": 1580814,
+          "title": "aespa: Amazon Music Live",
+          "vote_average": 0.0,
+          "vote_count": 1,
+          "status": "Released",
+          "release_date": "2025-11-13",
+          "revenue": 0,
+          "runtime": 0,
+          "adult": false,
+          "backdrop_path": "/lUOtENGYLd84qaU0vq9Pce1rJeS.jpg",
+          "budget": 0,
+          "homepage": null,
+          "tconst": "tt23062300",
+          "original_language": "en",
+          "original_title": "aespa: Amazon Music Live",
+          "overview": null,
+          "popularity": 0.0857,
+          "poster_path": "/gvot39daO7pIjSmqRwN5slzHd1i.jpg",
+          "tagline": null,
+          "genres": "Music",
+          "production_companies": "Amazon Prime",
+          "production_countries": null,
+          "spoken_languages": "Korean, English",
+          "keywords": "k-pop, amazon music, show",
+          "directors": "Kerry Asmussen, Kelly Hernacki, Micah Bickham",
+          "writers": "Kirdis Postelle",
+          "averageRating": 5.5,
+          "numVotes": 40,
+          "cast": "aespa, KARINA, WINTER, NINGNING, GISELLE"
+        },
+        "truncated_cells": []
+      },
+      {
+        "row_idx": 360787,
+        "row": {
+          "id": 1580814,
+          "title": "aespa: Amazon Music Live",
+          "vote_average": 0.0,
+          "vote_count": 1,
+          "status": "Released",
+          "release_date": "2025-11-13",
+          "revenue": 0,
+          "runtime": 0,
+          "adult": false,
+          "backdrop_path": "/lUOtENGYLd84qaU0vq9Pce1rJeS.jpg",
+          "budget": 0,
+          "homepage": null,
+          "tconst": "tt23062300",
+          "original_language": "en",
+          "original_title": "aespa: Amazon Music Live",
+          "overview": null,
+          "popularity": 0.0857,
+          "poster_path": "/gvot39daO7pIjSmqRwN5slzHd1i.jpg",
+          "tagline": null,
+          "genres": "Music",
+          "production_companies": "Amazon Prime",
+          "production_countries": null,
+          "spoken_languages": "Korean, English",
+          "keywords": "k-pop, amazon music, show",
+          "directors": "Kerry Asmussen, Kelly Hernacki, Micah Bickham",
+          "writers": "Kirdis Postelle",
+          "averageRating": 5.5,
+          "numVotes": 40,
+          "cast": null
+        },
+        "truncated_cells": []
+      },
+      {
+        "row_idx": 222266,
+        "row": {
+          "id": 1552892,
+          "title": "Rat Movie 2: The Movie",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "status": "Released",
+          "release_date": "2025-04-07",
+          "revenue": 0,
+          "runtime": 9,
+          "adult": false,
+          "backdrop_path": "/wCCYaQVlk699JJVJet6gy3TVt2T.jpg",
+          "budget": 0,
+          "homepage": null,
+          "tconst": "tt7456044",
+          "original_language": "en",
+          "original_title": "Rat Movie 2: The Movie",
+          "overview": "Rats, Rats, we are the Rats. Celebrating yet another birthday bash. Michael. It's your birthday today. Cake and ice cream is on its way.",
+          "popularity": 0.0,
+          "poster_path": "/mfIA62ERwP7lYwncOEvPqkH28ZO.jpg",
+          "tagline": "\"I walked out of the theater within 45 seconds of the movie starting.\" -Martin Crobston, San Diego Sentinel",
+          "genres": "Comedy",
+          "production_companies": null,
+          "production_countries": "United States of America",
+          "spoken_languages": "English",
+          "keywords": null,
+          "directors": "Jeremy Harrington",
+          "writers": "Jeremy Harrington",
+          "averageRating": 8.5,
+          "numVotes": 291,
+          "cast": "Boo, Steven Serge, Ashley Lange"
+        },
+        "truncated_cells": []
+      },
+      {
+        "row_idx": 222267,
+        "row": {
+          "id": 1552892,
+          "title": "Rat Movie 2: The Movie",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "status": "Released",
+          "release_date": "2025-04-07",
+          "revenue": 0,
+          "runtime": 9,
+          "adult": false,
+          "backdrop_path": "/wCCYaQVlk699JJVJet6gy3TVt2T.jpg",
+          "budget": 0,
+          "homepage": null,
+          "tconst": "tt7456044",
+          "original_language": "en",
+          "original_title": "Rat Movie 2: The Movie",
+          "overview": "Rats, Rats, we are the Rats. Celebrating yet another birthday bash. Michael. It's your birthday today. Cake and ice cream is on its way.",
+          "popularity": 0.0,
+          "poster_path": "/mfIA62ERwP7lYwncOEvPqkH28ZO.jpg",
+          "tagline": "\"I walked out of the theater within 45 seconds of the movie starting.\" -Martin Crobston, San Diego Sentinel",
+          "genres": "Comedy",
+          "production_companies": null,
+          "production_countries": "United States of America",
+          "spoken_languages": "English",
+          "keywords": null,
+          "directors": "Jeremy Harrington",
+          "writers": "Jeremy Harrington",
+          "averageRating": 8.5,
+          "numVotes": 291,
+          "cast": null
+        },
+        "truncated_cells": []
+      },
+      {
+        "row_idx": 222268,
+        "row": {
+          "id": 1552892,
+          "title": "Rat Movie 2: The Movie",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "status": "Released",
+          "release_date": "2025-04-07",
+          "revenue": 0,
+          "runtime": 9,
+          "adult": false,
+          "backdrop_path": "/wCCYaQVlk699JJVJet6gy3TVt2T.jpg",
+          "budget": 0,
+          "homepage": null,
+          "tconst": "tt7456044",
+          "original_language": "en",
+          "original_title": "Rat Movie 2: The Movie",
+          "overview": "Rats, Rats, we are the Rats. Celebrating yet another birthday bash. Michael. It's your birthday today. Cake and ice cream is on its way.",
+          "popularity": 0.0,
+          "poster_path": "/mfIA62ERwP7lYwncOEvPqkH28ZO.jpg",
+          "tagline": "\"I walked out of the theater within 45 seconds of the movie starting.\" -Martin Crobston, San Diego Sentinel",
+          "genres": "Comedy",
+          "production_companies": null,
+          "production_countries": "United States of America",
+          "spoken_languages": "English",
+          "keywords": null,
+          "directors": "Jeremy Harrington",
+          "writers": "Jeremy Harrington",
+          "averageRating": 8.5,
+          "numVotes": 291,
+          "cast": "Jeremy Elbertson, Boo, Steven Serge, Ashley Lange"
+        },
+        "truncated_cells": []
+      },
+      {
+        "row_idx": 222269,
+        "row": {
+          "id": 1552892,
+          "title": "Rat Movie 2: The Movie",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "status": "Released",
+          "release_date": "2025-04-07",
+          "revenue": 0,
+          "runtime": 9,
+          "adult": false,
+          "backdrop_path": "/wCCYaQVlk699JJVJet6gy3TVt2T.jpg",
+          "budget": 0,
+          "homepage": null,
+          "tconst": "tt7456044",
+          "original_language": "en",
+          "original_title": "Rat Movie 2: The Movie",
+          "overview": "Rats, Rats, we are the Rats. Celebrating yet another birthday bash. Michael. It's your birthday today. Cake and ice cream is on its way.",
+          "popularity": 0.0,
+          "poster_path": "/mfIA62ERwP7lYwncOEvPqkH28ZO.jpg",
+          "tagline": "\"I walked out of the theater within 45 seconds of the movie starting.\" -Martin Crobston, San Diego Sentinel",
+          "genres": "Comedy",
+          "production_companies": null,
+          "production_countries": "United States of America",
+          "spoken_languages": "English",
+          "keywords": null,
+          "directors": "Jeremy Harrington",
+          "writers": "Jeremy Harrington",
+          "averageRating": 8.5,
+          "numVotes": 291,
+          "cast": "Jerma985"
+        },
+        "truncated_cells": []
+      },
+      {
+        "row_idx": 225196,
+        "row": {
+          "id": 1371094,
+          "title": "Desmontando un elefante",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "status": "Planned",
+          "release_date": "2025-01-10",
+          "revenue": 0,
+          "runtime": 0,
+          "adult": false,
+          "backdrop_path": null,
+          "budget": 0,
+          "homepage": null,
+          "tconst": "tt27850866",
+          "original_language": "es",
+          "original_title": "Desmontando un elefante",
+          "overview": null,
+          "popularity": 0.882,
+          "poster_path": null,
+          "tagline": null,
+          "genres": "Drama",
+          "production_companies": "Arcadia Motion Pictures, Noodles Production",
+          "production_countries": "Spain, France",
+          "spoken_languages": "Spanish",
+          "keywords": null,
+          "directors": "Aitor Echeverría",
+          "writers": "Aitor Echeverría, Pep Garrido",
+          "averageRating": 5.7,
+          "numVotes": 165,
+          "cast": "Emma Suárez, Natalia de Molina, Darío Grandinetti, Alba Guilera"
+        },
+        "truncated_cells": []
+      },
+      {
+        "row_idx": 76736,
+        "row": {
+          "id": 393897,
+          "title": "EFC",
+          "vote_average": 0.0,
+          "vote_count": 0,
+          "status": "Post Production",
+          "release_date": "2025-03-06",
+          "revenue": 0,
+          "runtime": 90,
+          "adult": false,
+          "backdrop_path": null,
+          "budget": 0,
+          "homepage": "http://www.efcmovie.com",
+          "tconst": "tt5930062",
+          "original_language": "en",
+          "original_title": "EFC",
+          "overview": "Riding off the heels of her sister Scarlett’s championship legacy, Cassady Jones is now the EFC Champion and the new face of women’s mixed martial arts.  Alexa Star begins to rise quickly through the ranks with fervor to become the number one contender for the EFC championship. With ripples of excitement and anticipation, Cassady and Alexa collide for the first time only to find themselves in a melee that shocks the entire sports world, while leaving EFC in the most tumultuous period of its history.  As Donna and Nikki fight to keep the floundering EFC alive, majority shareholder Frank Russo recruits John David for one last strike at liquidating and selling off the assets of the company while dissolving the only women’s mixed martial arts promotion in the country. With the future of the company at stake, the fight for EFC isn’t just another fight, it’s the fight for everything.",
+          "popularity": 1.553,
+          "poster_path": "/yDt4UrDKRsfg6v5hsYOUOL9vPN5.jpg",
+          "tagline": "Its not just another fight. Its the fight for everything.",
+          "genres": "Drama",
+          "production_companies": "Universe Pictures Group",
+          "production_countries": "Canada",
+          "spoken_languages": "English",
+          "keywords": "strong woman, female athlete, boxing, women fighters, women in film",
+          "directors": "Jaze Bordeaux, Wayne Wells",
+          "writers": "Ilham Aragrag, Jaze Bordeaux, Greg Jackson",
+          "averageRating": 7.6,
+          "numVotes": 1257,
+          "cast": "Avaah Blackwell, Karlee Rose, Jaclyn Vogl, Savannah Basley, Alex Cruz, Kathryn Aboya, Andrea Drepaul, Alison Brooks, Richard Zeppieri, Aldrin Bundoc"
+        },
+        "truncated_cells": []
+      }
+    ],
+    "num_rows_total": 8,
+    "num_rows_per_page": 100,
+    "partial": false
+  }
+}

@@ -1,0 +1,805 @@
+{
+  "movies": [
+    {
+      "id": 532753,
+      "title": "Dying to Survive",
+      "original_title": "我不是药神",
+      "year": 2018,
+      "release_date": "2018-07-06",
+      "overview": "A Chinese leukaemia patient smuggles cheap but untested pharmaceuticals from India to help hundreds of Chinese people suffering from cancer.",
+      "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 35, \"name\": \"Comedy\"}]",
+      "directors": "[1958907]",
+      "actors": "[118711, 1329842, 1174685, 938326, 2074441, 2050320, 1590280, 575866, 4394282, 143602, 17295, 124995, 1134975, 1875563, 4968390, 3031226, 4968392, 4968393, 2314810, 1982712, 1382470, 2762133, 4968395, 3957126, 1639542, 2790190, 1954829, 2264104, 3721652, 4004515, 4968399, 4195122, 4968406]",
+      "runtime": 117,
+      "imdb_id": "tt7362036",
+      "language": "zh",
+      "votes": 207,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "我不是药神",
+      "director_ids": [
+        1958907
+      ],
+      "actor_ids": [
+        118711,
+        1329842,
+        1174685,
+        938326,
+        2074441
+      ]
+    },
+    {
+      "id": 417419,
+      "title": "SoulMate",
+      "original_title": "七月与安生",
+      "year": 2016,
+      "release_date": "2016-09-14",
+      "overview": "The film spans two decades, as the story unfolds in a series of flashbacks that begin when Qiyue and Ansheng were just thirteen. The two became inseparable, until they met a boy who ended up tearing their lives apart.",
+      "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+      "genres": "[{\"id\": 10749, \"name\": \"Romance\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+      "directors": "[125105]",
+      "actors": "[145092, 1476994, 1739005, 3398668, 1638483, 1376364, 2314725, 2314724, 1346241, 2506115, 5554434, 5554440]",
+      "runtime": 110,
+      "imdb_id": "tt6054290",
+      "language": "zh",
+      "votes": 81,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "七月与安生",
+      "director_ids": [
+        125105
+      ],
+      "actor_ids": [
+        145092,
+        1476994,
+        1739005,
+        3398668,
+        1638483
+      ]
+    },
+    {
+      "id": 575813,
+      "title": "Better Days",
+      "original_title": "少年的你",
+      "year": 2019,
+      "release_date": "2019-10-25",
+      "overview": "A bullied teenage girl forms an unlikely friendship with a mysterious young man who protects her from her assailants, while she copes with the pressures of her final examinations.",
+      "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}, {\"iso_3166_1\": \"HK\", \"name\": \"Hong Kong\"}, {\"iso_3166_1\": \"GB\", \"name\": \"United Kingdom\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 80, \"name\": \"Crime\"}, {\"id\": 10749, \"name\": \"Romance\"}]",
+      "directors": "[125105]",
+      "actors": "[145092, 2223265, 2133335, 106581, 113791, 2440951, 3296267, 2440952, 2190492, 2440968, 2488875, 2339951, 2990144, 2317990, 3036309, 3036310, 3377262, 3786565]",
+      "runtime": 135,
+      "imdb_id": "tt9586294",
+      "language": "zh",
+      "votes": 528,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "少年的你",
+      "director_ids": [
+        125105
+      ],
+      "actor_ids": [
+        145092,
+        2223265,
+        2133335,
+        106581,
+        113791
+      ]
+    },
+    {
+      "id": 28178,
+      "title": "Hachi: A Dog's Tale",
+      "original_title": "Hachi: A Dog's Tale",
+      "year": 2009,
+      "release_date": "2009-06-08",
+      "overview": "Professor Wilson discovers a lost Akita puppy on his way home. Despite objections from his wife, Hachi endears himself to the family and grows to be Parker's loyal companion. As their bond grows deeper, a beautiful relationship unfolds.",
+      "countries": "[{\"iso_3166_1\": \"GB\", \"name\": \"United Kingdom\"}, {\"iso_3166_1\": \"US\", \"name\": \"United States of America\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 10751, \"name\": \"Family\"}]",
+      "directors": "[5306]",
+      "actors": "[1205, 11148, 20376, 11398, 18917, 557932, 75620, 1206, 1765788, 2727141, 1158532, 2727142, 1540108, 1736804, 2727143, 1534016, 2012316, 2727144, 50588, 2727146, 2529016, 103296, 2727147, 111922, 1360004, 928638, 1519595, 135431]",
+      "runtime": 93,
+      "imdb_id": "tt1028532",
+      "language": "en",
+      "votes": 7042,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "忠犬八公的故事",
+      "director_ids": [
+        5306
+      ],
+      "actor_ids": [
+        1205,
+        11148,
+        20376,
+        11398,
+        18917
+      ]
+    },
+    {
+      "id": 43949,
+      "title": "Flipped",
+      "original_title": "Flipped",
+      "year": 2010,
+      "release_date": "2010-08-06",
+      "overview": "When Juli meets Bryce in the second grade, she knows it's true love. After spending six years trying to convince Bryce the same, she's ready to give up - until he starts to reconsider.",
+      "countries": "[{\"iso_3166_1\": \"US\", \"name\": \"United States of America\"}]",
+      "genres": "[{\"id\": 10749, \"name\": \"Romance\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+      "directors": "[3026]",
+      "actors": "[62564, 236851, 28412, 11085, 4251, 14698, 18992, 149670, 74227, 1526737, 5389010, 5389014, 5389016, 1029111, 493961, 5389019, 1761273, 969140, 582816, 5389022, 3611946, 1738267, 935277, 2090107, 114606, 226371, 5389039, 1737719, 106490, 5389042, 5389043, 5389045, 1207490, 5389047, 5389051, 1761277, 1753460, 5389055, 5389058, 582860]",
+      "runtime": 89,
+      "imdb_id": "tt0817177",
+      "language": "en",
+      "votes": 3249,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "怦然心动",
+      "director_ids": [
+        3026
+      ],
+      "actor_ids": [
+        62564,
+        236851,
+        28412,
+        11085,
+        4251
+      ]
+    },
+    {
+      "id": 10376,
+      "title": "The Legend of 1900",
+      "original_title": "La leggenda del pianista sull'oceano",
+      "year": 1998,
+      "release_date": "1998-10-28",
+      "overview": "The story of a virtuoso piano player who lives his entire life aboard an ocean liner. Born and raised on the ship, 1900 learned about the outside world through interactions with passengers, never setting foot on land, even for the love of his life. Years later, the ship may be destroyed, and a former band member fears that 1900 may still be aboard, willing to go down with the ship.",
+      "countries": "[{\"iso_3166_1\": \"IT\", \"name\": \"Italy\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 10402, \"name\": \"Music\"}]",
+      "directors": "[65314]",
+      "actors": "[3129, 3201, 59373, 5502, 80503, 15864, 386, 104758, 163808, 558801, 1411985, 1411986, 126316, 1411987, 1356009, 2134543, 128088, 39618, 27394, 1874607, 116123, 30431]",
+      "runtime": 170,
+      "imdb_id": "tt0120731",
+      "language": "it",
+      "votes": 2398,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "海上钢琴师",
+      "director_ids": [
+        65314
+      ],
+      "actor_ids": [
+        3129,
+        3201,
+        59373,
+        5502,
+        80503
+      ]
+    },
+    {
+      "id": 365045,
+      "title": "Heidi",
+      "original_title": "Heidi",
+      "year": 2015,
+      "release_date": "2015-12-10",
+      "overview": "Heidi, is an eight-year-old Swiss orphan who is given by her aunt to her mountain-dwelling grandfather. She is then stolen back by her aunt from her grandfather to live in the wealthy Sesemann household in Frankfurt, Germany as a companion to Klara, a sheltered, disabled girl in a wheelchair. Heidi is unhappy but makes the best of the situation, always longing for her grandfather.",
+      "countries": "[{\"iso_3166_1\": \"DE\", \"name\": \"Germany\"}, {\"iso_3166_1\": \"CH\", \"name\": \"Switzerland\"}]",
+      "genres": "[{\"id\": 12, \"name\": \"Adventure\"}, {\"id\": 10751, \"name\": \"Family\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+      "directors": "[90220]",
+      "actors": "[1525932, 2310, 1525933, 1134253, 2343, 28532, 39303, 912632, 78444, 11071, 105925, 105921, 233968, 1086277, 233966, 1851261, 1643968, 38738, 1918930, 1918931]",
+      "runtime": 111,
+      "imdb_id": "tt3700392",
+      "language": "de",
+      "votes": 426,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "海蒂和爷爷",
+      "director_ids": [
+        90220
+      ],
+      "actor_ids": [
+        1525932,
+        2310,
+        1525933,
+        1134253,
+        2343
+      ]
+    },
+    {
+      "id": 269149,
+      "title": "Zootopia",
+      "original_title": "Zootopia",
+      "year": 2016,
+      "release_date": "2016-02-11",
+      "overview": "Determined to prove herself, Officer Judy Hopps, the first bunny on Zootopia's police force, jumps at the chance to crack her first case - even if it means partnering with scam-artist fox Nick Wilde to solve the mystery.",
+      "countries": "[{\"iso_3166_1\": \"US\", \"name\": \"United States of America\"}]",
+      "genres": "[{\"id\": 16, \"name\": \"Animation\"}, {\"id\": 12, \"name\": \"Adventure\"}, {\"id\": 10751, \"name\": \"Family\"}, {\"id\": 35, \"name\": \"Comedy\"}]",
+      "directors": "[76595, 165787]",
+      "actors": "[417, 23532, 17605, 213001, 41565, 5149, 27530, 63208, 18999, 6944, 21088, 446511, 1223658, 1610446, 34521, 567562, 1643257, 31531, 108253, 1456290, 75599, 8396, 77880, 1502450, 165787, 60739, 1374597, 76595, 1318201, 1214974, 1447307, 1340677, 40462, 1610447, 1610448, 1610449, 1610450, 186605, 1462583, 1610451, 1610452, 967699, 1995126, 44029, 96997, 1995232, 1995233, 1995079, 1995026, 1995234]",
+      "runtime": 109,
+      "imdb_id": "tt2948356",
+      "language": "en",
+      "votes": 17629,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "疯狂动物城",
+      "director_ids": [
+        76595,
+        165787
+      ],
+      "actor_ids": [
+        417,
+        23532,
+        17605,
+        213001,
+        41565
+      ]
+    }
+  ],
+  "people": [
+    {
+      "id": 2074441,
+      "name": "Zhang Yu",
+      "aliases": [
+        "章鑫",
+        "장 위",
+        "Zhang Xin"
+      ],
+      "name_candidates": [
+        16276,
+        19925
+      ],
+      "external_match": 19925
+    },
+    {
+      "id": 1329842,
+      "name": "Eric Wang",
+      "aliases": [
+        "王傳君 ",
+        "Eric Wang Chuan-Jun\t",
+        "Wang Chuan-jun",
+        "Wang Chuanjun",
+        "王传君",
+        "Eric Wang Chuanjun",
+        "Eric Wang",
+        "Wang Chuan Jun"
+      ],
+      "name_candidates": [
+        18712
+      ],
+      "external_match": 18712
+    },
+    {
+      "id": 938326,
+      "name": "Tan Zhuo",
+      "aliases": [
+        "谭卓",
+        "Tan Zhuo"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 118711,
+      "name": "Xu Zheng",
+      "aliases": [],
+      "name_candidates": [
+        15951,
+        16302
+      ],
+      "external_match": 16302
+    },
+    {
+      "id": 1958907,
+      "name": "Wen Muye",
+      "aliases": [
+        "文牧野",
+        "Muye Wen"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1174685,
+      "name": "Zhou Yiwei",
+      "aliases": [
+        "Zhou Yi Wei",
+        "周一围",
+        "Chu Nhất Vi",
+        "周一圍",
+        "ژو یی‌وی"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1476994,
+      "name": "Ma Sichun",
+      "aliases": [
+        "Sandra Ma Si-Chun",
+        "Sandra Ma",
+        " Ma Si Chun",
+        "马思纯",
+        "마사순",
+        "馬思純",
+        "ما سیچون"
+      ],
+      "name_candidates": [
+        2691,
+        9033
+      ],
+      "external_match": null
+    },
+    {
+      "id": 145092,
+      "name": "Zhou Dongyu",
+      "aliases": [
+        "周冬雨",
+        "Dongyu Zhou",
+        "Zhou Dong Yu",
+        "주동우",
+        "저우동위",
+        "Châu Đông Vũ",
+        "ژو دونگیو"
+      ],
+      "name_candidates": [
+        16307
+      ],
+      "external_match": null
+    },
+    {
+      "id": 3398668,
+      "name": "Li Ping",
+      "aliases": [],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 125105,
+      "name": "Derek Tsang Kwok-Cheung",
+      "aliases": [
+        "曾國祥",
+        "Kwok Cheung Tsang",
+        "曾国祥",
+        "증국상",
+        "Derek Tsang Kwok-Cheung",
+        "Derek Tsang"
+      ],
+      "name_candidates": [
+        14773
+      ],
+      "external_match": null
+    },
+    {
+      "id": 1638483,
+      "name": "Cai Gang",
+      "aliases": [
+        "Цай Ган",
+        "蔡纲",
+        "蔡綱"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1739005,
+      "name": "Toby Lee",
+      "aliases": [
+        "李程彬",
+        "Li Cheng Bin",
+        "Li Chengbin",
+        "Lý Trình Bân"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 2223265,
+      "name": "Jackson Yee",
+      "aliases": [
+        "Yi Yangqianxi ",
+        "Jackson Yi",
+        "이양천새",
+        "อี้หยางเชียนซี ",
+        "イー・ヤンチェンシー",
+        "ジャクソン・イー",
+        "四字",
+        "جکسون یی",
+        "qianxi",
+        "千玺",
+        "Джексон И"
+      ],
+      "name_candidates": [
+        16067
+      ],
+      "external_match": 16067
+    },
+    {
+      "id": 106581,
+      "name": "Huang Jue",
+      "aliases": [
+        "黄觉",
+        "黄珏",
+        "黃覺"
+      ],
+      "name_candidates": [
+        7152
+      ],
+      "external_match": null
+    },
+    {
+      "id": 2133335,
+      "name": "Yin Fang",
+      "aliases": [
+        "尹昉",
+        "Fang Yin",
+        "Doãn Phưởng",
+        "یین فانگ"
+      ],
+      "name_candidates": [
+        4343
+      ],
+      "external_match": null
+    },
+    {
+      "id": 113791,
+      "name": "Wu Yue",
+      "aliases": [
+        "吳越",
+        "Yue Wu",
+        "吴越",
+        "Ngô Việt"
+      ],
+      "name_candidates": [
+        16182
+      ],
+      "external_match": null
+    },
+    {
+      "id": 18917,
+      "name": "Erick Avari",
+      "aliases": [
+        "Nariman Eruch Avari ",
+        "Eric Avari",
+        "اریک آواری"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 11398,
+      "name": "Cary-Hiroyuki Tagawa",
+      "aliases": [
+        "Tagawa Hiroyuki",
+        "ケイリー＝ヒロユキ・タガワ",
+        "田川洋行",
+        "캐리 히로유키 타가와",
+        "کری هیرویوکی تاگاوا",
+        "Panteleymon Tagawa",
+        "Cary Tagawa"
+      ],
+      "name_candidates": [
+        14274
+      ],
+      "external_match": null
+    },
+    {
+      "id": 11148,
+      "name": "Joan Allen",
+      "aliases": [
+        "جوآن آلن"
+      ],
+      "name_candidates": [
+        234
+      ],
+      "external_match": null
+    },
+    {
+      "id": 1205,
+      "name": "Richard Gere",
+      "aliases": [
+        "Richard Tiffany Gere"
+      ],
+      "name_candidates": [
+        5073
+      ],
+      "external_match": null
+    },
+    {
+      "id": 20376,
+      "name": "Sarah Roemer",
+      "aliases": [
+        "サラ・ローマー",
+        "사라 로머",
+        "سارا رومر"
+      ],
+      "name_candidates": [
+        12520
+      ],
+      "external_match": null
+    },
+    {
+      "id": 5306,
+      "name": "Lasse Hallström",
+      "aliases": [
+        "Lars Hallström",
+        "Lasse Hallstrom"
+      ],
+      "name_candidates": [
+        5710
+      ],
+      "external_match": 5710
+    },
+    {
+      "id": 62564,
+      "name": "Madeline Carroll",
+      "aliases": [
+        "Maddie Carroll",
+        "Mady Carroll",
+        "Madelina Carroll",
+        "مادلین کارول",
+        "मैडलीन कैरोल "
+      ],
+      "name_candidates": [
+        2205
+      ],
+      "external_match": null
+    },
+    {
+      "id": 11085,
+      "name": "Anthony Edwards",
+      "aliases": [
+        "안소니 에드워즈",
+        "安东尼·爱德华兹",
+        "Anthony Charles Edwards",
+        "安東尼·愛德華茲",
+        "آنتونی ادواردز"
+      ],
+      "name_candidates": [
+        4068,
+        20828
+      ],
+      "external_match": null
+    },
+    {
+      "id": 3026,
+      "name": "Rob Reiner",
+      "aliases": [
+        "움말 로브 라이너",
+        "Robert Norman Reiner"
+      ],
+      "name_candidates": [
+        12231
+      ],
+      "external_match": null
+    },
+    {
+      "id": 236851,
+      "name": "Callan McAuliffe",
+      "aliases": [
+        "کالان مک‌آلیف"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 4251,
+      "name": "John Mahoney",
+      "aliases": [],
+      "name_candidates": [
+        9353
+      ],
+      "external_match": null
+    },
+    {
+      "id": 28412,
+      "name": "Rebecca De Mornay",
+      "aliases": [
+        "Rebecca Jane Pearch ",
+        "ربکا د مورنی"
+      ],
+      "name_candidates": [
+        3441
+      ],
+      "external_match": null
+    },
+    {
+      "id": 3201,
+      "name": "Pruitt Taylor Vince",
+      "aliases": [
+        "پرویت تیلور وینس"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 65314,
+      "name": "Giuseppe Tornatore",
+      "aliases": [
+        "Peppuccio Tornatore"
+      ],
+      "name_candidates": [
+        14666
+      ],
+      "external_match": 14666
+    },
+    {
+      "id": 59373,
+      "name": "Mélanie Thierry",
+      "aliases": [
+        "Melanie Thierry",
+        "Mélanie Thiérry",
+        "멜라니 티에리",
+        "メラニー・ティエリー",
+        "Мелані Тьєррі",
+        "ملانی تیری",
+        "米蘭妮蒂莉"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 80503,
+      "name": "Gabriele Lavia",
+      "aliases": [],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 3129,
+      "name": "Tim Roth",
+      "aliases": [
+        "Timothy Simon Roth"
+      ],
+      "name_candidates": [
+        12627
+      ],
+      "external_match": null
+    },
+    {
+      "id": 5502,
+      "name": "Bill Nunn",
+      "aliases": [],
+      "name_candidates": [
+        10828
+      ],
+      "external_match": null
+    },
+    {
+      "id": 2310,
+      "name": "Bruno Ganz",
+      "aliases": [
+        "برونو گانتس"
+      ],
+      "name_candidates": [
+        4939
+      ],
+      "external_match": null
+    },
+    {
+      "id": 2343,
+      "name": "Katharina Schüttler",
+      "aliases": [],
+      "name_candidates": [
+        13117
+      ],
+      "external_match": null
+    },
+    {
+      "id": 1525932,
+      "name": "Anuk Steffen",
+      "aliases": [],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 90220,
+      "name": "Alain Gsponer",
+      "aliases": [],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1525933,
+      "name": "Quirin Agrippi",
+      "aliases": [],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 1134253,
+      "name": "Isabelle Ottmann",
+      "aliases": [],
+      "name_candidates": [],
+      "external_match": null
+    },
+    {
+      "id": 417,
+      "name": "Ginnifer Goodwin",
+      "aliases": [
+        "Jennifer Michelle Goodwin"
+      ],
+      "name_candidates": [
+        5287
+      ],
+      "external_match": 5287
+    },
+    {
+      "id": 17605,
+      "name": "Idris Elba",
+      "aliases": [
+        "Idrissa Akuna Elba ",
+        "Idrissa Akuna \"Idris\" Elba",
+        "Sir Idris Elba",
+        "Sir Idrissa Akuna Elba"
+      ],
+      "name_candidates": [
+        4131
+      ],
+      "external_match": 4131
+    },
+    {
+      "id": 213001,
+      "name": "Jenny Slate",
+      "aliases": [
+        "제니 슬레이트",
+        "Jenny Sarah Slate",
+        "جنی اسلیت",
+        "Jennifer Sarah Slate "
+      ],
+      "name_candidates": [
+        13663
+      ],
+      "external_match": 13663
+    },
+    {
+      "id": 23532,
+      "name": "Jason Bateman",
+      "aliases": [
+        "Jason Kent Bateman"
+      ],
+      "name_candidates": [
+        985
+      ],
+      "external_match": 985
+    },
+    {
+      "id": 76595,
+      "name": "Byron Howard",
+      "aliases": [
+        "바이론 하워드"
+      ],
+      "name_candidates": [
+        6413
+      ],
+      "external_match": 6413
+    },
+    {
+      "id": 165787,
+      "name": "Rich Moore",
+      "aliases": [],
+      "name_candidates": [
+        10197
+      ],
+      "external_match": null
+    },
+    {
+      "id": 41565,
+      "name": "Nate Torrence",
+      "aliases": [
+        "نیت تورنس",
+        "Nathan Andrew Torrence",
+        "Nathan Torrence"
+      ],
+      "name_candidates": [],
+      "external_match": null
+    }
+  ],
+  "cast_scope": "all source directors and first five source cast members per added movie"
+}

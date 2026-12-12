@@ -1,0 +1,206 @@
+{
+  "status": "historical raw input; clarified and applied; see confirmed_input.json",
+  "memberid": 11,
+  "preferences": [
+    {
+      "sample_no": 1,
+      "movieid": 99,
+      "chinese_title": "肖申克的救赎",
+      "liked": true,
+      "raw_aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 2,
+      "movieid": 207,
+      "chinese_title": "阿甘正传",
+      "liked": true,
+      "raw_aspects": [
+        "内容",
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 3,
+      "movieid": 100,
+      "chinese_title": "泰坦尼克号",
+      "liked": false,
+      "raw_aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 4,
+      "movieid": 1037,
+      "chinese_title": "盗梦空间",
+      "liked": false,
+      "raw_aspects": [
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 5,
+      "movieid": 969,
+      "chinese_title": "星际穿越",
+      "liked": false,
+      "raw_aspects": [
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 6,
+      "movieid": 2344,
+      "chinese_title": "楚门的世界",
+      "liked": true,
+      "raw_aspects": [
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 8,
+      "movieid": 1430,
+      "chinese_title": "千与千寻",
+      "liked": true,
+      "raw_aspects": [
+        "主题",
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 9,
+      "movieid": 1495,
+      "chinese_title": "龙猫",
+      "liked": true,
+      "raw_aspects": [
+        "主题",
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 10,
+      "movieid": 7514,
+      "chinese_title": "寻梦环游记",
+      "liked": true,
+      "raw_aspects": [
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 11,
+      "movieid": 1294,
+      "chinese_title": "机器人总动员",
+      "liked": false,
+      "raw_aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 12,
+      "movieid": 962,
+      "chinese_title": "阿凡达",
+      "liked": false,
+      "raw_aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 14,
+      "movieid": 4120,
+      "chinese_title": "功夫",
+      "liked": false,
+      "raw_aspects": [
+        "内容",
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 15,
+      "movieid": 9011,
+      "chinese_title": "霸王别姬",
+      "liked": false,
+      "raw_aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 16,
+      "movieid": 980,
+      "chinese_title": "让子弹飞",
+      "liked": true,
+      "raw_aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 17,
+      "movieid": 10191,
+      "chinese_title": "流浪地球2",
+      "liked": false,
+      "raw_aspects": [
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 20,
+      "movieid": 7237,
+      "chinese_title": "唐人街探案",
+      "liked": false,
+      "raw_aspects": [
+        "内容"
+      ]
+    },
+    {
+      "sample_no": 21,
+      "movieid": 7369,
+      "chinese_title": "夏洛特烦恼",
+      "liked": true,
+      "raw_aspects": [
+        "内容",
+        "主题",
+        "导演",
+        "演员（沈腾）"
+      ]
+    },
+    {
+      "sample_no": 22,
+      "movieid": 10414,
+      "chinese_title": "哪吒之魔童闹海",
+      "liked": true,
+      "raw_aspects": [
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 24,
+      "movieid": 10642,
+      "chinese_title": "热辣滚烫",
+      "liked": false,
+      "raw_aspects": [
+        "内容",
+        "主题"
+      ]
+    },
+    {
+      "sample_no": 25,
+      "movieid": 10684,
+      "chinese_title": "抓娃娃",
+      "liked": false,
+      "raw_aspects": [
+        "内容"
+      ]
+    }
+  ],
+  "remove_feedback_only": {
+    "sample_no": 7,
+    "movieid": 2921,
+    "title": "这个杀手不太冷",
+    "preserve_catalog_movie": true
+  },
+  "interpretation": {
+    "sign": "inherit previous rating unless user explicitly changes it",
+    "主题": "unresolved: genre versus narrative theme",
+    "director_21": "unspecified person; use the film directors",
+    "actor_21": "沈腾; must resolve against this film actor credits"
+  }
+}

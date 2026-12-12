@@ -1,0 +1,21 @@
+{
+  "merge_groups": 190,
+  "people_to_delete": 195,
+  "introduced_people_to_delete": 184,
+  "original_duplicate_people_to_delete": 11,
+  "expected_before": {
+    "people": 22554,
+    "credits": 55706,
+    "external_people": 9721,
+    "aliases": 22233
+  },
+  "expected_after": {
+    "people": 22359,
+    "credits": 55703,
+    "external_people": 9721,
+    "aliases": 22235
+  },
+  "deferred_pair_cases": 19,
+  "distinct_identity_pairs": 153,
+  "source_conflict_groups": []
+}

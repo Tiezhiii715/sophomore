@@ -1,0 +1,368 @@
+[
+  {
+    "target_movieid": 9271,
+    "reference": "纳尼亚传奇",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 6781,
+        "title": "The Chronicles of Narnia: The Voyage of the Dawn Treader",
+        "year": 2010,
+        "rank": 32,
+        "similarity": 0.3942425260168614,
+        "in_top10": false
+      },
+      {
+        "movieid": 6782,
+        "title": "The Chronicles of Narnia: Prince Caspian",
+        "year": 2008,
+        "rank": 204,
+        "similarity": 0.3392038899103596,
+        "in_top10": false
+      },
+      {
+        "movieid": 6783,
+        "title": "The Chronicles of Narnia: The Lion, the Witch, and the Wardrobe",
+        "year": 2005,
+        "rank": 229,
+        "similarity": 0.3355196845713846,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。未指定单一版本/系列，列出当前库匹配项。"
+  },
+  {
+    "target_movieid": 9271,
+    "reference": "奇幻森林",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 4656,
+        "title": "The Jungle Book",
+        "year": 2016,
+        "rank": 757,
+        "similarity": 0.28275997820069615,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9271,
+    "reference": "1998怪医杜立德",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 5231,
+        "title": "Dr. Dolittle",
+        "year": 1998,
+        "rank": 1,
+        "similarity": 0.6347692690819875,
+        "in_top10": true
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9271,
+    "reference": "尼斯湖水怪",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 8836,
+        "title": "The Water Horse: Legend of the Deep",
+        "year": 2007,
+        "rank": 554,
+        "similarity": 0.296835946456647,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9271,
+    "reference": "彼得的龙",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 8015,
+        "title": "Pete's Dragon",
+        "year": 2016,
+        "rank": 112,
+        "similarity": 0.3583369419747792,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。未指定单一版本/系列，列出当前库匹配项。"
+  },
+  {
+    "target_movieid": 9271,
+    "reference": "海洋奇缘",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 7520,
+        "title": "Moana",
+        "year": 2016,
+        "rank": 65,
+        "similarity": 0.3747177541553286,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9271,
+    "reference": "夏洛特的网",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 7708,
+        "title": "Charlotte's Web",
+        "year": 1973,
+        "rank": 2435,
+        "similarity": 0.21829940699617015,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。未指定单一版本/系列，列出当前库匹配项。"
+  },
+  {
+    "target_movieid": 9271,
+    "reference": "神奇动物在哪里",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 5943,
+        "title": "Fantastic Beasts and Where to Find Them",
+        "year": 2016,
+        "rank": 1272,
+        "similarity": 0.2556948042620918,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9399,
+    "reference": "特工绍特",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 1887,
+        "title": "Salt",
+        "year": 2010,
+        "rank": 574,
+        "similarity": 0.3325861420205913,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9399,
+    "reference": "安娜",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9399,
+    "reference": "极寒之城",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9399,
+    "reference": "红雀",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 8987,
+        "title": "Red Sparrow",
+        "year": 2018,
+        "rank": 668,
+        "similarity": 0.3223762216688641,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9399,
+    "reference": "致命黑兰",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9399,
+    "reference": "汉娜",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9399,
+    "reference": "薄荷",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9611,
+    "reference": "Klaus",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9611,
+    "reference": "亚瑟的圣诞",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 1849,
+        "title": "Arthur Christmas",
+        "year": 2011,
+        "rank": 169,
+        "similarity": 0.37097227176435355,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9611,
+    "reference": "极地特快",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 8777,
+        "title": "The Polar Express",
+        "year": 2004,
+        "rank": 10,
+        "similarity": 0.4983985976942716,
+        "in_top10": true
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9611,
+    "reference": "守护者联盟",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 8424,
+        "title": "Rise of the Guardians",
+        "year": 2012,
+        "rank": 556,
+        "similarity": 0.29834291701364823,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 9611,
+    "reference": "抓住圣诞老人",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。译名对应的英文名或年份待确认，未擅自推定版本。"
+  },
+  {
+    "target_movieid": 9611,
+    "reference": "圣诞发明家",
+    "status": "在当前库确认到对应标题/版本",
+    "matches": [
+      {
+        "movieid": 7501,
+        "title": "The Man Who Invented Christmas",
+        "year": 2017,
+        "rank": 397,
+        "similarity": 0.31875168379054725,
+        "in_top10": false
+      }
+    ],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 10667,
+    "reference": "老狗",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 10667,
+    "reference": "忠犬八公",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。未指定单一版本/系列，列出当前库匹配项。"
+  },
+  {
+    "target_movieid": 10667,
+    "reference": "雪云",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 10667,
+    "reference": "人生大事",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 10667,
+    "reference": "大象席地而坐",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 10667,
+    "reference": "路过未来",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 252,
+    "reference": "食品公司",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 252,
+    "reference": "我们每日的面包",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 252,
+    "reference": "肥胖",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。译名对应的英文名或年份待确认，未擅自推定版本。"
+  },
+  {
+    "target_movieid": 252,
+    "reference": "玉米大亨",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  },
+  {
+    "target_movieid": 252,
+    "reference": "奶牛阴谋",
+    "status": "未在当前库确认到对应记录",
+    "matches": [],
+    "note": "仅作片单重合对照，不是准确率或完整标准答案。"
+  }
+]

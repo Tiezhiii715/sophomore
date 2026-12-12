@@ -1,0 +1,95 @@
+{
+  "candidate_count": 3881,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 4757,
+      "title": "Podokkhep",
+      "year_released": 2006,
+      "score": 3.73,
+      "positive_support": 3.73,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 8968,
+      "title": "Zack and Miri Make a Porno",
+      "year_released": 2008,
+      "score": 3.61,
+      "positive_support": 3.61,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 10158,
+      "title": "About Fate",
+      "year_released": 2022,
+      "score": 3.48,
+      "positive_support": 3.48,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 3036,
+      "title": "Immortal Beloved",
+      "year_released": 1994,
+      "score": 3.46,
+      "positive_support": 3.46,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 5596,
+      "title": "Carousel",
+      "year_released": 1956,
+      "score": 3.46,
+      "positive_support": 3.46,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 8015,
+      "title": "Pete's Dragon",
+      "year_released": 2016,
+      "score": 3.38,
+      "positive_support": 3.38,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 75,
+      "title": "Orkestar bez ime",
+      "year_released": 1982,
+      "score": 3.36,
+      "positive_support": 3.36,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 9315,
+      "title": "Bill & Ted Face the Music",
+      "year_released": 2020,
+      "score": 3.28,
+      "positive_support": 3.28,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 7948,
+      "title": "Heart Attack",
+      "year_released": 2015,
+      "score": 3.17,
+      "positive_support": 3.17,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 7925,
+      "title": "One Day",
+      "year_released": 2011,
+      "score": 3.03,
+      "positive_support": 4.03,
+      "negative_penalty": 1.0
+    }
+  ]
+}

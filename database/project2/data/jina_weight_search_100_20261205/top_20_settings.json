@@ -1,0 +1,202 @@
+[
+  {
+    "weights": {
+      "synopsis": 0.91,
+      "genres": 0.04,
+      "directors": 0.05
+    },
+    "mean_ndcg_at_5": 0.8928065035011763,
+    "mean_precision_at_3_in_judged_pool": 0.7766666666666666,
+    "mean_pairwise_accuracy": 0.7648201243201244
+  },
+  {
+    "weights": {
+      "synopsis": 0.9,
+      "genres": 0.05,
+      "directors": 0.05
+    },
+    "mean_ndcg_at_5": 0.8919268320553355,
+    "mean_precision_at_3_in_judged_pool": 0.79,
+    "mean_pairwise_accuracy": 0.7684428904428906
+  },
+  {
+    "weights": {
+      "synopsis": 0.9,
+      "genres": 0.04,
+      "directors": 0.06
+    },
+    "mean_ndcg_at_5": 0.8917130930471322,
+    "mean_precision_at_3_in_judged_pool": 0.78,
+    "mean_pairwise_accuracy": 0.7658690753690754
+  },
+  {
+    "weights": {
+      "synopsis": 0.91,
+      "genres": 0.06,
+      "directors": 0.03
+    },
+    "mean_ndcg_at_5": 0.8904099934154452,
+    "mean_precision_at_3_in_judged_pool": 0.79,
+    "mean_pairwise_accuracy": 0.7673277000777001
+  },
+  {
+    "weights": {
+      "synopsis": 0.92,
+      "genres": 0.04,
+      "directors": 0.04
+    },
+    "mean_ndcg_at_5": 0.8903551838658613,
+    "mean_precision_at_3_in_judged_pool": 0.7766666666666666,
+    "mean_pairwise_accuracy": 0.7620928515928516
+  },
+  {
+    "weights": {
+      "synopsis": 0.91,
+      "genres": 0.05,
+      "directors": 0.04
+    },
+    "mean_ndcg_at_5": 0.8903380939511607,
+    "mean_precision_at_3_in_judged_pool": 0.79,
+    "mean_pairwise_accuracy": 0.7664226884226885
+  },
+  {
+    "weights": {
+      "synopsis": 0.93,
+      "genres": 0.04,
+      "directors": 0.03
+    },
+    "mean_ndcg_at_5": 0.8901977893682503,
+    "mean_precision_at_3_in_judged_pool": 0.7733333333333334,
+    "mean_pairwise_accuracy": 0.7602746697746698
+  },
+  {
+    "weights": {
+      "synopsis": 0.89,
+      "genres": 0.05,
+      "directors": 0.06
+    },
+    "mean_ndcg_at_5": 0.8901947009687516,
+    "mean_precision_at_3_in_judged_pool": 0.7966666666666667,
+    "mean_pairwise_accuracy": 0.7687216394716395
+  },
+  {
+    "weights": {
+      "synopsis": 0.94,
+      "genres": 0.04,
+      "directors": 0.02
+    },
+    "mean_ndcg_at_5": 0.8901928883653493,
+    "mean_precision_at_3_in_judged_pool": 0.7733333333333334,
+    "mean_pairwise_accuracy": 0.7604766899766899
+  },
+  {
+    "weights": {
+      "synopsis": 0.92,
+      "genres": 0.05,
+      "directors": 0.03
+    },
+    "mean_ndcg_at_5": 0.8901324127288106,
+    "mean_precision_at_3_in_judged_pool": 0.79,
+    "mean_pairwise_accuracy": 0.7655135975135976
+  },
+  {
+    "weights": {
+      "synopsis": 0.89,
+      "genres": 0.06,
+      "directors": 0.05
+    },
+    "mean_ndcg_at_5": 0.8896608021951176,
+    "mean_precision_at_3_in_judged_pool": 0.79,
+    "mean_pairwise_accuracy": 0.7676695804195804
+  },
+  {
+    "weights": {
+      "synopsis": 0.89,
+      "genres": 0.07,
+      "directors": 0.04
+    },
+    "mean_ndcg_at_5": 0.8895253834354618,
+    "mean_precision_at_3_in_judged_pool": 0.7866666666666667,
+    "mean_pairwise_accuracy": 0.7674337606837607
+  },
+  {
+    "weights": {
+      "synopsis": 0.87,
+      "genres": 0.07,
+      "directors": 0.06
+    },
+    "mean_ndcg_at_5": 0.8894995588663156,
+    "mean_precision_at_3_in_judged_pool": 0.7933333333333334,
+    "mean_pairwise_accuracy": 0.7684827117327118
+  },
+  {
+    "weights": {
+      "synopsis": 0.9,
+      "genres": 0.06,
+      "directors": 0.04
+    },
+    "mean_ndcg_at_5": 0.8894387692925162,
+    "mean_precision_at_3_in_judged_pool": 0.7866666666666667,
+    "mean_pairwise_accuracy": 0.7664186091686092
+  },
+  {
+    "weights": {
+      "synopsis": 0.89,
+      "genres": 0.04,
+      "directors": 0.07
+    },
+    "mean_ndcg_at_5": 0.8890863249769412,
+    "mean_precision_at_3_in_judged_pool": 0.78,
+    "mean_pairwise_accuracy": 0.7633574203574205
+  },
+  {
+    "weights": {
+      "synopsis": 0.88,
+      "genres": 0.07,
+      "directors": 0.05
+    },
+    "mean_ndcg_at_5": 0.8888725103824052,
+    "mean_precision_at_3_in_judged_pool": 0.7900000000000001,
+    "mean_pairwise_accuracy": 0.7664625097125096
+  },
+  {
+    "weights": {
+      "synopsis": 0.9,
+      "genres": 0.07,
+      "directors": 0.03
+    },
+    "mean_ndcg_at_5": 0.8888171480203289,
+    "mean_precision_at_3_in_judged_pool": 0.7900000000000001,
+    "mean_pairwise_accuracy": 0.7664625097125096
+  },
+  {
+    "weights": {
+      "synopsis": 0.88,
+      "genres": 0.06,
+      "directors": 0.06
+    },
+    "mean_ndcg_at_5": 0.8887344854426757,
+    "mean_precision_at_3_in_judged_pool": 0.7933333333333334,
+    "mean_pairwise_accuracy": 0.7656493783993785
+  },
+  {
+    "weights": {
+      "synopsis": 0.93,
+      "genres": 0.05,
+      "directors": 0.02
+    },
+    "mean_ndcg_at_5": 0.8874017967563774,
+    "mean_precision_at_3_in_judged_pool": 0.7866666666666667,
+    "mean_pairwise_accuracy": 0.7605641025641025
+  },
+  {
+    "weights": {
+      "synopsis": 0.88,
+      "genres": 0.04,
+      "directors": 0.08
+    },
+    "mean_ndcg_at_5": 0.887355846148239,
+    "mean_precision_at_3_in_judged_pool": 0.78,
+    "mean_pairwise_accuracy": 0.7624483294483295
+  }
+]

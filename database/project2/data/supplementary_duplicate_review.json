@@ -1,0 +1,75 @@
+{
+  "checked_on": "2026-12-03",
+  "scope": "Offline supplementary audit after first import; no database changes.",
+  "baseline_movies": 9204,
+  "ass4_matched_movies": 8469,
+  "unmatched_movies_checked": 735,
+  "new_movies_checked": 1500,
+  "pairs_checked": 1102500,
+  "tmdb_id_overlap_with_matched_originals": [],
+  "same_year_pairs": 0,
+  "one_year_difference_pairs": 292,
+  "normalized_title_hits": [],
+  "two_pass_duplicate_candidates": [],
+  "extra_review_candidates": [
+    {
+      "old_movieid": 7794,
+      "old_title": "Doraemon: Nobita no Supēsu Hīrōzu",
+      "old_year": 2015,
+      "tmdb_id": 810693,
+      "new_title": "Jujutsu Kaisen 0",
+      "new_original_title": "劇場版 呪術廻戦 0",
+      "new_year": 2021,
+      "director_overlap": false,
+      "possible_actor_overlap": 4,
+      "runtime_difference": 5,
+      "country_agrees": true,
+      "review_result": "different_films",
+      "review_basis": "Different franchises and story premises, corroborated with official film information.",
+      "review_sources": [
+        "https://dora-world.com/contents/2263",
+        "https://jujutsukaisen-movie.jp/news/2021_1218.html"
+      ]
+    },
+    {
+      "old_movieid": 8442,
+      "old_title": "Rurouni Kenshin: The Legend Ends",
+      "old_year": 2014,
+      "tmdb_id": 602063,
+      "new_title": "Rurouni Kenshin: The Final",
+      "new_original_title": "るろうに剣心 最終章 The Final",
+      "new_year": 2021,
+      "director_overlap": false,
+      "possible_actor_overlap": 6,
+      "runtime_difference": 3,
+      "country_agrees": true,
+      "review_result": "different_films",
+      "review_basis": "Different installments of the same franchise, corroborated with official 2014 releases and 2021 new-film announcement.",
+      "review_sources": [
+        "https://wwws.warnerbros.co.jp/rurouni-kenshin2020/news/archive5.php",
+        "https://www.amuse.co.jp/about/audiovisualcontent/?k=%E3%82%8B%E3%82%8D%E3%81%86%E3%81%AB%E5%89%A3%E5%BF%83&y1=2014&y2=2014"
+      ]
+    },
+    {
+      "old_movieid": 8443,
+      "old_title": "Rurouni Kenshin: Kyoto Inferno",
+      "old_year": 2014,
+      "tmdb_id": 602063,
+      "new_title": "Rurouni Kenshin: The Final",
+      "new_original_title": "るろうに剣心 最終章 The Final",
+      "new_year": 2021,
+      "director_overlap": false,
+      "possible_actor_overlap": 6,
+      "runtime_difference": 1,
+      "country_agrees": true,
+      "review_result": "different_films",
+      "review_basis": "Different installments of the same franchise, corroborated with official 2014 releases and 2021 new-film announcement.",
+      "review_sources": [
+        "https://www.warnerbros.co.jp/home_entertainment/yjko74b_o3gy/",
+        "https://wwws.warnerbros.co.jp/rurouni-kenshin2020/news/archive5.php"
+      ]
+    }
+  ],
+  "extra_screen_note": "Full source cast used. Name/alias overlaps are possible identity evidence, including ambiguous names; extra screen ignores year/title and requires runtime difference <=5 plus director+2 actors or country+3 actors. A flag is not a duplicate verdict.",
+  "conclusion": "No duplicate identified under the recorded checks; three extra screen flags reviewed as different films. Not a claim of exhaustive real-world identity adjudication."
+}

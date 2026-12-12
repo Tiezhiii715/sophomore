@@ -1,0 +1,10 @@
+{
+  "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+  "revision": "a75863a1a1ada69eda80f20ae26b5f40b4a823bc",
+  "input_hash": "c4db08161883531455a365fb542fe4d4148d21dc1fd87e56ff08ed6be02c3b30",
+  "dimensions": 768,
+  "dtype": "float32",
+  "prompt": "Document: ",
+  "normalization": "L2",
+  "pooling": "last-token"
+}

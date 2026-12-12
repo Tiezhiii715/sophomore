@@ -1,0 +1,95 @@
+{
+  "candidate_count": 3498,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 3404,
+      "title": "To Each His Own",
+      "year_released": 1946,
+      "score": 3.71,
+      "positive_support": 3.71,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 2,
+      "movieid": 4757,
+      "title": "Podokkhep",
+      "year_released": 2006,
+      "score": 3.65,
+      "positive_support": 3.65,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 3,
+      "movieid": 8120,
+      "title": "Lean on Me",
+      "year_released": 1989,
+      "score": 3.6,
+      "positive_support": 3.6,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 4,
+      "movieid": 2787,
+      "title": "Manderlay",
+      "year_released": 2005,
+      "score": 3.59,
+      "positive_support": 3.59,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 5,
+      "movieid": 712,
+      "title": "Dà Hóng Dēnglong Gāogāo Guà",
+      "year_released": 1991,
+      "score": 3.45,
+      "positive_support": 3.45,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 6,
+      "movieid": 7169,
+      "title": "Hái Zǐ Wáng",
+      "year_released": 1987,
+      "score": 3.43,
+      "positive_support": 3.43,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 7,
+      "movieid": 1814,
+      "title": "An Unfinished Life",
+      "year_released": 2005,
+      "score": 3.42,
+      "positive_support": 3.42,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 8,
+      "movieid": 569,
+      "title": "The King of Marvin Gardens",
+      "year_released": 1972,
+      "score": 3.4,
+      "positive_support": 3.4,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 9,
+      "movieid": 4749,
+      "title": "Ghare Baire",
+      "year_released": 1985,
+      "score": 3.28,
+      "positive_support": 3.28,
+      "negative_penalty": 0.0
+    },
+    {
+      "rank_no": 10,
+      "movieid": 3086,
+      "title": "Kaze no naka no mendori",
+      "year_released": 1948,
+      "score": 3.22,
+      "positive_support": 3.22,
+      "negative_penalty": 0.0
+    }
+  ]
+}

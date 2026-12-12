@@ -1,0 +1,44 @@
+{
+  "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+  "revision": "a75863a1a1ada69eda80f20ae26b5f40b4a823bc",
+  "input_hash": "c4db08161883531455a365fb542fe4d4148d21dc1fd87e56ff08ed6be02c3b30",
+  "dimensions": 768,
+  "dtype": "float32",
+  "prompt": "Document: ",
+  "normalization": "L2",
+  "pooling": "last-token",
+  "movies": 9951,
+  "device": "cpu",
+  "threads": 8,
+  "max_sequence_length": 8192,
+  "longest_input_tokens": 261,
+  "truncated_synopses": 0,
+  "batch_padding_max_error": 8.940696716308594e-08,
+  "unit_norm_min": 0.9999998610210524,
+  "unit_norm_max": 1.0000001528122755,
+  "snapshot_sha256": "efc39e93db03be827aa456d1367ab5d8bb628d6c736b960f869b22c36e49154b",
+  "features_sha256": "76ee3bce2250047a7473b5f6a5228882d2de504e5d64b3d837f2463a2f900add",
+  "vectors_sha256": "eca066eac2a06f8085c866a26d8a74a6edb6b98381c914e457bb8ca8fac3d31b",
+  "weights_sha256": "5963f7a6e0218b82737b77b3157ec459383088c0e089e958b6a09b2dd802f1dc",
+  "custom_code_sha256": {
+    "configuration_eurobert.py": "8737378a5cea9e6c7be0e077138d6c725fb5909ad122c979adcdcc1a005a51b3",
+    "modeling_eurobert.py": "d7d54988acaab772bbc1d4ab227937c1d20341d3f84e2eccfc39e2fddbc2fe07"
+  },
+  "preserved_file_sha256": {
+    "old_vectors": "29b00eb8d4ea77cb45416fb7c76fe873432fb23be9e64d0459144ee634a34ca8",
+    "old_manifest": "a1d3275cf61132f83386cd4cee7dede70b3f6efaa0e48b62acde013c4c70a5c8",
+    "report": "c8d9b32b9c8dfa95a426507af0b96fc5f837488e7db3d288bef21978d3102c3b"
+  },
+  "old_embedding_fingerprint": "b6c9101c53c39ae17d29a4d9a3a58610",
+  "old_feature_fingerprint": "f4bd71a4d50ee0fdd3db9d8bcc56de0a",
+  "versions": {
+    "torch": "2.15.0",
+    "transformers": "5.25.0",
+    "sentence-transformers": "6.3.0",
+    "numpy": "2.5.5"
+  },
+  "elapsed_seconds": 848.03,
+  "database_imported": true,
+  "database_column": "p2_similarity_trial20261204.features.embedding_jina",
+  "database_verified_at": "2026-12-05T02:32:20.403808+00:00"
+}

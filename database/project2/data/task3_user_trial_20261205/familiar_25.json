@@ -1,0 +1,231 @@
+{
+  "selection": "User-requested familiar classics and popular films from current project catalog; curated, not random. Replaces the original random 25 as the active elicitation list.",
+  "feedback_policy": "Only explicit like/dislike enters movie_feedback; unseen is not dislike.",
+  "movies": [
+    {
+      "sample_no": 1,
+      "movieid": 99,
+      "chinese_title": "肖申克的救赎",
+      "database_title": "The Shawshank Redemption",
+      "year": 1994,
+      "tmdb_id": "278",
+      "response": null
+    },
+    {
+      "sample_no": 2,
+      "movieid": 207,
+      "chinese_title": "阿甘正传",
+      "database_title": "Forrest Gump",
+      "year": 1994,
+      "tmdb_id": "13",
+      "response": null
+    },
+    {
+      "sample_no": 3,
+      "movieid": 100,
+      "chinese_title": "泰坦尼克号",
+      "database_title": "Titanic",
+      "year": 1997,
+      "tmdb_id": "597",
+      "response": null
+    },
+    {
+      "sample_no": 4,
+      "movieid": 1037,
+      "chinese_title": "盗梦空间",
+      "database_title": "Inception",
+      "year": 2010,
+      "tmdb_id": "27205",
+      "response": null
+    },
+    {
+      "sample_no": 5,
+      "movieid": 969,
+      "chinese_title": "星际穿越",
+      "database_title": "Interstellar",
+      "year": 2014,
+      "tmdb_id": "157336",
+      "response": null
+    },
+    {
+      "sample_no": 6,
+      "movieid": 2344,
+      "chinese_title": "楚门的世界",
+      "database_title": "The Truman Show",
+      "year": 1998,
+      "tmdb_id": "37165",
+      "response": null
+    },
+    {
+      "sample_no": 7,
+      "movieid": 2921,
+      "chinese_title": "这个杀手不太冷",
+      "database_title": "Léon: The Professional",
+      "year": 1994,
+      "tmdb_id": "101",
+      "response": null
+    },
+    {
+      "sample_no": 8,
+      "movieid": 1430,
+      "chinese_title": "千与千寻",
+      "database_title": "Sen to Chihiro no Kamikakushi",
+      "year": 2001,
+      "tmdb_id": "129",
+      "response": null
+    },
+    {
+      "sample_no": 9,
+      "movieid": 1495,
+      "chinese_title": "龙猫",
+      "database_title": "Tonari no Totoro",
+      "year": 1988,
+      "tmdb_id": "8392",
+      "response": null
+    },
+    {
+      "sample_no": 10,
+      "movieid": 7514,
+      "chinese_title": "寻梦环游记",
+      "database_title": "Coco",
+      "year": 2017,
+      "tmdb_id": "354912",
+      "response": null
+    },
+    {
+      "sample_no": 11,
+      "movieid": 1294,
+      "chinese_title": "机器人总动员",
+      "database_title": "WALL-E",
+      "year": 2008,
+      "tmdb_id": "10681",
+      "response": null
+    },
+    {
+      "sample_no": 12,
+      "movieid": 962,
+      "chinese_title": "阿凡达",
+      "database_title": "Avatar",
+      "year": 2009,
+      "tmdb_id": "19995",
+      "response": null
+    },
+    {
+      "sample_no": 13,
+      "movieid": 1216,
+      "chinese_title": "黑客帝国",
+      "database_title": "The Matrix",
+      "year": 1999,
+      "tmdb_id": "603",
+      "response": null
+    },
+    {
+      "sample_no": 14,
+      "movieid": 4120,
+      "chinese_title": "功夫",
+      "database_title": "Gung¹ Fu¹",
+      "year": 2004,
+      "tmdb_id": "9470",
+      "response": null
+    },
+    {
+      "sample_no": 15,
+      "movieid": 9011,
+      "chinese_title": "霸王别姬",
+      "database_title": "Bàwáng Bié Jí",
+      "year": 1993,
+      "tmdb_id": "10997",
+      "response": null
+    },
+    {
+      "sample_no": 16,
+      "movieid": 980,
+      "chinese_title": "让子弹飞",
+      "database_title": "Ràng Zǐ Dàn Fēi",
+      "year": 2010,
+      "tmdb_id": "51533",
+      "response": null
+    },
+    {
+      "sample_no": 17,
+      "movieid": 10191,
+      "chinese_title": "流浪地球2",
+      "database_title": "流浪地球2",
+      "year": 2023,
+      "tmdb_id": "842675",
+      "response": null
+    },
+    {
+      "sample_no": 18,
+      "movieid": 9002,
+      "chinese_title": "活着",
+      "database_title": "Huózhe",
+      "year": 1994,
+      "tmdb_id": "31439",
+      "response": null
+    },
+    {
+      "sample_no": 19,
+      "movieid": 9082,
+      "chinese_title": "卧虎藏龙",
+      "database_title": "Wò Hǔ Cáng Lóng",
+      "year": 2000,
+      "tmdb_id": "146",
+      "response": null
+    },
+    {
+      "sample_no": 20,
+      "movieid": 7237,
+      "chinese_title": "唐人街探案",
+      "database_title": "Táng Rén Jiē Tàn Àn",
+      "year": 2015,
+      "tmdb_id": "373200",
+      "response": null
+    },
+    {
+      "sample_no": 21,
+      "movieid": 7369,
+      "chinese_title": "夏洛特烦恼",
+      "database_title": "Xià Luò Tè Fánnǎo",
+      "year": 2015,
+      "tmdb_id": "362682",
+      "response": null
+    },
+    {
+      "sample_no": 22,
+      "movieid": 10414,
+      "chinese_title": "哪吒之魔童闹海",
+      "database_title": "哪吒之魔童闹海",
+      "year": 2025,
+      "tmdb_id": "980477",
+      "response": null
+    },
+    {
+      "sample_no": 23,
+      "movieid": 10641,
+      "chinese_title": "飞驰人生2",
+      "database_title": "飞驰人生2",
+      "year": 2024,
+      "tmdb_id": "1228891",
+      "response": null
+    },
+    {
+      "sample_no": 24,
+      "movieid": 10642,
+      "chinese_title": "热辣滚烫",
+      "database_title": "热辣滚烫",
+      "year": 2024,
+      "tmdb_id": "1229349",
+      "response": null
+    },
+    {
+      "sample_no": 25,
+      "movieid": 10684,
+      "chinese_title": "抓娃娃",
+      "database_title": "抓娃娃",
+      "year": 2024,
+      "tmdb_id": "1299537",
+      "response": null
+    }
+  ]
+}

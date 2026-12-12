@@ -1,0 +1,211 @@
+{
+  "movie": {
+    "id": 535167,
+    "title": "The Wandering Earth",
+    "original_title": "流浪地球",
+    "year": 2019,
+    "release_date": "2019-02-05",
+    "overview": "When the Sun begins to expand in such a way that it will inevitably engulf and destroy the Earth in a hundred years, united mankind finds a way to avoid extinction by propelling the planet out of the Solar System using gigantic engines, moving it to a new home located four light years away, an epic journey that will last thousands of years.",
+    "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+    "genres": "[{\"id\": 878, \"name\": \"Science Fiction\"}, {\"id\": 28, \"name\": \"Action\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+    "directors": "[1100748]",
+    "actors": "[78871, 2082186, 565344, 70437, 2113005, 1089502, 1545797, 1724348, 939118, 2053974, 2232329, 2155457, 2232330, 2304099, 1724403, 17295, 1594537, 1353688, 1985026, 1982712, 1362555, 2304103, 2164955, 2151104, 1381455, 1191795, 1100748, 2304106, 2304107, 2304105, 2709822, 4851406]",
+    "runtime": 126,
+    "imdb_id": "tt7605074",
+    "language": "zh",
+    "votes": 1102,
+    "eligible": 1,
+    "all_seven_refs": 1,
+    "source_file": "movie_12_31_2025_1.jsonl"
+  },
+  "people": [
+    {
+      "id": 70437,
+      "name": "Richard Ng Man-Tat",
+      "aliases": [
+        "Wú Mèngdá ",
+        "Wu Meng Da",
+        "Wu Meng-da",
+        "Richard Ng",
+        "Uncle Tat",
+        "达叔",
+        "達叔",
+        "阿達"
+      ],
+      "search_variants": [
+        "Da Meng",
+        "Da Wu Meng",
+        "Man Tat Ng",
+        "Man Tat Richard Ng",
+        "Meng Da",
+        "Meng Da Wu",
+        "Meng da",
+        "Meng da Wu",
+        "Mèngdá Wú",
+        "Ng Man Tat",
+        "Ng Man Tat Richard",
+        "Ng Richard",
+        "Richard Ng",
+        "Richard Ng Man Tat",
+        "Richard Ng Man-Tat",
+        "Tat Ng Man",
+        "Tat Richard Ng Man",
+        "Tat Uncle",
+        "Uncle Tat",
+        "Wu Meng Da",
+        "Wu Meng da",
+        "Wu Meng-da",
+        "Wú Mèngdá",
+        "Wú Mèngdá ",
+        "da Meng",
+        "da Wu Meng",
+        "达叔",
+        "達叔",
+        "阿達"
+      ],
+      "existing_peopleid": 10670
+    },
+    {
+      "id": 78871,
+      "name": "Wu Jing",
+      "aliases": [
+        "吳京",
+        "Jacky Wu",
+        "Jacky Wu Jing",
+        "Wu Jing Jason",
+        "Wú Jīng",
+        "Jason Wu",
+        "吴京",
+        "Ngô Kinh",
+        "Wu Jing"
+      ],
+      "search_variants": [
+        "Jacky Wu",
+        "Jacky Wu Jing",
+        "Jason Jing",
+        "Jason Wu",
+        "Jason Wu Jing",
+        "Jing Jacky Wu",
+        "Jing Jason",
+        "Jing Jason Wu",
+        "Jing Wu",
+        "Jīng Wú",
+        "Kinh Ngô",
+        "Ngô Kinh",
+        "Wu Jacky",
+        "Wu Jason",
+        "Wu Jing",
+        "Wu Jing Jacky",
+        "Wu Jing Jason",
+        "Wú Jīng",
+        "吳京",
+        "吴京"
+      ],
+      "existing_peopleid": 6997
+    },
+    {
+      "id": 565344,
+      "name": "Li Guangjie",
+      "aliases": [
+        "Li Guang-Jie",
+        "Guangjie Li",
+        "Lý Quang Khiết"
+      ],
+      "search_variants": [
+        "Guang Jie",
+        "Guang Jie Li",
+        "Guangjie Li",
+        "Jie Guang",
+        "Jie Li Guang",
+        "Khiết Lý Quang",
+        "Khiết Quang",
+        "Li Guang Jie",
+        "Li Guang-Jie",
+        "Li Guangjie",
+        "Lý Quang Khiết",
+        "Quang Khiết",
+        "Quang Khiết Lý"
+      ],
+      "existing_peopleid": 8600
+    },
+    {
+      "id": 1100748,
+      "name": "Frant Gwo",
+      "aliases": [
+        "郭帆",
+        "Guo Fan",
+        "Fan Guo"
+      ],
+      "search_variants": [
+        "Fan Guo",
+        "Frant Gwo",
+        "Guo Fan",
+        "Gwo Frant",
+        "郭帆"
+      ],
+      "existing_peopleid": 18213
+    },
+    {
+      "id": 2082186,
+      "name": "Qu Chuxiao",
+      "aliases": [
+        "屈楚萧",
+        "Qu Chu Xiao ",
+        "Chuxiao Qu",
+        "굴초소",
+        "Qu Chuxiao"
+      ],
+      "search_variants": [
+        "Chu Xiao",
+        "Chu Xiao Qu",
+        "Chuxiao Qu",
+        "Qu Chu Xiao",
+        "Qu Chu Xiao ",
+        "Qu Chuxiao",
+        "Xiao Chu",
+        "Xiao Qu Chu",
+        "屈楚萧",
+        "굴초소"
+      ],
+      "existing_peopleid": null
+    },
+    {
+      "id": 2113005,
+      "name": "Zhao Jinmai",
+      "aliases": [
+        "Zhao Jin Mai",
+        " Angel Zhao"
+      ],
+      "search_variants": [
+        " Angel Zhao",
+        "Angel Zhao",
+        "Jin Mai",
+        "Jin Mai Zhao",
+        "Jinmai Zhao",
+        "Mai Jin",
+        "Mai Zhao Jin",
+        "Zhao Angel",
+        "Zhao Jin Mai",
+        "Zhao Jinmai"
+      ],
+      "existing_peopleid": null
+    }
+  ],
+  "actor_ids": [
+    78871,
+    2082186,
+    565344,
+    70437,
+    2113005
+  ],
+  "director_ids": [
+    1100748
+  ],
+  "cast_scope": "five leading cast members from source order; complete cast not claimed",
+  "resolution_notes": {
+    "70437": "Reuse peopleid10670 (Man Tat Ng, born1952). A second old spelling10671 is left untouched; no duplicate person is created or merged.",
+    "565344": "Unique full-name alias match to Guangjie Li, born1981; attach TMDB ID to existing row.",
+    "2082186": "No external/name/alias match found; create one externally identified record.",
+    "2113005": "No external/name/alias match found; create one externally identified record."
+  }
+}

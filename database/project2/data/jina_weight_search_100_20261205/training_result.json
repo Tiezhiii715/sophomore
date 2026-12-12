@@ -1,0 +1,80 @@
+{
+  "frozen_at": "2026-12-05T11:26:02.979744+08:00",
+  "model": "jinaai/jina-embeddings-v5-text-nano-text-matching",
+  "training_queries": 100,
+  "frozen_judgments": 600,
+  "grid_settings": 5151,
+  "search_range": "All nonnegative integer-percent triples summing to 100%; also report the original restricted 506-setting grid.",
+  "tie_breaking": "NDCG@5 DESC; pairwise accuracy DESC; L1 distance to 73/18/9 ASC; synopsis weight DESC; director weight ASC.",
+  "baseline": {
+    "weights": {
+      "synopsis": 0.73,
+      "genres": 0.18,
+      "directors": 0.09
+    },
+    "mean_ndcg_at_5": 0.868746840615869,
+    "mean_precision_at_3_in_judged_pool": 0.7866666666666667,
+    "mean_pairwise_accuracy": 0.7446078088578088
+  },
+  "selected": {
+    "weights": {
+      "synopsis": 0.91,
+      "genres": 0.04,
+      "directors": 0.05
+    },
+    "mean_ndcg_at_5": 0.8928065035011763,
+    "mean_precision_at_3_in_judged_pool": 0.7766666666666666,
+    "mean_pairwise_accuracy": 0.7648201243201244
+  },
+  "same_restricted_grid_best": {
+    "weights": {
+      "synopsis": 0.91,
+      "genres": 0.04,
+      "directors": 0.05
+    },
+    "mean_ndcg_at_5": 0.8928065035011763,
+    "mean_precision_at_3_in_judged_pool": 0.7766666666666666,
+    "mean_pairwise_accuracy": 0.7648201243201244
+  },
+  "synopsis_only": {
+    "weights": {
+      "synopsis": 1.0,
+      "genres": 0.0,
+      "directors": 0.0
+    },
+    "mean_ndcg_at_5": 0.8626914901394058,
+    "mean_precision_at_3_in_judged_pool": 0.7366666666666667,
+    "mean_pairwise_accuracy": 0.7133451825951828
+  },
+  "training_ndcg_gain": 0.024059662885307285,
+  "queries_improved": 43,
+  "queries_unchanged": 18,
+  "queries_worsened": 39,
+  "leave_one_query_out_mean_ndcg_at_5": 0.8886008305986094,
+  "restricted_leave_one_query_out_mean_ndcg_at_5": 0.8886008305986094,
+  "fixed_baseline_mean_ndcg_at_5": 0.868746840615869,
+  "leave_one_query_out_weight_frequencies": {
+    "91/4/5": 97,
+    "90/5/5": 2,
+    "90/4/6": 1
+  },
+  "best_primary_metric_tie_count": 1,
+  "grid_settings_within_0_001_of_best": 2,
+  "original_labels_unchanged": true,
+  "database_default_weights_changed": false,
+  "independent_sklearn_verification": true,
+  "limitations": [
+    "Only the original six judged candidates per query are ranked; this is not full-catalog accuracy.",
+    "Reference judgments were made by the assistant and sampled using the old model.",
+    "Leave-one-query-out is an internal stability check; all 100 films have already been reused for model comparison.",
+    "The best weights are specific to these labels and the integer-percent grid; no universal optimum is claimed."
+  ],
+  "preserved_sha256": {
+    "data\\weight_search_100_20261205\\frozen_config.json": "394b46478279c92bf8d5590b2b1ffcfdf08ca641de1f00bfca08be6135e7c797",
+    "data\\weight_search_100_20261205\\frozen_judgments.json": "5cc3e19c3cc794a6dd70f9340f6b911bbcbe0bd20e32d8f676dda964b83f5194",
+    "data\\weight_search_100_20261205\\training_result.json": "e8a864cd09950ba121507265f9d2f75d66341f2e6d08dc7c36bf04548e08f8d5",
+    "report.md": "c8d9b32b9c8dfa95a426507af0b96fc5f837488e7db3d288bef21978d3102c3b",
+    "data\\similarity_trial_20261204\\synopsis_vectors.npy": "29b00eb8d4ea77cb45416fb7c76fe873432fb23be9e64d0459144ee634a34ca8",
+    "data\\jina_vectors_20261205\\synopsis_vectors_jina.npy": "eca066eac2a06f8085c866a26d8a74a6edb6b98381c914e457bb8ca8fac3d31b"
+  }
+}

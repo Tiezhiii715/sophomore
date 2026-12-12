@@ -1,0 +1,49 @@
+{
+  "memberid": 12,
+  "genre_multiplier": 0.5,
+  "overall_weights_unchanged": {
+    "genres": 0.04,
+    "synopsis": 0.91,
+    "directors": 0.05
+  },
+  "top10_overlap_with_0_4": 9,
+  "new_top10_movieids": [
+    9889
+  ],
+  "dropped_top10_movieids": [
+    9262
+  ],
+  "highest_ranked_romance_movies": [
+    {
+      "rank": 12,
+      "movieid": 5760,
+      "title": "The Constant Nymph",
+      "score": 1.555
+    },
+    {
+      "rank": 15,
+      "movieid": 74,
+      "title": "Orfeu Negro",
+      "score": 1.535
+    },
+    {
+      "rank": 16,
+      "movieid": 5050,
+      "title": "Shakespeare Wallah",
+      "score": 1.535
+    },
+    {
+      "rank": 21,
+      "movieid": 143,
+      "title": "Devdas",
+      "score": 1.425
+    },
+    {
+      "rank": 22,
+      "movieid": 255,
+      "title": "Abismos de pasión",
+      "score": 1.405
+    }
+  ],
+  "status": "local_trial_not_adopted"
+}

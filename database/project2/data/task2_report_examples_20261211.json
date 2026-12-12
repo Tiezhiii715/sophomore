@@ -1,0 +1,1094 @@
+{
+  "method": "Offline NumPy recomputation from the original 9951-film snapshot; not a new SQL database run.",
+  "weights": {
+    "synopsis": 0.91,
+    "genres": 0.04,
+    "directors": 0.05
+  },
+  "drama_excluded": false,
+  "catalog_movies": 9951,
+  "snapshot_file": "jina_vectors_20261205/source_snapshot.csv",
+  "snapshot_sha256": "efc39e93db03be827aa456d1367ab5d8bb628d6c736b960f869b22c36e49154b",
+  "original_three_sql_case_top10_match": true,
+  "max_original_reference_score_error": 1.1102230246251565e-16,
+  "examples": [
+    {
+      "target": {
+        "title": "Inception",
+        "aliases": null,
+        "country": "gb",
+        "movieid": 1037,
+        "runtime": 148,
+        "tmdb_id": "27205",
+        "genreids": [
+          1,
+          2,
+          15
+        ],
+        "directors": [
+          {
+            "name": "Christopher Nolan",
+            "peopleid": 10768
+          }
+        ],
+        "description": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+        "year_released": 2010
+      },
+      "results": [
+        {
+          "rank_no": 1,
+          "movieid": 9478,
+          "title": "Tenet",
+          "year_released": 2020,
+          "similarity": 0.7487105374227555,
+          "synopsis_similarity": 0.7385097480836141,
+          "genre_similarity": 0.6666666666666666,
+          "director_similarity": 1.0,
+          "description": "Armed with only one word - Tenet - and fighting for the survival of the entire world, the Protagonist journeys through a twilight world of international espionage on a mission that will unfold in something beyond real time.",
+          "genreids": [
+            1,
+            15,
+            16
+          ]
+        },
+        {
+          "rank_no": 2,
+          "movieid": 8221,
+          "title": "Mission: Impossible",
+          "year_released": 1996,
+          "similarity": 0.7272650534513164,
+          "synopsis_similarity": 0.7698883371259888,
+          "genre_similarity": 0.6666666666666666,
+          "director_similarity": 0.0,
+          "description": "When Ethan Hunt, the leader of a crack espionage team whose perilous operation has gone awry with no explanation, discovers that a mole has penetrated the CIA, he's surprised to learn that he's the prime suspect. To clear his name, Hunt now must ferret out the real double agent and, in the process, even the score.",
+          "genreids": [
+            1,
+            2,
+            16
+          ]
+        },
+        {
+          "rank_no": 3,
+          "movieid": 8355,
+          "title": "Parker",
+          "year_released": 2013,
+          "similarity": 0.723427459356426,
+          "synopsis_similarity": 0.7770302502613973,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "A thief with a unique code of professional ethics is double-crossed by his crew and left for dead. Assuming a new disguise and forming an unlikely alliance with a woman on the inside, he looks to hijack the score of the crew's latest heist.",
+          "genreids": [
+            1,
+            5
+          ]
+        },
+        {
+          "rank_no": 4,
+          "movieid": 8577,
+          "title": "Swordfish",
+          "year_released": 2001,
+          "similarity": 0.7202238175242925,
+          "synopsis_similarity": 0.776802729880175,
+          "genre_similarity": 0.3333333333333333,
+          "director_similarity": 0.0,
+          "description": "Rogue agent Gabriel Shear is determined to get his mitts on $9 billion stashed in a secret Drug Enforcement Administration account. He wants the cash to fight terrorism, but lacks the computer skills necessary to hack into the government mainframe. Enter Stanley Jobson, a n'er-do-well encryption expert who can log into anything.",
+          "genreids": [
+            1,
+            5,
+            16
+          ]
+        },
+        {
+          "rank_no": 5,
+          "movieid": 8509,
+          "title": "Sneakers",
+          "year_released": 1992,
+          "similarity": 0.7186548685403696,
+          "synopsis_similarity": 0.789730624769637,
+          "genre_similarity": 0.0,
+          "director_similarity": 0.0,
+          "description": "When shadowy U.S. intelligence agents blackmail a reformed computer hacker and his eccentric team of security experts into stealing a code-breaking 'black box' from a Soviet-funded genius, they uncover a bigger conspiracy. Now, he and his 'sneakers' must save themselves and the world economy by retrieving the box from their blackmailers.",
+          "genreids": [
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "rank_no": 6,
+          "movieid": 5953,
+          "title": "Total Recall",
+          "year_released": 2012,
+          "similarity": 0.7159307375329063,
+          "synopsis_similarity": 0.7574330449079556,
+          "genre_similarity": 0.6666666666666666,
+          "director_similarity": 0.0,
+          "description": "Factory worker Doug Quaid takes a virtual mind-trip vacation with the Rekall company, opting for implanted memories of being a spy. When the procedure goes wrong, Quaid becomes a wanted man by the police and joins forces with a rebel fighter to stop the evil Chancellor Cohaagen.",
+          "genreids": [
+            1,
+            15,
+            16
+          ]
+        },
+        {
+          "rank_no": 7,
+          "movieid": 3945,
+          "title": "Circuitry Man",
+          "year_released": 1990,
+          "similarity": 0.7154042958837835,
+          "synopsis_similarity": 0.7502686073040379,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "In a future where most humans have moved underground to escape the pollution, one of the few pleasures left is a kind of narcotic in the form of chips which can be plugged directly into the brain. Lori, a female body guard steals a case of such chips and flees underground Los Angeles with Danner, a pleasure android so that they can smuggle the chips to New York. In pursuit is Plughead, a dangerous criminal so named because of the many sockets and ports which decorate his scalp so that he can test and use the chips that he is after.",
+          "genreids": [
+            1,
+            15
+          ]
+        },
+        {
+          "rank_no": 8,
+          "movieid": 1077,
+          "title": "Mission: Impossible 2",
+          "year_released": 2000,
+          "similarity": 0.7121665881803402,
+          "synopsis_similarity": 0.7532966170479929,
+          "genre_similarity": 0.6666666666666666,
+          "director_similarity": 0.0,
+          "description": "With computer genius Luther Stickell at his side and a beautiful thief on his mind, agent Ethan Hunt races across Australia and Spain to stop a former IMF agent from unleashing a genetically engineered biological weapon called Chimera. This mission, should Hunt choose to accept it, plunges him into the center of an international crisis of terrifying magnitude.",
+          "genreids": [
+            1,
+            2,
+            16
+          ]
+        },
+        {
+          "rank_no": 9,
+          "movieid": 7839,
+          "title": "Nuneneun Nun Ieneun I",
+          "year_released": 2008,
+          "similarity": 0.7107056472670944,
+          "synopsis_similarity": 0.7630502369764174,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "The devious brain behind a heist draws a top police detective, on the eve of his retirement, into an elaborate plot of robbery and revenge.",
+          "genreids": [
+            1,
+            5
+          ]
+        },
+        {
+          "rank_no": 10,
+          "movieid": 9905,
+          "title": "The Gray Man",
+          "year_released": 2022,
+          "similarity": 0.7081342740250077,
+          "synopsis_similarity": 0.7602245520950035,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "When a shadowy CIA agent uncovers damning agency secrets, he's hunted across the globe by a sociopathic rogue operative who's put a bounty on his head.",
+          "genreids": [
+            1,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "target": {
+        "title": "流浪地球2",
+        "aliases": [
+          "The Wandering Earth II"
+        ],
+        "country": "cn",
+        "movieid": 10191,
+        "runtime": 173,
+        "tmdb_id": "842675",
+        "genreids": [
+          1,
+          2,
+          15
+        ],
+        "directors": [
+          {
+            "name": "Frant Gwo",
+            "peopleid": 18213
+          }
+        ],
+        "description": "Humans built huge engines on the surface of the earth to find a new home. But the road to the universe is perilous. In order to save earth, young people once again have to step forward to start a race against time for life and death.",
+        "year_released": 2023
+      },
+      "results": [
+        {
+          "rank_no": 1,
+          "movieid": 1705,
+          "title": "Prometheus",
+          "year_released": 2012,
+          "similarity": 0.8028405211453453,
+          "synopsis_similarity": 0.8529383016249217,
+          "genre_similarity": 0.6666666666666666,
+          "director_similarity": 0.0,
+          "description": "A team of explorers discover a clue to the origins of mankind on Earth, leading them on a journey to the darkest corners of the universe. There, they must fight a terrifying battle to save the future of the human race.",
+          "genreids": [
+            2,
+            13,
+            15
+          ]
+        },
+        {
+          "rank_no": 2,
+          "movieid": 8144,
+          "title": "Lost in Space",
+          "year_released": 1998,
+          "similarity": 0.7917803987535922,
+          "synopsis_similarity": 0.834198390677454,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "The prospects for continuing life on Earth in the year 2058 are grim. So the Robinsons are launched into space to colonize Alpha Prime, the only other inhabitable planet in the galaxy. But when a stowaway sabotages the mission, the Robinsons find themselves hurtling through uncharted space.",
+          "genreids": [
+            2,
+            15
+          ]
+        },
+        {
+          "rank_no": 3,
+          "movieid": 9262,
+          "title": "Dune",
+          "year_released": 2021,
+          "similarity": 0.7917651186818682,
+          "synopsis_similarity": 0.8341815993898452,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence-a commodity capable of unlocking humanity's greatest potential-only those who can conquer their fear will survive.",
+          "genreids": [
+            2,
+            15
+          ]
+        },
+        {
+          "rank_no": 4,
+          "movieid": 9469,
+          "title": "Project Gemini",
+          "year_released": 2022,
+          "similarity": 0.7809541394633601,
+          "synopsis_similarity": 0.8402463822470391,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "After depleting Earth's resources for centuries, humankind's survival requires an exodus to outer space. An international expedition is quickly formed to find a suitable new planet, but when plans go awry, the crew is suddenly stranded without power on a strange planet, where something unimaginable lies in wait.",
+          "genreids": [
+            15,
+            16
+          ]
+        },
+        {
+          "rank_no": 5,
+          "movieid": 7845,
+          "title": "Fantastic Four",
+          "year_released": 2015,
+          "similarity": 0.7777209458653632,
+          "synopsis_similarity": 0.8106823580938056,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "Four young outsiders teleport to a dangerous universe, which alters their physical form in shocking ways. Their lives irrevocably upended, the team must learn to harness their daunting new abilities and work together to save Earth from a former friend turned enemy.",
+          "genreids": [
+            1,
+            2,
+            15
+          ]
+        },
+        {
+          "rank_no": 6,
+          "movieid": 6282,
+          "title": "Sunshine",
+          "year_released": 2007,
+          "similarity": 0.7721110668206522,
+          "synopsis_similarity": 0.830528720002305,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "Fifty years into the future, the sun is dying, and Earth is threatened by arctic temperatures. A team of astronauts is sent to revive the Sun — but the mission fails. Seven years later, a new team is sent to finish the mission as mankind’s last hope.",
+          "genreids": [
+            15,
+            16
+          ]
+        },
+        {
+          "rank_no": 7,
+          "movieid": 9546,
+          "title": "Voyagers",
+          "year_released": 2021,
+          "similarity": 0.7718803836627965,
+          "synopsis_similarity": 0.8302752220266395,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "With the future of the human race at stake, a group of young men and women -- bred for intelligence and obedience -- embark on an expedition to colonize a distant planet. When they uncover disturbing secrets about the mission, they defy their training and begin to explore their most primitive natures. As life on the ship descends into chaos, they soon become consumed by fear, lust and an insatiable hunger for power.",
+          "genreids": [
+            15,
+            16
+          ]
+        },
+        {
+          "rank_no": 8,
+          "movieid": 8020,
+          "title": "Independence Day: Resurgence",
+          "year_released": 2016,
+          "similarity": 0.7714873475522774,
+          "synopsis_similarity": 0.8038322500574476,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "We always knew they were coming back. Using recovered alien technology, the nations of Earth have collaborated on an immense defense program to protect the planet. But nothing can prepare us for the aliens’ advanced and unprecedented force. Only the ingenuity of a few brave men and women can bring our world back from the brink of extinction.",
+          "genreids": [
+            1,
+            2,
+            15
+          ]
+        },
+        {
+          "rank_no": 9,
+          "movieid": 8514,
+          "title": "Space Battleship Yamato",
+          "year_released": 2010,
+          "similarity": 0.7593617461398852,
+          "synopsis_similarity": 0.7963964065807776,
+          "genre_similarity": 0.8660254037844387,
+          "director_similarity": 0.0,
+          "description": "In 2199, five years after the Gamilons began an invasion of Earth, the planet has been ravaged by the aliens' bombs. The remnants of humanity have fled underground to escape the irradiated surface. One day, former pilot Susumu Kodai discovers a capsule sent from the planet Iscandar that tells of a device that can remove the radiation from the Earth's surface. The Earth Defense Force rebuilds the battleship Yamato with a new type of propulsion system to make the 148,000 light year trip to Iscandar in hopes of saving the Earth. Within one year, the radiation will drive the rest of humanity to extinction.",
+          "genreids": [
+            1,
+            2,
+            7,
+            15
+          ]
+        },
+        {
+          "rank_no": 10,
+          "movieid": 10355,
+          "title": "Alien: Romulus",
+          "year_released": 2024,
+          "similarity": 0.7591608881382388,
+          "synopsis_similarity": 0.8162977544172354,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "While scavenging the deep ends of a derelict space station, a group of young space colonizers come face to face with the most terrifying life form in the universe.",
+          "genreids": [
+            11,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "target": {
+        "title": "哪吒之魔童闹海",
+        "aliases": [
+          "Ne Zha 2"
+        ],
+        "country": "cn",
+        "movieid": 10414,
+        "runtime": 144,
+        "tmdb_id": "980477",
+        "genreids": [
+          1,
+          2,
+          3,
+          9
+        ],
+        "directors": [
+          {
+            "name": "Jiao Zi",
+            "peopleid": 20171
+          }
+        ],
+        "description": "After a catastrophic event leaves their bodies destroyed, Ne Zha and Ao Bing are granted a fragile second chance at life. As tensions rise between the dragon clans and celestial forces, the two must undergo a series of perilous trials that will test their bond, challenge their identities, and decide the fate of both mortals and immortals.",
+        "year_released": 2025
+      },
+      "results": [
+        {
+          "rank_no": 1,
+          "movieid": 7168,
+          "title": "Nézhà Nào Hǎi",
+          "year_released": 1979,
+          "similarity": 0.7651943312887457,
+          "synopsis_similarity": 0.7969168475700501,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "In Chentang Pass, Nezha, the magical son of General Li Jing, makes enemies with Ao Guang, the Dragon King of East Sea. When he is reported to heaven's court and his home is threatened, Nezha takes it upon himself to destroy the palace and defeat the dragons. A retelling of the classic chapters from Investiture of The Gods.",
+          "genreids": [
+            1,
+            2,
+            3,
+            9
+          ]
+        },
+        {
+          "rank_no": 2,
+          "movieid": 8926,
+          "title": "Warcraft",
+          "year_released": 2016,
+          "similarity": 0.7554818762337236,
+          "synopsis_similarity": 0.7921328132773034,
+          "genre_similarity": 0.8660254037844387,
+          "director_similarity": 0.0,
+          "description": "The peaceful realm of Azeroth stands on the brink of war as its civilization faces a fearsome race of invaders: orc warriors fleeing their dying home to colonize another. As a portal opens to connect the two worlds, one army faces destruction and the other faces extinction. From opposing sides, two heroes are set on a collision course that will decide the fate of their family, their people, and their home.",
+          "genreids": [
+            1,
+            2,
+            9
+          ]
+        },
+        {
+          "rank_no": 3,
+          "movieid": 9376,
+          "title": "Raya and the Last Dragon",
+          "year_released": 2021,
+          "similarity": 0.7546033578941739,
+          "synopsis_similarity": 0.7899189783012937,
+          "genre_similarity": 0.8944271909999159,
+          "director_similarity": 0.0,
+          "description": "Long ago, in the fantasy world of Kumandra, humans and dragons lived together in harmony. But when an evil force threatened the land, the dragons sacrificed themselves to save humanity. Now, 500 years later, that same evil has returned and it’s up to a lone warrior, Raya, to track down the legendary last dragon to restore the fractured land and its divided people.",
+          "genreids": [
+            1,
+            2,
+            3,
+            8,
+            9
+          ]
+        },
+        {
+          "rank_no": 4,
+          "movieid": 9207,
+          "title": "Avatar: Fire and Ash",
+          "year_released": 2025,
+          "similarity": 0.7544565336229023,
+          "synopsis_similarity": 0.8036950800607883,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits.",
+          "genreids": [
+            2,
+            9,
+            15
+          ]
+        },
+        {
+          "rank_no": 5,
+          "movieid": 9782,
+          "title": "Mortal Kombat Legends: Scorpion's Revenge",
+          "year_released": 2020,
+          "similarity": 0.7386195810167719,
+          "synopsis_similarity": 0.7736028185334003,
+          "genre_similarity": 0.8660254037844387,
+          "director_similarity": 0.0,
+          "description": "After the vicious slaughter of his family by stone-cold mercenary Sub-Zero, Hanzo Hasashi is exiled to the torturous Netherrealm. There, in exchange for his servitude to the sinister Quan Chi, he’s given a chance to avenge his family – and is resurrected as Scorpion, a lost soul bent on revenge. Back on Earthrealm, Lord Raiden gathers a team of elite warriors – Shaolin monk Liu Kang, Special Forces officer Sonya Blade and action star Johnny Cage – an unlikely band of heroes with one chance to save humanity. To do this, they must defeat Shang Tsung’s horde of Outworld gladiators and reign over the Mortal Kombat tournament.",
+          "genreids": [
+            1,
+            3,
+            9
+          ]
+        },
+        {
+          "rank_no": 6,
+          "movieid": 2173,
+          "title": "Lóng Zhī Gǔ Pò Xiǎo Qí Bīng",
+          "year_released": 2014,
+          "similarity": 0.7375893381347207,
+          "synopsis_similarity": 0.7794561174585262,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "For years, the land of Altera has observed an uneasy peace between the humans, the elves, and the beasts who are loyal to the legendary Black Dragon. But when the dragon wakes from its hibernation, mobilizing a force of beasts to make war, a small band of humans and elves unite in a search for the secret road to the dragon’s lair.",
+          "genreids": [
+            3,
+            9
+          ]
+        },
+        {
+          "rank_no": 7,
+          "movieid": 10195,
+          "title": "The Seven Deadly Sins: Cursed by Light",
+          "year_released": 2021,
+          "similarity": 0.7264641157695491,
+          "synopsis_similarity": 0.7672305983759199,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "With the help of the \"Dragon Sin of Wrath\" Meliodas and the worst rebels in history, the Seven Deadly Sins, the \"Holy War\", in which four races, including Humans, Goddesses, Fairies and Giants fought against the Demons, is finally over. At the cost of the \"Lion Sin of Pride\" Escanor's life, the Demon King was defeated and the world regained peace. After that, each of the Sins take their own path.",
+          "genreids": [
+            3,
+            9
+          ]
+        },
+        {
+          "rank_no": 8,
+          "movieid": 7950,
+          "title": "Hellboy II: The Golden Army",
+          "year_released": 2008,
+          "similarity": 0.7247727955908995,
+          "synopsis_similarity": 0.7653720047730083,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "Hellboy, his pyrokinetic girlfriend, Liz, and aquatic empath, Abe Sapien, face their biggest battle when an underworld elven prince plans to reclaim Earth for his magical kindred. Tired of living in the shadow of humans, Prince Nuada tries to awaken an ancient force of killing machines, the all-powerful Golden Army, to clear the way for fantasy creatures to roam free. Only Hellboy can stop the dark prince and prevent humanity's annihilation.",
+          "genreids": [
+            1,
+            9
+          ]
+        },
+        {
+          "rank_no": 9,
+          "movieid": 10596,
+          "title": "罗小黑战记 2",
+          "year_released": 2025,
+          "similarity": 0.7232893319683487,
+          "synopsis_similarity": 0.7567563910076605,
+          "genre_similarity": 0.8660254037844387,
+          "director_similarity": 0.0,
+          "description": "When an attack shatters the fragile peace between the spirit world and humanity, Hei teams up with Luye, the last disciple of his Shifu Wuxian, to expose a conspiracy that threatens both realms - and the bond they've sworn to protect.",
+          "genreids": [
+            1,
+            3,
+            9
+          ]
+        },
+        {
+          "rank_no": 10,
+          "movieid": 9771,
+          "title": "新神榜：哪吒重生",
+          "year_released": 2021,
+          "similarity": 0.7227131995904343,
+          "synopsis_similarity": 0.756123278504458,
+          "genre_similarity": 0.8660254037844387,
+          "director_similarity": 0.0,
+          "description": "While living as an ordinary deliveryman and motor racing fan, Nezha encounters old nemeses and must rediscover his powers to protect his loved ones.",
+          "genreids": [
+            1,
+            3,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "target": {
+        "title": "热辣滚烫",
+        "aliases": [
+          "Yolo"
+        ],
+        "country": "cn",
+        "movieid": 10642,
+        "runtime": 129,
+        "tmdb_id": "1229349",
+        "genreids": [
+          1,
+          4,
+          7
+        ],
+        "directors": [
+          {
+            "name": "Jia Ling",
+            "peopleid": 19321
+          }
+        ],
+        "description": "After an argument with her younger sister, Le Ying moves out on her own. She meets a boxing trainer and starts boxing.",
+        "year_released": 2024
+      },
+      "results": [
+        {
+          "rank_no": 1,
+          "movieid": 9066,
+          "title": "Guru",
+          "year_released": 2017,
+          "similarity": 0.7520738732112414,
+          "synopsis_similarity": 0.7905648461254202,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "A grumpy boxing coach takes on a young, rebellious woman under his wings and starts training her for the world championship. But their biggest battle has to be fought outside the ring.",
+          "genreids": [
+            1,
+            7
+          ]
+        },
+        {
+          "rank_no": 2,
+          "movieid": 9888,
+          "title": "Bruised",
+          "year_released": 2021,
+          "similarity": 0.7165028823989532,
+          "synopsis_similarity": 0.7619877710234815,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "Jackie Justice is a mixed martial arts fighter who leaves the sport in disgrace. Down on her luck and simmering with rage and regret years after the fight, she's coaxed into a brutal underground fight by her manager and boyfriend Desi and grabs the attention of a fight league promoter who promises Jackie a life back in the Octagon. But the road to redemption becomes unexpectedly personal when Manny - the son she gave up as an infant - shows up at her doorstep. A triumphant story of a fighter who reclaims her power, in and out of the ring, when everyone has counted her out",
+          "genreids": [
+            7
+          ]
+        },
+        {
+          "rank_no": 3,
+          "movieid": 9052,
+          "title": "Jī Zhàn",
+          "year_released": 2013,
+          "similarity": 0.7162040983656642,
+          "synopsis_similarity": 0.7511475111302804,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "Fai, once a world champion in boxing, escapes to Macau from the loan sharks and unexpectedly encounters Qi, a young chap who is determined to win a boxing match. Fai becomes Qi's mentor and rediscovers his passion to fight not only in the ring but for his life and the cares.",
+          "genreids": [
+            1,
+            7
+          ]
+        },
+        {
+          "rank_no": 4,
+          "movieid": 10458,
+          "title": "Karate Kid: Legends",
+          "year_released": 2025,
+          "similarity": 0.7010323250468006,
+          "synopsis_similarity": 0.7410611630550923,
+          "genre_similarity": 0.6666666666666666,
+          "director_similarity": 0.0,
+          "description": "After a family tragedy, kung fu prodigy Li Fong is uprooted from his home in Beijing and forced to move to New York City with his mother. When a new friend needs his help, Li enters a karate competition – but his skills alone aren't enough. Li's kung fu teacher Mr. Han enlists original Karate Kid Daniel LaRusso for help, and Li learns a new way to fight, merging their two styles into one for the ultimate martial arts showdown.",
+          "genreids": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "rank_no": 5,
+          "movieid": 9073,
+          "title": "Chop-ok Manura",
+          "year_released": 2001,
+          "similarity": 0.676974821166066,
+          "synopsis_similarity": 0.7080384153065461,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "Eun-jin who is a living legend among the gangsters dominates the male-centered underworld wielding only a pair of her trademark blades. One day, Eun-jin finds her sister from whom she was separated at an orphanage during childhood, and her sister tells Eun-jin that her last dying wish is to see that Eun-jin gets married.",
+          "genreids": [
+            1,
+            4
+          ]
+        },
+        {
+          "rank_no": 6,
+          "movieid": 798,
+          "title": "The Champ",
+          "year_released": 1979,
+          "similarity": 0.6762949802768594,
+          "synopsis_similarity": 0.7178032631970048,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "Billy used to be a great boxer, but he's settled into a hardscrabble life that revolves around drinking, training horses, and the one bright spot in his existence — his young son, T.J. Although Billy has had custody of T.J. since his wife, Annie, left the family years ago, her return prompts a new struggle for the former fighter. Determined to hold on to his son, Billy gets back into the ring to try and recapture his past success.",
+          "genreids": [
+            7
+          ]
+        },
+        {
+          "rank_no": 7,
+          "movieid": 9820,
+          "title": "Creed III",
+          "year_released": 2023,
+          "similarity": 0.6731543626100269,
+          "synopsis_similarity": 0.7038401092010087,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "After dominating the boxing world, Adonis Creed has thrived in his career and family life. When a childhood friend and former boxing prodigy, Damian Anderson, resurfaces after serving a long sentence in prison, he is eager to prove that he deserves his shot in the ring. The face-off between former friends is more than just a fight. To settle the score, Adonis must put his future on the line to battle Damian — a fighter with nothing to lose.",
+          "genreids": [
+            1,
+            7
+          ]
+        },
+        {
+          "rank_no": 8,
+          "movieid": 7702,
+          "title": "The Challenger",
+          "year_released": 2015,
+          "similarity": 0.669516546533533,
+          "synopsis_similarity": 0.6998425091169495,
+          "genre_similarity": 0.8164965809277261,
+          "director_similarity": 0.0,
+          "description": "A legendary trainer comes out of retirement to help an underdog boxer fight his way to a better life.",
+          "genreids": [
+            1,
+            7
+          ]
+        },
+        {
+          "rank_no": 9,
+          "movieid": 6800,
+          "title": "Champion",
+          "year_released": 1949,
+          "similarity": 0.6685918427089785,
+          "synopsis_similarity": 0.7093382768586742,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "An unscrupulous boxer fights his way to the top, but eventually alienates all of the people who helped him on the way up.",
+          "genreids": [
+            7
+          ]
+        },
+        {
+          "rank_no": 10,
+          "movieid": 9755,
+          "title": "Isi & Ossi",
+          "year_released": 2020,
+          "similarity": 0.6676609659149635,
+          "synopsis_similarity": 0.7157483893367131,
+          "genre_similarity": 0.4082482904638631,
+          "director_similarity": 0.0,
+          "description": "Isi and Ossi couldn't be any more different: She's a billionaire's daughter from Heidelberg, he's a struggling boxer from the nearby town of Mannheim. But when Isi meets Ossi, the two quickly realize that they can take advantage of one another: She dates the broke boxer to provoke her parents and get them to fund a long-desired chef training in New York. He tries to rip off the rich daughter to finance his first professional boxing match. Their plans soon develop into emotional chaos that challenges everything the two believe to know about money, career and love.",
+          "genreids": [
+            4,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "target": {
+        "title": "狗阵",
+        "aliases": [
+          "Black Dog"
+        ],
+        "country": "cn",
+        "movieid": 10667,
+        "runtime": 116,
+        "tmdb_id": "1249423",
+        "genreids": [
+          7
+        ],
+        "directors": [
+          {
+            "name": "Guan Hu",
+            "peopleid": 17452
+          }
+        ],
+        "description": "On the edge of the Gobi desert in Northwest China, Lang returns to his hometown after being released from jail. While working for the local dog patrol team to clear the town of stray dogs before the Olympic Games, he strikes up an unlikely connection with a black dog. These two lonely souls embark on a journey together.",
+        "year_released": 2024
+      },
+      "results": [
+        {
+          "rank_no": 1,
+          "movieid": 9633,
+          "title": "Arthur the King",
+          "year_released": 2024,
+          "similarity": 0.7328846486446707,
+          "synopsis_similarity": 0.7742861290079217,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "Over the course of ten days and 435 miles, an unbreakable bond is forged between pro adventure racer Michael Light and a scrappy street dog companion dubbed Arthur. As the team is pushed to their outer limits of endurance in the race, Arthur redefines what victory, loyalty and friendship truly mean.",
+          "genreids": [
+            2,
+            7
+          ]
+        },
+        {
+          "rank_no": 2,
+          "movieid": 7463,
+          "title": "Red Dog",
+          "year_released": 2011,
+          "similarity": 0.7278253365486841,
+          "synopsis_similarity": 0.774430028330878,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "The legendary true story of the Red Dog who united a disparate local community while roaming the Australian outback in search of his long lost master.",
+          "genreids": [
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "rank_no": 3,
+          "movieid": 10309,
+          "title": "Rescued by Ruby",
+          "year_released": 2022,
+          "similarity": 0.6991985470054666,
+          "synopsis_similarity": 0.7372684348989063,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "Chasing his dream to join an elite K-9 unit, a state trooper partners with a fellow underdog: clever but naughty shelter pup Ruby. Based on a true story.",
+          "genreids": [
+            7,
+            8
+          ]
+        },
+        {
+          "rank_no": 4,
+          "movieid": 7525,
+          "title": "A Dog's Purpose",
+          "year_released": 2017,
+          "similarity": 0.6904209022939525,
+          "synopsis_similarity": 0.739046547773576,
+          "genre_similarity": 0.4472135954999579,
+          "director_similarity": 0.0,
+          "description": "A dog goes on quest to discover his purpose in life over the course of several lifetimes with multiple owners.",
+          "genreids": [
+            2,
+            4,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "rank_no": 5,
+          "movieid": 6675,
+          "title": "Return to Paradise",
+          "year_released": 1998,
+          "similarity": 0.6889149303190815,
+          "synopsis_similarity": 0.7316713401664796,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "Lewis, Sheriff and Tony are three friends vacationing in Malaysia. Sheriff and Tony eventually leave to pursue careers in New York, but Lewis stays behind to work with orangutans. Two years later, Sheriff and Tony learn that, because of their past actions, Lewis has been arrested for drug possession. With Lewis facing a death sentence, the friends are left with a difficult decision: return to Malaysia and split Lewis' sentence, or let him die.",
+          "genreids": [
+            7,
+            14,
+            16
+          ]
+        },
+        {
+          "rank_no": 6,
+          "movieid": 2198,
+          "title": "Eight Below",
+          "year_released": 2006,
+          "similarity": 0.6862162834736591,
+          "synopsis_similarity": 0.728705794182499,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "In the Antarctic, after an expedition with Dr. Davis McClaren, the sled dog trainer Jerry Shepherd has to leave the polar base with his colleagues due to the proximity of a heavy snow storm. He ties his dogs to be rescued after, but the mission is called-off and the dogs are left alone at their own fortune. For six months, Jerry tries to find a sponsor for a rescue mission.",
+          "genreids": [
+            2,
+            7,
+            8
+          ]
+        },
+        {
+          "rank_no": 7,
+          "movieid": 1426,
+          "title": "Sexy Beast",
+          "year_released": 2000,
+          "similarity": 0.6858681137866394,
+          "synopsis_similarity": 0.7283231901308289,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "Ex-safecracker Gal Dove has served his time behind bars and is blissfully retired to a Spanish villa paradise with a wife he adores. The idyll is shattered by the arrival of his nemesis Don Logan, intent on persuading Gal to return to London for one last big job.",
+          "genreids": [
+            5,
+            7,
+            16
+          ]
+        },
+        {
+          "rank_no": 8,
+          "movieid": 210,
+          "title": "Mies vailla menneisyyttä",
+          "year_released": 2002,
+          "similarity": 0.6815892006679787,
+          "synopsis_similarity": 0.7236210878026305,
+          "genre_similarity": 0.5773502691896258,
+          "director_similarity": 0.0,
+          "description": "Arriving in Helsinki, a nameless man is beaten within an inch of his life by thugs, miraculously recovering only to find that he has completely lost his memory. Back on the streets, he attempts to begin again from zero, befriending a moody dog and becoming besotted with a Salvation Army volunteer.",
+          "genreids": [
+            4,
+            7,
+            14
+          ]
+        },
+        {
+          "rank_no": 9,
+          "movieid": 6919,
+          "title": "Greyfriars Bobby",
+          "year_released": 1961,
+          "similarity": 0.6812492408137071,
+          "synopsis_similarity": 0.7175439226002693,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "In Scotland 1865, An old shepherd and his little Skye terrier go to Edinburgh. But when the shepherd dies of pneumonia, the dog remains faithful to his master, refuses to be adopted by anyone, and takes to sleeping on his master's grave in the Greyfriars kirkyard, despite a caretaker with a \"no dogs\" rule. And when Bobby is taken up for being unlicensed, it's up to the children of Edinburgh and the Lord Provost to decide what's to be done.",
+          "genreids": [
+            7,
+            8
+          ]
+        },
+        {
+          "rank_no": 10,
+          "movieid": 1154,
+          "title": "White Fang",
+          "year_released": 1991,
+          "similarity": 0.6780262543625363,
+          "synopsis_similarity": 0.7231057740247651,
+          "genre_similarity": 0.5,
+          "director_similarity": 0.0,
+          "description": "Jack London's classic adventure story about the friendship developed between a Yukon gold hunter and the mixed dog-wolf he rescues from the hands of a man who mistreats him.",
+          "genreids": [
+            1,
+            2,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "target": {
+        "title": "We Feed the World",
+        "aliases": null,
+        "country": "at",
+        "movieid": 252,
+        "runtime": 96,
+        "tmdb_id": "11214",
+        "genreids": [
+          6
+        ],
+        "directors": [
+          {
+            "name": "Erwin Wagenhofer",
+            "peopleid": 15220
+          }
+        ],
+        "description": "A documentary that exposes the shocking truths behind industrial food production and food wastage, focusing on fishing, livestock and crop farming. A must-see for anyone interested in the true cost of the food on their plate.",
+        "year_released": 2005
+      },
+      "results": [
+        {
+          "rank_no": 1,
+          "movieid": 2749,
+          "title": "The Song of Ceylon",
+          "year_released": 1934,
+          "similarity": 0.7211422868145149,
+          "synopsis_similarity": 0.7485080074884778,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "Ambitious documentary chronicling the cultural life and religious customs of the Sinhalese and the effects of advanced industrialism on such customs.",
+          "genreids": [
+            6
+          ]
+        },
+        {
+          "rank_no": 2,
+          "movieid": 10098,
+          "title": "Seaspiracy",
+          "year_released": 2021,
+          "similarity": 0.7051027999835934,
+          "synopsis_similarity": 0.7437566249847598,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "Passionate about ocean life, a filmmaker sets out to document the harm that humans do to marine species — and uncovers an alarming global conspiracy.",
+          "genreids": [
+            5,
+            6
+          ]
+        },
+        {
+          "rank_no": 3,
+          "movieid": 2652,
+          "title": "Man of Aran",
+          "year_released": 1934,
+          "similarity": 0.702901781586333,
+          "synopsis_similarity": 0.7284634962487175,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "A documentary on the life of the people of  the Aran Islands, who were believed to contain the essence of the ancient Irish life, represented by a pure uncorrupted peasant existence centred around the struggle between man and his hostile but magnificent surroundings. A blend of documentary and fictional narrative, the film captures the everyday trials of life on Ireland's unforgiving Aran Islands.",
+          "genreids": [
+            6
+          ]
+        },
+        {
+          "rank_no": 4,
+          "movieid": 2755,
+          "title": "Nanook of the North",
+          "year_released": 1922,
+          "similarity": 0.6999369237485424,
+          "synopsis_similarity": 0.7380798379132752,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "This pioneering documentary film depicts the lives of the indigenous Inuit people of Canada's northern Quebec region. Although the production contains some fictional elements, it vividly shows how its resourceful subjects survive in such a harsh climate, revealing how they construct their igloo homes and find food by hunting and fishing. The film also captures the beautiful, if unforgiving, frozen landscape of the Great White North, far removed from conventional civilization.",
+          "genreids": [
+            6,
+            7
+          ]
+        },
+        {
+          "rank_no": 5,
+          "movieid": 3115,
+          "title": "The Plow That Broke the Plains",
+          "year_released": 1936,
+          "similarity": 0.6977020475630595,
+          "synopsis_similarity": 0.7227495028165488,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "A documentary about what happened to the Great Plains of the United States and Canada when uncontrolled farming destroyed the soil and led to the Dust Bowl.",
+          "genreids": [
+            6
+          ]
+        },
+        {
+          "rank_no": 6,
+          "movieid": 3128,
+          "title": "Inside Job",
+          "year_released": 2010,
+          "similarity": 0.69200569052951,
+          "synopsis_similarity": 0.7293641970132396,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "A film that exposes the shocking truth behind the economic crisis of 2008. The global financial meltdown, at a cost of over $20 trillion, resulted in millions of people losing their homes and jobs. Through extensive research and interviews with major financial insiders, politicians and journalists, Inside Job traces the rise of a rogue industry and unveils the corrosive relationships which have corrupted politics, regulation and academia.",
+          "genreids": [
+            5,
+            6
+          ]
+        },
+        {
+          "rank_no": 7,
+          "movieid": 9947,
+          "title": "American Murder: The Family Next Door",
+          "year_released": 2020,
+          "similarity": 0.6908535132664592,
+          "synopsis_similarity": 0.7152236409521529,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "Using raw, firsthand footage, this documentary examines the disappearance of Shanann Watts and her children, and the terrible events that followed.",
+          "genreids": [
+            6
+          ]
+        },
+        {
+          "rank_no": 8,
+          "movieid": 1802,
+          "title": "In The Beginning There Was Light",
+          "year_released": 2010,
+          "similarity": 0.6846694262979148,
+          "synopsis_similarity": 0.7084279409867196,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "This documentary investigates the mysterious phenomenon of \"Breatharianism\".",
+          "genreids": [
+            6
+          ]
+        },
+        {
+          "rank_no": 9,
+          "movieid": 2645,
+          "title": "The Spanish Earth",
+          "year_released": 1937,
+          "similarity": 0.6770526827460399,
+          "synopsis_similarity": 0.7000578931275163,
+          "genre_similarity": 1.0,
+          "director_similarity": 0.0,
+          "description": "Joris Ivens’s advocacy documentary for the Republican cause intercuts a besieged Madrid with a nearby village digging an irrigation canal, linking the war to bread, land, and survival. Produced by the writers’ collective Contemporary Historians, edited by Helen van Dongen, scored by Marc Blitzstein, and narrated in its U.S. version by Ernest Hemingway (after an initial Orson Welles track), it blends frontline reportage with persuasion against Franco’s forces and their German–Italian backers.",
+          "genreids": [
+            6
+          ]
+        },
+        {
+          "rank_no": 10,
+          "movieid": 764,
+          "title": "Le Monde du silence",
+          "year_released": 1956,
+          "similarity": 0.6648772336277546,
+          "synopsis_similarity": 0.6995527059124096,
+          "genre_similarity": 0.7071067811865475,
+          "director_similarity": 0.0,
+          "description": "Join renowned explorer Jacques-Yves Cousteau as he investigates aquatic habitats worldwide, showcasing whales, sharks, and diverse marine life. The film highlights the brutal realities of nature while capturing the wonder of underwater exploration, as the team ventures into previously unseen ocean depths.",
+          "genreids": [
+            2,
+            6
+          ]
+        }
+      ]
+    }
+  ]
+}

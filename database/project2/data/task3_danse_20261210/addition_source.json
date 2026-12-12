@@ -1,0 +1,426 @@
+{
+  "movies": [
+    {
+      "id": 1391021,
+      "title": "Once Upon A Time in the Middle East",
+      "original_title": "欢迎来龙餐馆",
+      "year": 2026,
+      "release_date": "",
+      "overview": "Chef Xu Fu and manager Ma Junsheng successfully run a Chinese restaurant in the Middle East, only to face the brutal reality of war breaking out.",
+      "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 35, \"name\": \"Comedy\"}, {\"id\": 10752, \"name\": \"War\"}]",
+      "directors": "[1958907]",
+      "actors": "[1519026, 3863054]",
+      "runtime": null,
+      "imdb_id": "tt34386754",
+      "language": "zh",
+      "votes": 0,
+      "eligible": 0,
+      "all_seven_refs": 0,
+      "source_file": "movie_12_31_2025_2.jsonl",
+      "chinese_title": "欢迎来龙餐馆",
+      "director_ids": [
+        1958907
+      ],
+      "actor_ids": [
+        1519026,
+        3863054
+      ],
+      "year_supplemented_from_web": true
+    },
+    {
+      "id": 543762,
+      "title": "The Crossing",
+      "original_title": "过春天",
+      "year": 2018,
+      "release_date": "2018-09-07",
+      "overview": "Studying in Hong Kong but living in Shenzhen, Peipei has spent 16 years in her life travelling between these two cities. To realize the dream of seeing snow in Japan with her bestie, Peipei joins a smuggling gang and uses her student identity to smuggle iPhones from Hong Kong to Mainland. Her family life and friendships begin to fall apart. The daily life of Peipei starts to get out of control.",
+      "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 80, \"name\": \"Crime\"}]",
+      "directors": "[4128014]",
+      "actors": "[2149028, 2091105, 2070579, 235520, 236195, 116423, 150155, 1537551]",
+      "runtime": 99,
+      "imdb_id": "tt8875366",
+      "language": "zh",
+      "votes": 34,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "过春天",
+      "director_ids": [
+        4128014
+      ],
+      "actor_ids": [
+        2149028,
+        2091105,
+        2070579,
+        235520,
+        236195
+      ],
+      "year_supplemented_from_web": false
+    },
+    {
+      "id": 695932,
+      "title": "We Made a Beautiful Bouquet",
+      "original_title": "花束みたいな恋をした",
+      "year": 2021,
+      "release_date": "2021-01-29",
+      "overview": "Two people meet each other after missing the last train home, leading to a beautiful relationship over five years.",
+      "countries": "[{\"iso_3166_1\": \"JP\", \"name\": \"Japan\"}]",
+      "genres": "[{\"id\": 10749, \"name\": \"Romance\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+      "directors": "[130646]",
+      "actors": "[585211, 1039305, 1671407, 2236358, 63694, 57736, 128481, 20332, 25652, 1421917, 2926920, 1181049, 2775963, 2187869, 2571999, 1373074, 12180, 1762667, 1738735, 3199840, 1680187, 2159313, 1398752, 1602225, 2063824, 3831192, 5606448]",
+      "runtime": 124,
+      "imdb_id": "tt11219254",
+      "language": "ja",
+      "votes": 106,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "花束般的恋爱",
+      "director_ids": [
+        130646
+      ],
+      "actor_ids": [
+        585211,
+        1039305,
+        1671407,
+        2236358,
+        63694
+      ],
+      "year_supplemented_from_web": false
+    },
+    {
+      "id": 1546855,
+      "title": "It's OK",
+      "original_title": "我，许可",
+      "year": 2026,
+      "release_date": "",
+      "overview": "Daughter Xu Ke wants to have surgery to remove the polyp from her uterus during the vacation, while her mother Hu Chunrong also plans to run away from home to escape the long-standing problems in her marriage. As the two, who both love and hurt each other, resolve to face their respective predicaments, they unexpectedly find forgiveness for each other’s fragility and imperfection in a sudden, unforeseen moment.",
+      "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 10751, \"name\": \"Family\"}]",
+      "directors": "[1149365]",
+      "actors": "[1937250, 124992, 1627281]",
+      "runtime": null,
+      "imdb_id": null,
+      "language": "zh",
+      "votes": 0,
+      "eligible": 0,
+      "all_seven_refs": 0,
+      "source_file": "movie_12_31_2025_3.jsonl",
+      "chinese_title": "我，许可",
+      "director_ids": [
+        1149365
+      ],
+      "actor_ids": [
+        1937250,
+        124992,
+        1627281
+      ],
+      "year_supplemented_from_web": true
+    },
+    {
+      "id": 44708,
+      "title": "Blue Gate Crossing",
+      "original_title": "藍色大門",
+      "year": 2002,
+      "release_date": "2002-09-27",
+      "overview": "Yueh-chen has an obsession with her classmate Shihao, but is too shy to confess to him directly. She sends in her best friend, Kerou, to act as a go-between, and Shihao ends up falling for Kerou, who is not sure what to think of him.",
+      "countries": "[{\"iso_3166_1\": \"TW\", \"name\": \"Taiwan\"}, {\"iso_3166_1\": \"FR\", \"name\": \"France\"}]",
+      "genres": "[{\"id\": 18, \"name\": \"Drama\"}, {\"id\": 10749, \"name\": \"Romance\"}]",
+      "directors": "[131295]",
+      "actors": "[64440, 85962, 131297, 1191597, 1191598, 1191600, 1183737, 1191603, 2498700, 1635003, 2498711, 1401370, 1307166, 4994202, 5417983]",
+      "runtime": 85,
+      "imdb_id": "tt0333764",
+      "language": "zh",
+      "votes": 90,
+      "eligible": 1,
+      "all_seven_refs": 1,
+      "source_file": "movie_12_31_2025_1.jsonl",
+      "chinese_title": "蓝色大门",
+      "director_ids": [
+        131295
+      ],
+      "actor_ids": [
+        64440,
+        85962,
+        131297,
+        1191597,
+        1191598
+      ],
+      "year_supplemented_from_web": false
+    }
+  ],
+  "people": [
+    {
+      "id": 1519026,
+      "name": "Teng Shen",
+      "aliases": [
+        "沈騰",
+        "شن تنگ",
+        "郝健"
+      ]
+    },
+    {
+      "id": 1958907,
+      "name": "Wen Muye",
+      "aliases": [
+        "文牧野",
+        "Muye Wen"
+      ]
+    },
+    {
+      "id": 3863054,
+      "name": "Jiang Qiming",
+      "aliases": [
+        "蒋奇明",
+        "Qiming Jiang"
+      ]
+    },
+    {
+      "id": 235520,
+      "name": "Ni Hongjie",
+      "aliases": [
+        "倪虹洁",
+        "Hongjie Ni",
+        "Ni Hongjie",
+        "نی هونگ‌جیه"
+      ]
+    },
+    {
+      "id": 2091105,
+      "name": "Sunny Sun",
+      "aliases": [
+        "孙阳",
+        "Yeung Suen",
+        "Sun Yang"
+      ]
+    },
+    {
+      "id": 236195,
+      "name": "Elena Kong Mei-Yee",
+      "aliases": [
+        "Elena Kong Mei-Yee",
+        "江美儀",
+        "Kong Mai-Yee",
+        "江美仪",
+        "Elena Kong",
+        "النا کونگ می-یی"
+      ]
+    },
+    {
+      "id": 2149028,
+      "name": "Huang Yao",
+      "aliases": [
+        "黄尧"
+      ]
+    },
+    {
+      "id": 4128014,
+      "name": "Bai Xue",
+      "aliases": [
+        "Xue Bai",
+        "白雪"
+      ]
+    },
+    {
+      "id": 2070579,
+      "name": "Carmen Tong",
+      "aliases": [
+        "Carmen Tong",
+        "Carmen Tong Ka Man",
+        "汤加文",
+        "湯加文",
+        "Tang Jia Wen",
+        "Carmen Soup",
+        "Tang Jiawen"
+      ]
+    },
+    {
+      "id": 2236358,
+      "name": "Kanata Hosoda",
+      "aliases": [
+        "ほそだ かなた",
+        "細田 佳央太"
+      ]
+    },
+    {
+      "id": 1039305,
+      "name": "Kasumi Arimura",
+      "aliases": [
+        "ありむら かすみ",
+        "有村 架純",
+        "کاسومی آریمورا"
+      ]
+    },
+    {
+      "id": 63694,
+      "name": "Joe Odagiri",
+      "aliases": [
+        "オダギリ ジョー",
+        "Jō Odagiri",
+        "小田切 譲",
+        "小田切 让",
+        "Joe Odagiri"
+      ]
+    },
+    {
+      "id": 1671407,
+      "name": "Kaya Kiyohara",
+      "aliases": [
+        "きよはら かや",
+        "清原 果耶"
+      ]
+    },
+    {
+      "id": 130646,
+      "name": "Nobuhiro Doi",
+      "aliases": [
+        "どい のぶひろ"
+      ]
+    },
+    {
+      "id": 585211,
+      "name": "Masaki Suda",
+      "aliases": [
+        "菅田 将暉",
+        "菅田 将晖",
+        "菅生 大将",
+        "Taishō Sugou",
+        "Taishou Sugou"
+      ]
+    },
+    {
+      "id": 124992,
+      "name": "Qin Hailu",
+      "aliases": [
+        "秦海璐",
+        "Amanda Qin",
+        "Qin Hai Lu",
+        "Hailu Qin",
+        "秦小青",
+        "Qin Xiao Qing",
+        "Qin Xiaoqing",
+        "秦茗俊",
+        "Qin Ming Jun",
+        "Qin Mingjun"
+      ]
+    },
+    {
+      "id": 1627281,
+      "name": "White-K",
+      "aliases": [
+        "白客",
+        "Bak Hak",
+        "White K",
+        "White. K",
+        "羅宏明 ",
+        "Luo Hong Ming",
+        "Luo Hong-ming",
+        "White.K",
+        "罗宏明"
+      ]
+    },
+    {
+      "id": 1937250,
+      "name": "Wen Qi",
+      "aliases": [
+        "Chen Wen Qi",
+        "Chen Wenqi",
+        "陳文淇",
+        "陈文淇",
+        "Vicky Chen"
+      ]
+    },
+    {
+      "id": 1149365,
+      "name": "Yang Lina",
+      "aliases": [
+        "楊荔鈉",
+        "杨荔钠",
+        "Tian-yi Yang",
+        "Lina Yang"
+      ]
+    },
+    {
+      "id": 131297,
+      "name": "Liang Yolin",
+      "aliases": [
+        "梁又琳",
+        "梁淑慧",
+        "You-lin Liang",
+        "Liang Shuhui"
+      ]
+    },
+    {
+      "id": 85962,
+      "name": "Gwei Lun-Mei",
+      "aliases": [
+        "Kwai Lun Mei ",
+        "小鎂",
+        "Gui Lun-mei",
+        "Gui Lun Mei",
+        "گوی لون-می"
+      ]
+    },
+    {
+      "id": 1191597,
+      "name": "Jessica Chau Ching",
+      "aliases": [
+        "邹静",
+        "Jing Zou",
+        "Jessica Chow Jing"
+      ]
+    },
+    {
+      "id": 1191598,
+      "name": "Ming Gin-Cheng",
+      "aliases": [
+        "明金城"
+      ]
+    },
+    {
+      "id": 64440,
+      "name": "Chen Bolin",
+      "aliases": [
+        " \t陈柏霖",
+        "Wilson Chen",
+        "Berlin Chen",
+        "陳柏霖",
+        "Chen Bolin",
+        "Wilson Chen Bo-Lin",
+        "Bolin Chen",
+        "Bo-lin Chen",
+        "Bo Lin Chen",
+        "Po Lin Chen",
+        "Po-Lin Chen",
+        "Чэнь Бо Линь",
+        "Чэнь Вэй Чжи",
+        "Chen Wei Zhi",
+        "陳韋志"
+      ]
+    },
+    {
+      "id": 131295,
+      "name": "Yee Chih-yen",
+      "aliases": [
+        "Yee Chih-Yen",
+        "易智言",
+        "Chih-yen Yee"
+      ]
+    }
+  ],
+  "cast_scope": "all source directors and first five source actors",
+  "year_supplements": {
+    "1391021": {
+      "year": 2026,
+      "source": "https://www.hbfilm.com.cn/News/2026080618464350467502"
+    },
+    "1546855": {
+      "year": 2026,
+      "source": "https://www.1905.com/mdb/film/2259016/"
+    }
+  },
+  "unknown_runtime_policy": "NULL rather than zero",
+  "imdb_missing_policy": "Do not invent IMDb ID."
+}

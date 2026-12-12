@@ -1,0 +1,28 @@
+{
+  "created_tables": [
+    "public.feedback_aspects",
+    "public.movie_feedback_aspects"
+  ],
+  "aspect_ids": {
+    "1": "内容／简介",
+    "2": "题材",
+    "3": "导演",
+    "4": "演员",
+    "5": "整体"
+  },
+  "memberid": 11,
+  "likes": 9,
+  "dislikes": 12,
+  "aspects_defaulted_to_overall": 21,
+  "feedback_unchanged": true,
+  "schema_verification": "../task3_feedback_aspects_20261206/creation_verification.json",
+  "trial_result": "recommendation_round2.json",
+  "sql_files": [
+    "../../sql/43_create_feedback_aspects.sql",
+    "../../sql/44_test_overall_rank_recommendations.sql"
+  ],
+  "k": 100,
+  "diversity_rerank": false,
+  "other_aspect_scoring": "not yet implemented in this overall-only trial",
+  "user_evaluation": "pending"
+}

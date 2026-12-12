@@ -1,0 +1,143 @@
+{
+  "memberid": 12,
+  "same_top10_membership": true,
+  "top10_overlap": 10,
+  "preferences_movies": 8,
+  "choices": 12,
+  "catalog_movies": 9966,
+  "genre_multiplier": 0.4,
+  "overall_weights_unchanged": {
+    "genres": 0.04,
+    "synopsis": 0.91,
+    "directors": 0.05
+  },
+  "persistent_rules_changed": false,
+  "feedback_for_0_1": "这次感觉还行；也喜欢爱情相关，但推荐里没有。",
+  "feedback_for_0_4": null,
+  "recommendations": [
+    {
+      "rank_no": 1,
+      "movieid": 2917,
+      "chinese_title": "星球大战2：帝国反击战",
+      "score": 2.004,
+      "previous_rank_0_1": 2,
+      "previous_score_0_1": 1.776,
+      "score_by_aspect": {
+        "4": 0.7,
+        "1": 1.0,
+        "2": 0.304
+      }
+    },
+    {
+      "rank_no": 2,
+      "movieid": 1099,
+      "chinese_title": "星球大战3：绝地归来",
+      "score": 1.994,
+      "previous_rank_0_1": 3,
+      "previous_score_0_1": 1.766,
+      "score_by_aspect": {
+        "4": 0.7,
+        "1": 0.99,
+        "2": 0.304
+      }
+    },
+    {
+      "rank_no": 3,
+      "movieid": 2280,
+      "chinese_title": "星球大战7：原力觉醒",
+      "score": 1.984,
+      "previous_rank_0_1": 4,
+      "previous_score_0_1": 1.756,
+      "score_by_aspect": {
+        "4": 0.7,
+        "1": 0.98,
+        "2": 0.304
+      }
+    },
+    {
+      "rank_no": 4,
+      "movieid": 9453,
+      "chinese_title": "魔法满屋",
+      "score": 1.88,
+      "previous_rank_0_1": 1,
+      "previous_score_0_1": 1.88,
+      "score_by_aspect": {
+        "5": 0.9,
+        "1": 0.98
+      }
+    },
+    {
+      "rank_no": 5,
+      "movieid": 1036,
+      "chinese_title": "星球大战前传3：西斯的复仇",
+      "score": 1.824,
+      "previous_rank_0_1": 5,
+      "previous_score_0_1": 1.596,
+      "score_by_aspect": {
+        "1": 1.52,
+        "2": 0.304
+      }
+    },
+    {
+      "rank_no": 6,
+      "movieid": 3938,
+      "chinese_title": "追逐繁星的孩子",
+      "score": 1.618,
+      "previous_rank_0_1": 7,
+      "previous_score_0_1": 1.387,
+      "score_by_aspect": {
+        "5": 0.72,
+        "1": 0.59,
+        "2": 0.308
+      }
+    },
+    {
+      "rank_no": 7,
+      "movieid": 7972,
+      "chinese_title": "疯狂外星人",
+      "score": 1.606,
+      "previous_rank_0_1": 8,
+      "previous_score_0_1": 1.384,
+      "score_by_aspect": {
+        "5": 0.2,
+        "2": 0.296,
+        "1": 1.11
+      }
+    },
+    {
+      "rank_no": 8,
+      "movieid": 979,
+      "chinese_title": "环太平洋",
+      "score": 1.554,
+      "previous_rank_0_1": 9,
+      "previous_score_0_1": 1.326,
+      "score_by_aspect": {
+        "1": 1.25,
+        "2": 0.304
+      }
+    },
+    {
+      "rank_no": 9,
+      "movieid": 9830,
+      "chinese_title": "外星罪孽",
+      "score": 1.524,
+      "previous_rank_0_1": 10,
+      "previous_score_0_1": 1.296,
+      "score_by_aspect": {
+        "1": 1.22,
+        "2": 0.304
+      }
+    },
+    {
+      "rank_no": 10,
+      "movieid": 9262,
+      "chinese_title": "沙丘",
+      "score": 1.49,
+      "previous_rank_0_1": 6,
+      "previous_score_0_1": 1.49,
+      "score_by_aspect": {
+        "1": 1.49
+      }
+    }
+  ]
+}

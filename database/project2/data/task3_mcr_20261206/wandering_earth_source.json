@@ -1,0 +1,183 @@
+{
+  "movie": {
+    "id": 535167,
+    "title": "The Wandering Earth",
+    "original_title": "流浪地球",
+    "year": 2019,
+    "release_date": "2019-02-05",
+    "overview": "When the Sun begins to expand in such a way that it will inevitably engulf and destroy the Earth in a hundred years, united mankind finds a way to avoid extinction by propelling the planet out of the Solar System using gigantic engines, moving it to a new home located four light years away, an epic journey that will last thousands of years.",
+    "countries": "[{\"iso_3166_1\": \"CN\", \"name\": \"China\"}]",
+    "genres": "[{\"id\": 878, \"name\": \"Science Fiction\"}, {\"id\": 28, \"name\": \"Action\"}, {\"id\": 18, \"name\": \"Drama\"}]",
+    "directors": "[1100748]",
+    "actors": "[78871, 2082186, 565344, 70437, 2113005, 1089502, 1545797, 1724348, 939118, 2053974, 2232329, 2155457, 2232330, 2304099, 1724403, 17295, 1594537, 1353688, 1985026, 1982712, 1362555, 2304103, 2164955, 2151104, 1381455, 1191795, 1100748, 2304106, 2304107, 2304105, 2709822, 4851406]",
+    "runtime": 126,
+    "imdb_id": "tt7605074",
+    "language": "zh",
+    "votes": 1102,
+    "eligible": 1,
+    "all_seven_refs": 1,
+    "source_file": "movie_12_31_2025_1.jsonl"
+  },
+  "people": [
+    {
+      "id": 17295,
+      "name": "Ning Hao",
+      "aliases": "[\"宁浩\", \"Ning Hao\", \"Hao Ning\"]"
+    },
+    {
+      "id": 70437,
+      "name": "Richard Ng Man-Tat",
+      "aliases": "[\"Wú Mèngdá \", \"Wu Meng Da\", \"Wu Meng-da\", \"Richard Ng\", \"Uncle Tat\", \"达叔\", \"達叔\", \"阿達\"]"
+    },
+    {
+      "id": 78871,
+      "name": "Wu Jing",
+      "aliases": "[\"吳京\", \"Jacky Wu\", \"Jacky Wu Jing\", \"Wu Jing Jason\", \"Wú Jīng\", \"Jason Wu\", \"吴京\", \"Ngô Kinh\", \"Wu Jing\"]"
+    },
+    {
+      "id": 565344,
+      "name": "Li Guangjie",
+      "aliases": "[\"Li Guang-Jie\", \"Guangjie Li\", \"Lý Quang Khiết\"]"
+    },
+    {
+      "id": 939118,
+      "name": "Yang Haoyu",
+      "aliases": "[\"杨皓宇\", \"Yang Hao Yu\", \"Hao Yu Yang\", \"小葛优\", \"Haoyu Yang \"]"
+    },
+    {
+      "id": 1089502,
+      "name": "Michael Kai Sui",
+      "aliases": "[\"隋凯\", \"Michael Stephen Kai Sui\", \"Mike Sui\", \"Mike 隋\", \"Mike Kai Sui\"]"
+    },
+    {
+      "id": 1100748,
+      "name": "Frant Gwo",
+      "aliases": "[\"郭帆\", \"Guo Fan\", \"Fan Guo\"]"
+    },
+    {
+      "id": 1191795,
+      "name": "Gong Geer",
+      "aliases": "[\"Gong Ge-Er\", \"Geer Gong\", \"龚格尔\", \"Gong Ge Er\"]"
+    },
+    {
+      "id": 1353688,
+      "name": "Guo Jingfei",
+      "aliases": "[\"郭京飞\", \"Jeffery\", \"گوئو جینگ‌فی\"]"
+    },
+    {
+      "id": 1362555,
+      "name": "Lu Yang",
+      "aliases": "[\"路阳\", \"Lou Yeung\", \"Yang Lu\"]"
+    },
+    {
+      "id": 1381455,
+      "name": "Wu Xiaoliang",
+      "aliases": "[]"
+    },
+    {
+      "id": 1545797,
+      "name": "Qu Jingjing",
+      "aliases": "[\"屈菁菁\", \"Qu Jing Jing\"]"
+    },
+    {
+      "id": 1594537,
+      "name": "Liu Cixin",
+      "aliases": "[\"Cixin Liu\", \"刘慈欣\"]"
+    },
+    {
+      "id": 1724348,
+      "name": "Zhang Yichi",
+      "aliases": "[\"Zhang Yi-Chi\", \"张亦驰\", \"Yichi Zhang\", \"Zhang Yi Chi\"]"
+    },
+    {
+      "id": 1724403,
+      "name": "Lei Jiayin",
+      "aliases": "[\"雷佳音\", \"Lei Jia Yin\", \"雷子(昵称)\", \"Jiayin Lei\", \"لی جیاین\"]"
+    },
+    {
+      "id": 1982712,
+      "name": "Zhang Zixian",
+      "aliases": "[\"张子贤\", \"Zhang Zi-xian\", \"Zixian Zhang\", \"張子賢\", \"Zhang Zi Xian\"]"
+    },
+    {
+      "id": 1985026,
+      "name": "Wang Zhi",
+      "aliases": "[\"王智\", \"王紫瑄\", \"Wang Zi Xuan\", \"Wang Zixuan\", \" 瑄瑄\", \"Xuan Xuan\"]"
+    },
+    {
+      "id": 2053974,
+      "name": "Arkady Sharogradsky",
+      "aliases": "[\"Arkadiy Sharogradskiy\", \"Arkady Sharogradskiy\", \"Arkadi Sharogradskiy\", \"Arkadiy Sharogradsky\", \"Arkadiy Sharogradski\", \"阿尔卡基·沙罗格拉茨基\"]"
+    },
+    {
+      "id": 2082186,
+      "name": "Qu Chuxiao",
+      "aliases": "[\"屈楚萧\", \"Qu Chu Xiao \", \"Chuxiao Qu\", \"굴초소\", \"Qu Chuxiao\"]"
+    },
+    {
+      "id": 2113005,
+      "name": "Zhao Jinmai",
+      "aliases": "[\"Zhao Jin Mai\", \" Angel Zhao\"]"
+    },
+    {
+      "id": 2151104,
+      "name": "Rao Xiaozhi",
+      "aliases": "[\"Xiaozhi Rao\", \"Жао Сяочжи\", \"饶晓志\", \"Rao Xiaozhi\"]"
+    },
+    {
+      "id": 2155457,
+      "name": "Yang Yi",
+      "aliases": "[\"\\t杨轶\", \"Yi Yang\", \"Dương Dật\"]"
+    },
+    {
+      "id": 2164955,
+      "name": "Zhang Xiaobei",
+      "aliases": "[\"Xiaobei Zhang\", \"张勇\", \"张小北\"]"
+    },
+    {
+      "id": 2232329,
+      "name": "Li Hongchen",
+      "aliases": "[\"Hongchen Li\"]"
+    },
+    {
+      "id": 2232330,
+      "name": "Jiang Zhigang",
+      "aliases": "[\"Zhigang Jiang\", \"Jiang Zhigang\", \"姜志刚\", \"蒋志刚\", \"John Jiang\", \"Jiang Zikun\"]"
+    },
+    {
+      "id": 2304099,
+      "name": "Zhang Huan",
+      "aliases": "[\"张欢\", \"Jason Zhang\"]"
+    },
+    {
+      "id": 2304103,
+      "name": "Zhang Ning",
+      "aliases": "[\"张宁\"]"
+    },
+    {
+      "id": 2304105,
+      "name": "Tao Luoyi",
+      "aliases": "[\"陶珞依\"]"
+    },
+    {
+      "id": 2304106,
+      "name": "Guo Hexuan",
+      "aliases": "[\"郭赫轩\", \"Guo He Xuan\", \"郭赫軒\"]"
+    },
+    {
+      "id": 2304107,
+      "name": "Li Zhuozhao",
+      "aliases": "[\"Zhuozhao Li\"]"
+    },
+    {
+      "id": 2709822,
+      "name": "Zhang Aiqin",
+      "aliases": "[\"Egghead\", \"Aiqin Zhang\", \"Chinese Eggman\", \"Zhang Ai Qin\"]"
+    },
+    {
+      "id": 4851406,
+      "name": "Li Peidong",
+      "aliases": "[\"Peidong Li \", \"Ли Пэй Дун\", \"Li Pei Dong\", \"李沛东\"]"
+    }
+  ]
+}

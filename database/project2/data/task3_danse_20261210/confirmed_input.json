@@ -1,0 +1,594 @@
+{
+  "memberid": 14,
+  "user_name": "danse",
+  "status": "applied_and_verified",
+  "movies": [
+    {
+      "sample_no": 1,
+      "chinese_title": "沙丘",
+      "year": 2021,
+      "tmdb_id": 438631,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {},
+      "movieid": 9262
+    },
+    {
+      "sample_no": 2,
+      "chinese_title": "爱在黎明破晓前",
+      "year": 1995,
+      "tmdb_id": 76,
+      "liked": true,
+      "aspect_flags": "++++",
+      "named_people": {
+        "4": [
+          "Julie Delpy"
+        ]
+      },
+      "movieid": 3608
+    },
+    {
+      "sample_no": 3,
+      "chinese_title": "让子弹飞",
+      "year": 2010,
+      "tmdb_id": 51533,
+      "liked": true,
+      "aspect_flags": "+++?",
+      "named_people": {},
+      "movieid": 980
+    },
+    {
+      "sample_no": 4,
+      "chinese_title": "浪浪山的小妖怪",
+      "year": 2025,
+      "tmdb_id": 1304434,
+      "liked": false,
+      "aspect_flags": "-+-+",
+      "named_people": {},
+      "movieid": 10687
+    },
+    {
+      "sample_no": 5,
+      "chinese_title": "欢迎来龙餐馆",
+      "year": 2026,
+      "tmdb_id": 1391021,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {
+        "4": [
+          "沈腾",
+          "蒋奇明"
+        ]
+      },
+      "movieid": 10720
+    },
+    {
+      "sample_no": 6,
+      "chinese_title": "过春天",
+      "year": 2018,
+      "tmdb_id": 543762,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {},
+      "movieid": 10721
+    },
+    {
+      "sample_no": 7,
+      "chinese_title": "情书",
+      "year": 1995,
+      "tmdb_id": 47002,
+      "liked": false,
+      "aspect_flags": "-++?",
+      "named_people": {},
+      "movieid": 10708
+    },
+    {
+      "sample_no": 8,
+      "chinese_title": "阿凡达3",
+      "year": 2025,
+      "tmdb_id": 83533,
+      "liked": false,
+      "aspect_flags": "-+--",
+      "named_people": {},
+      "movieid": 9207
+    },
+    {
+      "sample_no": 9,
+      "chinese_title": "末路狂花",
+      "year": 1991,
+      "tmdb_id": 1541,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {},
+      "movieid": 803
+    },
+    {
+      "sample_no": 10,
+      "chinese_title": "好东西",
+      "year": 2024,
+      "tmdb_id": 1260951,
+      "liked": true,
+      "aspect_flags": "++++",
+      "named_people": {
+        "3": [
+          "邵艺辉"
+        ],
+        "4": [
+          "宋佳",
+          "钟楚曦"
+        ]
+      },
+      "movieid": 10670
+    },
+    {
+      "sample_no": 11,
+      "chinese_title": "花束般的恋爱",
+      "year": 2021,
+      "tmdb_id": 695932,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {
+        "4": [
+          "有村架纯",
+          "菅田将晖"
+        ]
+      },
+      "movieid": 10722
+    },
+    {
+      "sample_no": 12,
+      "chinese_title": "还有明天",
+      "year": 2023,
+      "tmdb_id": 1026227,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {},
+      "movieid": 10477
+    },
+    {
+      "sample_no": 13,
+      "chinese_title": "哪吒之魔童闹海",
+      "year": 2025,
+      "tmdb_id": 980477,
+      "liked": false,
+      "aspect_flags": "----",
+      "named_people": {
+        "3": [
+          "饺子"
+        ]
+      },
+      "movieid": 10414
+    },
+    {
+      "sample_no": 14,
+      "chinese_title": "哪吒闹海",
+      "year": 1979,
+      "tmdb_id": 74037,
+      "liked": true,
+      "aspect_flags": "++++",
+      "named_people": {},
+      "movieid": 7168
+    },
+    {
+      "sample_no": 15,
+      "chinese_title": "我，许可",
+      "year": 2026,
+      "tmdb_id": 1546855,
+      "liked": false,
+      "aspect_flags": "-+?+",
+      "named_people": {
+        "4": [
+          "文淇"
+        ]
+      },
+      "movieid": 10723
+    },
+    {
+      "sample_no": 16,
+      "chinese_title": "蓝色大门",
+      "year": 2002,
+      "tmdb_id": 44708,
+      "liked": true,
+      "aspect_flags": "++??",
+      "named_people": {},
+      "movieid": 10724
+    },
+    {
+      "sample_no": 17,
+      "chinese_title": "律政俏佳人",
+      "year": 2001,
+      "tmdb_id": 8835,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {},
+      "movieid": 6812
+    },
+    {
+      "sample_no": 18,
+      "chinese_title": "血观音",
+      "year": 2017,
+      "tmdb_id": 478804,
+      "liked": true,
+      "aspect_flags": "++?+",
+      "named_people": {},
+      "movieid": 9187
+    }
+  ],
+  "normalized_choices": [
+    {
+      "movieid": 9262,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9262,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9262,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 3608,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 3608,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 3608,
+      "aspectid": 3,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 3608,
+      "aspectid": 4,
+      "peopleid": 3522,
+      "liked": true
+    },
+    {
+      "movieid": 980,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 980,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 980,
+      "aspectid": 3,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10687,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 10687,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10687,
+      "aspectid": 3,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 10687,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10720,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10720,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10720,
+      "aspectid": 4,
+      "peopleid": 13396,
+      "liked": true
+    },
+    {
+      "movieid": 10720,
+      "aspectid": 4,
+      "peopleid": 22582,
+      "liked": true
+    },
+    {
+      "movieid": 10721,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10721,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10708,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 10708,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10708,
+      "aspectid": 3,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9207,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 9207,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9207,
+      "aspectid": 3,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 9207,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 803,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 803,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10670,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10670,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10670,
+      "aspectid": 3,
+      "peopleid": 20725,
+      "liked": true
+    },
+    {
+      "movieid": 10670,
+      "aspectid": 4,
+      "peopleid": 6969,
+      "liked": true
+    },
+    {
+      "movieid": 10670,
+      "aspectid": 4,
+      "peopleid": 19623,
+      "liked": true
+    },
+    {
+      "movieid": 10722,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10722,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10722,
+      "aspectid": 4,
+      "peopleid": 470,
+      "liked": true
+    },
+    {
+      "movieid": 10722,
+      "aspectid": 4,
+      "peopleid": 14124,
+      "liked": true
+    },
+    {
+      "movieid": 10477,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10477,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10414,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 10414,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 10414,
+      "aspectid": 3,
+      "peopleid": 20171,
+      "liked": false
+    },
+    {
+      "movieid": 10414,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 7168,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 7168,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 7168,
+      "aspectid": 3,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 7168,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10723,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": false
+    },
+    {
+      "movieid": 10723,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10723,
+      "aspectid": 4,
+      "peopleid": 2532,
+      "liked": true
+    },
+    {
+      "movieid": 10724,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 10724,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 6812,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 6812,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 6812,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9187,
+      "aspectid": 1,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9187,
+      "aspectid": 2,
+      "peopleid": null,
+      "liked": true
+    },
+    {
+      "movieid": 9187,
+      "aspectid": 4,
+      "peopleid": null,
+      "liked": true
+    }
+  ],
+  "interpretation": {
+    "circle": "unexpressed; no scoring row",
+    "repeated_dislike": "single negative vote",
+    "overall": "store parent attitude; score only specific aspects when present",
+    "versions": {
+      "沙丘": "2021",
+      "情书": "1995 Japan",
+      "哪吒闹海": "1979 animation",
+      "末路狂花": "1991 Thelma & Louise"
+    },
+    "过春天_year": "TMDB source year 2018 (festival premiere); China theatrical release 2019; same movie."
+  },
+  "verification": {
+    "all_18_movies_matched": true,
+    "all_59_aspects_match_input": true,
+    "positive_movies": 13,
+    "negative_movies": 5,
+    "positive_choices": 48,
+    "negative_choices": 11,
+    "other_users_unchanged": true
+  }
+}
