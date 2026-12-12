@@ -1,6 +1,7 @@
-# Project 2：电影相似度、用户推荐与查询
+# Project 2：电影相似度、用户推荐与自然语言查询
 
-[在线报告](https://github.com/Tiezhiii715/sophomore/blob/main/database/project2/report.md) · [代码与实验资料](https://github.com/Tiezhiii715/sophomore/tree/main/database/project2)
+github:[在线报告](https://github.com/Tiezhiii715/sophomore/blob/main/database/project2/report.md) 
+所有资料在：[代码与实验资料](https://github.com/Tiezhiii715/sophomore/tree/main/database/project2)
 
 ## 摘要
 本项目以课程FilmDB为基础，完成数据库扩充、相似电影查询、个性化推荐和自然语言查询。新增1,500部电影，清理身份未充分确认的旧记录，并为用户测试补入20部作品，最终共9,971部；补充电影简介、题材和演职员信息，建立用户反馈及具体偏好关系。
