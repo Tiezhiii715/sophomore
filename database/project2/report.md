@@ -18,8 +18,6 @@ github:[在线报告](https://github.com/Tiezhiii715/sophomore/blob/main/databas
 | 项目工作库 | 独立的 `project2@localhost`，端口 `5432` |
 | 初始数据 | 课程 `filmdb(1).sql`；11 张原始表、9,204 部电影 |
 | 辅助工具 | Python；NumPy、Sentence Transformers、PyTorch；PostgreSQL 的 pgvector 扩展；DeepSeek官方API，模型名`deepseek-flash` |
-|  |
-| |
 
 数据来源、模型及 AI 辅助范围见文末声明。
 
