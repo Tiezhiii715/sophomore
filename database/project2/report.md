@@ -1,6 +1,6 @@
 # Project 2：电影相似度、用户推荐与自然语言查询
 
-github:[在线报告](https://github.com/Tiezhiii715/sophomore/blob/main/database/project2/report.md) 
+github:[在线报告](https://github.com/Tiezhiii715/sophomore/blob/main/database/project2/report.md)     
 所有资料在：[代码与实验资料](https://github.com/Tiezhiii715/sophomore/tree/main/database/project2)
 
 ## 摘要
